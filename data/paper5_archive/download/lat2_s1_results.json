@@ -1,0 +1,2472 @@
+{
+ "freeze_sha": "2ffd6184d0467d23136e943616dd507d44d3576b12037d761ee8b394d3de7fef",
+ "generated_by": "lat2_s1_cert_gen",
+ "cells": {
+  "R1_3link_OPEN": {
+   "verdict": {
+    "primary": "RANK-DRIFT",
+    "detail": "window ranks [2, 2, 3]",
+    "af_stable": true
+   },
+   "traj": [
+    {
+     "N": 2,
+     "z_max": 1,
+     "rank_dir_maxz": 1,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ]
+     ],
+     "I_mut_max": 0.810930216216329
+    },
+    {
+     "N": 3,
+     "z_max": 2,
+     "rank_dir_maxz": 2,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "I_mut_max": 0.823796078428668
+    },
+    {
+     "N": 4,
+     "z_max": 2,
+     "rank_dir_maxz": 2,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "I_mut_max": 0.8278227107174128
+    },
+    {
+     "N": 5,
+     "z_max": 2,
+     "rank_dir_maxz": 2,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "I_mut_max": 0.828246867182058
+    },
+    {
+     "N": 6,
+     "z_max": 2,
+     "rank_dir_maxz": 2,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       5
+      ]
+     ],
+     "I_mut_max": 0.8282961301351501
+    },
+    {
+     "N": 7,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "I_mut_max": 0.6768270558076156
+    }
+   ]
+  },
+  "R1_3link_WELD": {
+   "verdict": {
+    "primary": "RANK-3-STABLE",
+    "rank_dir_final": 3,
+    "af_stable": true,
+    "aniso_fixed_point": false,
+    "round_f": {
+     "d_I": "UNDEFINED/NO-SHELL",
+     "d_int": "UNDEFINED/NO-SHELL",
+     "g_cov": "UNDEFINED/NO-SHELL"
+    },
+    "fam_ranks": {
+     "d_I": 3,
+     "d_int": 3,
+     "g_cov": 6
+    },
+    "fam_defect_class": {
+     "d_I": "NON-EUCLIDEAN",
+     "d_int": "NON-EUCLIDEAN",
+     "g_cov": "EUCLIDEAN-LIKE"
+    },
+    "family_split": true,
+    "floor_d": 0.2679491924311227
+   },
+   "traj": [
+    {
+     "N": 2,
+     "z_max": 1,
+     "rank_dir_maxz": 1,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ]
+     ],
+     "I_mut_max": 0.810930216216329
+    },
+    {
+     "N": 3,
+     "z_max": 2,
+     "rank_dir_maxz": 0,
+     "plaq": 1,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "I_mut_max": 1.09861228866811
+    },
+    {
+     "N": 4,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 2,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "I_mut_max": 0.2647432320678754
+    },
+    {
+     "N": 5,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 3,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "I_mut_max": 0.2164248154303824
+    },
+    {
+     "N": 6,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 3,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "I_mut_max": 0.3143986118995503
+    },
+    {
+     "N": 7,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 3,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "I_mut_max": 0.5331280835455305
+    }
+   ]
+  },
+  "R1_knot_OPEN": {
+   "verdict": {
+    "primary": "RANK-DRIFT",
+    "detail": "window ranks [2, 2, 3]",
+    "af_stable": true
+   },
+   "traj": [
+    {
+     "N": 2,
+     "z_max": 1,
+     "rank_dir_maxz": 1,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ]
+     ],
+     "I_mut_max": 0.810930216216329
+    },
+    {
+     "N": 3,
+     "z_max": 2,
+     "rank_dir_maxz": 2,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "I_mut_max": 0.823796078428668
+    },
+    {
+     "N": 4,
+     "z_max": 2,
+     "rank_dir_maxz": 2,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "I_mut_max": 0.8278227107174128
+    },
+    {
+     "N": 5,
+     "z_max": 2,
+     "rank_dir_maxz": 2,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "I_mut_max": 0.828246867182058
+    },
+    {
+     "N": 6,
+     "z_max": 2,
+     "rank_dir_maxz": 2,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       5
+      ]
+     ],
+     "I_mut_max": 0.8282961301351501
+    },
+    {
+     "N": 7,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "I_mut_max": 0.6768270558076156
+    }
+   ]
+  },
+  "R1_knot_WELD": {
+   "verdict": {
+    "primary": "RANK-EXCESS",
+    "rank_dir_final": 4,
+    "af_stable": true,
+    "aniso_fixed_point": false,
+    "round_f": {
+     "d_I": "UNDEFINED/NO-SHELL",
+     "d_int": "UNDEFINED/NO-SHELL",
+     "g_cov": "UNDEFINED/NO-SHELL"
+    },
+    "fam_ranks": {
+     "d_I": 3,
+     "d_int": 3,
+     "g_cov": 6
+    },
+    "fam_defect_class": {
+     "d_I": "NON-EUCLIDEAN",
+     "d_int": "NON-EUCLIDEAN",
+     "g_cov": "EUCLIDEAN-LIKE"
+    },
+    "family_split": true,
+    "floor_d": 0.3333333333333333
+   },
+   "traj": [
+    {
+     "N": 2,
+     "z_max": 1,
+     "rank_dir_maxz": 1,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ]
+     ],
+     "I_mut_max": 0.810930216216329
+    },
+    {
+     "N": 3,
+     "z_max": 2,
+     "rank_dir_maxz": 0,
+     "plaq": 1,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "I_mut_max": 1.09861228866811
+    },
+    {
+     "N": 4,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 2,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "I_mut_max": 0.2647432320678754
+    },
+    {
+     "N": 5,
+     "z_max": 4,
+     "rank_dir_maxz": 4,
+     "plaq": 3,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "I_mut_max": 0.22803529672182277
+    },
+    {
+     "N": 6,
+     "z_max": 4,
+     "rank_dir_maxz": 4,
+     "plaq": 4,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       3,
+       5
+      ]
+     ],
+     "I_mut_max": 0.22347558835270664
+    },
+    {
+     "N": 7,
+     "z_max": 4,
+     "rank_dir_maxz": 4,
+     "plaq": 5,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "I_mut_max": 0.22269501240892475
+    }
+   ]
+  },
+  "R2_3link_OPEN": {
+   "verdict": {
+    "primary": "RANK-3-STABLE",
+    "rank_dir_final": 3,
+    "af_stable": true,
+    "aniso_fixed_point": false,
+    "round_f": {
+     "d_I": "UNDEFINED/NO-SHELL",
+     "d_int": "UNDEFINED/NO-SHELL",
+     "g_cov": "UNDEFINED/NO-SHELL"
+    },
+    "fam_ranks": {
+     "d_I": 2,
+     "d_int": 2,
+     "g_cov": 6
+    },
+    "fam_defect_class": {
+     "d_I": "NON-EUCLIDEAN",
+     "d_int": "NON-EUCLIDEAN",
+     "g_cov": "EUCLIDEAN-LIKE"
+    },
+    "family_split": true,
+    "floor_d": 0.2679491924311227
+   },
+   "traj": [
+    {
+     "N": 2,
+     "z_max": 1,
+     "rank_dir_maxz": 1,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ]
+     ],
+     "I_mut_max": 0.810930216216329
+    },
+    {
+     "N": 3,
+     "z_max": 2,
+     "rank_dir_maxz": 2,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "I_mut_max": 0.823796078428668
+    },
+    {
+     "N": 4,
+     "z_max": 2,
+     "rank_dir_maxz": 2,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "I_mut_max": 0.8278227107174128
+    },
+    {
+     "N": 5,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     "I_mut_max": 0.5651351430296401
+    },
+    {
+     "N": 6,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       3,
+       5
+      ]
+     ],
+     "I_mut_max": 0.6742623599591485
+    },
+    {
+     "N": 7,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "I_mut_max": 0.7379154939974664
+    }
+   ]
+  },
+  "R2_3link_WELD": {
+   "verdict": {
+    "primary": "RANK-3-STABLE",
+    "rank_dir_final": 3,
+    "af_stable": true,
+    "aniso_fixed_point": false,
+    "round_f": {
+     "d_I": "UNDEFINED/NO-SHELL",
+     "d_int": "UNDEFINED/NO-SHELL",
+     "g_cov": "UNDEFINED/NO-SHELL"
+    },
+    "fam_ranks": {
+     "d_I": 3,
+     "d_int": 3,
+     "g_cov": 6
+    },
+    "fam_defect_class": {
+     "d_I": "NON-EUCLIDEAN",
+     "d_int": "NON-EUCLIDEAN",
+     "g_cov": "EUCLIDEAN-LIKE"
+    },
+    "family_split": true,
+    "floor_d": 0.2679491924311227
+   },
+   "traj": [
+    {
+     "N": 2,
+     "z_max": 1,
+     "rank_dir_maxz": 1,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ]
+     ],
+     "I_mut_max": 0.810930216216329
+    },
+    {
+     "N": 3,
+     "z_max": 2,
+     "rank_dir_maxz": 0,
+     "plaq": 1,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "I_mut_max": 1.09861228866811
+    },
+    {
+     "N": 4,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 2,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "I_mut_max": 0.2647432320678754
+    },
+    {
+     "N": 5,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 3,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "I_mut_max": 0.21642481543038283
+    },
+    {
+     "N": 6,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 3,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "I_mut_max": 0.3143986118995501
+    },
+    {
+     "N": 7,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 3,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "I_mut_max": 0.5331280835455301
+    }
+   ]
+  },
+  "R2_knot_OPEN": {
+   "verdict": {
+    "primary": "RANK-3-STABLE",
+    "rank_dir_final": 3,
+    "af_stable": true,
+    "aniso_fixed_point": false,
+    "round_f": {
+     "d_I": "UNDEFINED/NO-SHELL",
+     "d_int": "UNDEFINED/NO-SHELL",
+     "g_cov": "UNDEFINED/NO-SHELL"
+    },
+    "fam_ranks": {
+     "d_I": 2,
+     "d_int": 2,
+     "g_cov": 6
+    },
+    "fam_defect_class": {
+     "d_I": "NON-EUCLIDEAN",
+     "d_int": "NON-EUCLIDEAN",
+     "g_cov": "EUCLIDEAN-LIKE"
+    },
+    "family_split": true,
+    "floor_d": 0.2679491924311227
+   },
+   "traj": [
+    {
+     "N": 2,
+     "z_max": 1,
+     "rank_dir_maxz": 1,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ]
+     ],
+     "I_mut_max": 0.810930216216329
+    },
+    {
+     "N": 3,
+     "z_max": 2,
+     "rank_dir_maxz": 2,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "I_mut_max": 0.823796078428668
+    },
+    {
+     "N": 4,
+     "z_max": 2,
+     "rank_dir_maxz": 2,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "I_mut_max": 0.8278227107174128
+    },
+    {
+     "N": 5,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     "I_mut_max": 0.5651351430296401
+    },
+    {
+     "N": 6,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       3,
+       5
+      ]
+     ],
+     "I_mut_max": 0.6742623599591485
+    },
+    {
+     "N": 7,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "I_mut_max": 0.7379154939974664
+    }
+   ]
+  },
+  "R2_knot_WELD": {
+   "verdict": {
+    "primary": "RANK-EXCESS",
+    "rank_dir_final": 4,
+    "af_stable": true,
+    "aniso_fixed_point": false,
+    "round_f": {
+     "d_I": "UNDEFINED/NO-SHELL",
+     "d_int": "UNDEFINED/NO-SHELL",
+     "g_cov": "UNDEFINED/NO-SHELL"
+    },
+    "fam_ranks": {
+     "d_I": 3,
+     "d_int": 3,
+     "g_cov": 6
+    },
+    "fam_defect_class": {
+     "d_I": "NON-EUCLIDEAN",
+     "d_int": "NON-EUCLIDEAN",
+     "g_cov": "EUCLIDEAN-LIKE"
+    },
+    "family_split": true,
+    "floor_d": 0.3333333333333333
+   },
+   "traj": [
+    {
+     "N": 2,
+     "z_max": 1,
+     "rank_dir_maxz": 1,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ]
+     ],
+     "I_mut_max": 0.810930216216329
+    },
+    {
+     "N": 3,
+     "z_max": 2,
+     "rank_dir_maxz": 0,
+     "plaq": 1,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "I_mut_max": 1.09861228866811
+    },
+    {
+     "N": 4,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 2,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "I_mut_max": 0.2647432320678754
+    },
+    {
+     "N": 5,
+     "z_max": 4,
+     "rank_dir_maxz": 4,
+     "plaq": 3,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     "I_mut_max": 0.228035296721823
+    },
+    {
+     "N": 6,
+     "z_max": 4,
+     "rank_dir_maxz": 4,
+     "plaq": 4,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       1,
+       5
+      ]
+     ],
+     "I_mut_max": 0.22347558835270687
+    },
+    {
+     "N": 7,
+     "z_max": 4,
+     "rank_dir_maxz": 4,
+     "plaq": 5,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       2,
+       6
+      ]
+     ],
+     "I_mut_max": 0.2226950124089252
+    }
+   ]
+  },
+  "R3_3link_OPEN": {
+   "verdict": {
+    "primary": "RANK-DRIFT",
+    "detail": "window ranks [2, 2, 3]",
+    "af_stable": true
+   },
+   "traj": [
+    {
+     "N": 2,
+     "z_max": 1,
+     "rank_dir_maxz": 1,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ]
+     ],
+     "I_mut_max": 0.810930216216329
+    },
+    {
+     "N": 3,
+     "z_max": 2,
+     "rank_dir_maxz": 2,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "I_mut_max": 0.823796078428668
+    },
+    {
+     "N": 4,
+     "z_max": 2,
+     "rank_dir_maxz": 2,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "I_mut_max": 0.8278227107174128
+    },
+    {
+     "N": 5,
+     "z_max": 2,
+     "rank_dir_maxz": 2,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "I_mut_max": 0.828246867182058
+    },
+    {
+     "N": 6,
+     "z_max": 2,
+     "rank_dir_maxz": 2,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       5
+      ]
+     ],
+     "I_mut_max": 0.8282961301351501
+    },
+    {
+     "N": 7,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "I_mut_max": 0.6768270558076156
+    }
+   ]
+  },
+  "R3_3link_WELD": {
+   "verdict": {
+    "primary": "RANK-3-STABLE",
+    "rank_dir_final": 3,
+    "af_stable": true,
+    "aniso_fixed_point": false,
+    "round_f": {
+     "d_I": "UNDEFINED/NO-SHELL",
+     "d_int": "UNDEFINED/NO-SHELL",
+     "g_cov": "UNDEFINED/NO-SHELL"
+    },
+    "fam_ranks": {
+     "d_I": 3,
+     "d_int": 3,
+     "g_cov": 6
+    },
+    "fam_defect_class": {
+     "d_I": "NON-EUCLIDEAN",
+     "d_int": "NON-EUCLIDEAN",
+     "g_cov": "EUCLIDEAN-LIKE"
+    },
+    "family_split": true,
+    "floor_d": 0.2679491924311227
+   },
+   "traj": [
+    {
+     "N": 2,
+     "z_max": 1,
+     "rank_dir_maxz": 1,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ]
+     ],
+     "I_mut_max": 0.810930216216329
+    },
+    {
+     "N": 3,
+     "z_max": 2,
+     "rank_dir_maxz": 0,
+     "plaq": 1,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "I_mut_max": 1.09861228866811
+    },
+    {
+     "N": 4,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 2,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "I_mut_max": 0.2647432320678754
+    },
+    {
+     "N": 5,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 3,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "I_mut_max": 0.2164248154303824
+    },
+    {
+     "N": 6,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 3,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "I_mut_max": 0.3143986118995503
+    },
+    {
+     "N": 7,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 3,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "I_mut_max": 0.5331280835455305
+    }
+   ]
+  },
+  "R3_knot_OPEN": {
+   "verdict": {
+    "primary": "RANK-DRIFT",
+    "detail": "window ranks [2, 2, 3]",
+    "af_stable": true
+   },
+   "traj": [
+    {
+     "N": 2,
+     "z_max": 1,
+     "rank_dir_maxz": 1,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ]
+     ],
+     "I_mut_max": 0.810930216216329
+    },
+    {
+     "N": 3,
+     "z_max": 2,
+     "rank_dir_maxz": 2,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "I_mut_max": 0.823796078428668
+    },
+    {
+     "N": 4,
+     "z_max": 2,
+     "rank_dir_maxz": 2,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "I_mut_max": 0.8278227107174128
+    },
+    {
+     "N": 5,
+     "z_max": 2,
+     "rank_dir_maxz": 2,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "I_mut_max": 0.828246867182058
+    },
+    {
+     "N": 6,
+     "z_max": 2,
+     "rank_dir_maxz": 2,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       5
+      ]
+     ],
+     "I_mut_max": 0.8282961301351501
+    },
+    {
+     "N": 7,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "I_mut_max": 0.6768270558076156
+    }
+   ]
+  },
+  "R3_knot_WELD": {
+   "verdict": {
+    "primary": "RANK-EXCESS",
+    "rank_dir_final": 4,
+    "af_stable": true,
+    "aniso_fixed_point": false,
+    "round_f": {
+     "d_I": "UNDEFINED/NO-SHELL",
+     "d_int": "UNDEFINED/NO-SHELL",
+     "g_cov": "UNDEFINED/NO-SHELL"
+    },
+    "fam_ranks": {
+     "d_I": 3,
+     "d_int": 3,
+     "g_cov": 6
+    },
+    "fam_defect_class": {
+     "d_I": "NON-EUCLIDEAN",
+     "d_int": "NON-EUCLIDEAN",
+     "g_cov": "EUCLIDEAN-LIKE"
+    },
+    "family_split": true,
+    "floor_d": 0.3333333333333333
+   },
+   "traj": [
+    {
+     "N": 2,
+     "z_max": 1,
+     "rank_dir_maxz": 1,
+     "plaq": 0,
+     "edges": [
+      [
+       0,
+       1
+      ]
+     ],
+     "I_mut_max": 0.810930216216329
+    },
+    {
+     "N": 3,
+     "z_max": 2,
+     "rank_dir_maxz": 0,
+     "plaq": 1,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "I_mut_max": 1.09861228866811
+    },
+    {
+     "N": 4,
+     "z_max": 3,
+     "rank_dir_maxz": 3,
+     "plaq": 2,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "I_mut_max": 0.2647432320678754
+    },
+    {
+     "N": 5,
+     "z_max": 4,
+     "rank_dir_maxz": 4,
+     "plaq": 3,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "I_mut_max": 0.22803529672182277
+    },
+    {
+     "N": 6,
+     "z_max": 4,
+     "rank_dir_maxz": 4,
+     "plaq": 4,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       2,
+       5
+      ]
+     ],
+     "I_mut_max": 0.22347558835819026
+    },
+    {
+     "N": 7,
+     "z_max": 4,
+     "rank_dir_maxz": 4,
+     "plaq": 5,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "I_mut_max": 0.22269501240484857
+    }
+   ]
+  }
+ },
+ "R4": {
+  "R4_3link_OPEN": {
+   "verdict": "NO-CONVERGENCE",
+   "votes": {
+    "RANK-DRIFT": 39,
+    "RANK-COLLAPSE": 61
+   },
+   "n_top": 61,
+   "ndraws": 100,
+   "final_rank_dist": {
+    "rank 3": 39,
+    "rank 2": 61
+   }
+  },
+  "R4_3link_WELD": {
+   "verdict": "RANK-3-STABLE",
+   "votes": {
+    "RANK-3-STABLE": 100
+   },
+   "n_top": 100,
+   "ndraws": 100,
+   "final_rank_dist": {
+    "rank 3": 100
+   }
+  },
+  "R4_knot_OPEN": {
+   "verdict": "NO-CONVERGENCE",
+   "votes": {
+    "RANK-DRIFT": 39,
+    "RANK-COLLAPSE": 61
+   },
+   "n_top": 61,
+   "ndraws": 100,
+   "final_rank_dist": {
+    "rank 3": 39,
+    "rank 2": 61
+   }
+  },
+  "R4_knot_WELD": {
+   "verdict": "RANK-DRIFT",
+   "votes": {
+    "RANK-DRIFT": 100
+   },
+   "n_top": 100,
+   "ndraws": 100,
+   "final_rank_dist": {
+    "rank 4": 100
+   }
+  }
+ },
+ "reach": {
+  "verdict": {
+   "primary": "NO-CONVERGENCE",
+   "detail": "window ranks [2, 2, 3, 3] (settled after window open)",
+   "af_stable": true
+  },
+  "traj": [
+   {
+    "N": 2,
+    "z_max": 1,
+    "rank_dir_maxz": 1,
+    "plaq": 0,
+    "t": 0.027207612991333008,
+    "edges": [
+     [
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "N": 3,
+    "z_max": 2,
+    "rank_dir_maxz": 2,
+    "plaq": 0,
+    "t": 0.09898042678833008,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ]
+   },
+   {
+    "N": 4,
+    "z_max": 2,
+    "rank_dir_maxz": 2,
+    "plaq": 0,
+    "t": 0.293931245803833,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      3
+     ]
+    ]
+   },
+   {
+    "N": 5,
+    "z_max": 2,
+    "rank_dir_maxz": 2,
+    "plaq": 0,
+    "t": 0.8611388206481934,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ]
+   },
+   {
+    "N": 6,
+    "z_max": 2,
+    "rank_dir_maxz": 2,
+    "plaq": 0,
+    "t": 2.8349151611328125,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ]
+    ]
+   },
+   {
+    "N": 7,
+    "z_max": 3,
+    "rank_dir_maxz": 3,
+    "plaq": 0,
+    "t": 34.290765047073364,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      0,
+      6
+     ]
+    ]
+   },
+   {
+    "N": 8,
+    "z_max": 3,
+    "rank_dir_maxz": 3,
+    "plaq": 0,
+    "t": 188.21986842155457,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      7
+     ]
+    ]
+   }
+  ]
+ }
+}

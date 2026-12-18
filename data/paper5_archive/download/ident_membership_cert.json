@@ -1,0 +1,252 @@
+{
+ "certificate": "T-IDENT membership & canonicity (tensor identification question)",
+ "convention": "clean-room spin-1 r40; cov3 jumps L_q=(1/sqrt2)(I-P2)X_q P2",
+ "executed": "2026-11-30T09:59:52",
+ "checks": [
+  {
+   "id": "B1.0  Tr P0/P1/P2 = 1/3/5",
+   "pass": true
+  },
+  {
+   "id": "B1.1  coordinates reproduce I, h, h^2, M, Sigma exactly",
+   "pass": true
+  },
+  {
+   "id": "B1.2  det{I,h,h^2}=6 and det{I,M,Sigma}=3 (bases, not spans-of-one)",
+   "pass": true
+  },
+  {
+   "id": "B1.2b extracted coordinates match the printed columns",
+   "pass": true
+  },
+  {
+   "id": "B1.3  EoS: h + 4/3 I = 7/3 M - 1/3 Sigma  (exact)",
+   "pass": true
+  },
+  {
+   "id": "B1.4  h^2 = 2I - M + Sigma = 4P0 + P1 + P2  (exact)",
+   "pass": true
+  },
+  {
+   "id": "B1.5  channel orthogonality M Sigma = 0",
+   "pass": true
+  },
+  {
+   "id": "B1.6  Tr Sigma = -1  (Sigma + I/9 is the Hilbert-traceless object)",
+   "pass": true
+  },
+  {
+   "id": "B1.7  spin-1/2 control: h^2 = 3/16 I - 1/2 h  (dependent channel)",
+   "pass": true
+  },
+  {
+   "id": "B1.8  spin-1/2: {I,h,h^2} rank 2 in the 2-channel basis \u2014 1 independent channel",
+   "pass": true
+  },
+  {
+   "id": "B2.1  A + B + C = 0  (i[h, I]=0 -> null vector (1,1,1))",
+   "pass": true
+  },
+  {
+   "id": "B2.2  ||A||_F^2 = 8",
+   "pass": true
+  },
+  {
+   "id": "B2.3  ||B||_F^2 = 18",
+   "pass": true
+  },
+  {
+   "id": "B2.4  ||C||_F^2 = 10  (= ||J^(M)||^2)",
+   "pass": true
+  },
+  {
+   "id": "B2.5  <A,B> = -8",
+   "pass": true
+  },
+  {
+   "id": "B2.6  <A,C> = 0   (Peirce-orthogonal)",
+   "pass": true
+  },
+  {
+   "id": "B2.7  <B,C> = -10",
+   "pass": true
+  },
+  {
+   "id": "B2.8  rank(A,B,C) = 2 with null vector (1,1,1)",
+   "pass": true
+  },
+  {
+   "id": "B2.9  ||chi||_F^2 = 48",
+   "pass": true
+  },
+  {
+   "id": "B2.10 ||J^(Sigma)||^2 = 82",
+   "pass": true
+  },
+  {
+   "id": "B2.11 <J^(M), J^(Sigma)> = 10",
+   "pass": true
+  },
+  {
+   "id": "B2.12 chi = 2C - A  (orthogonal split: V_{1/2} burden current vs V_1)",
+   "pass": true
+  },
+  {
+   "id": "B2.13 J^(Sigma) = 3A + C",
+   "pass": true
+  },
+  {
+   "id": "B2.14 BRIDGE: chi = 7/3 J^(M) - 1/3 J^(Sigma)  (same (7/3,-1/3) pair as EoS)",
+   "pass": true
+  },
+  {
+   "id": "B2.15 A in V_1(12): P2 A = A P2 = 0, diagonal blocks vanish",
+   "pass": true
+  },
+  {
+   "id": "B2.16 C in V_{1/2}(12): P0 C = C P0 = 0, diagonal blocks vanish",
+   "pass": true
+  },
+  {
+   "id": "B2.17 A, C carry genuine off-diagonal current content",
+   "pass": true
+  },
+  {
+   "id": "B2.18 embedded cov3 departure sum L^dag L = P^{(2)}_{12}",
+   "pass": true
+  },
+  {
+   "id": "B2.19 Peirce drag: D^dag_{12}(J^(M)) = -1/2 J^(M)",
+   "pass": true
+  },
+  {
+   "id": "B2.20 V_1 kernel: D^dag_{12}(A) = 0  (drag-free agreement current)",
+   "pass": true
+  },
+  {
+   "id": "B2.21 D^dag_{12}(chi) = -J^(M)  (5/6 of coherent flow rides the damped channel)",
+   "pass": true
+  },
+  {
+   "id": "B3.0  R is the 0<->2 swap (R^2 = I, R fixes site 1)",
+   "pass": true
+  },
+  {
+   "id": "B3.1  ||W_{01->12}||^2 = 145/108",
+   "pass": true
+  },
+  {
+   "id": "B3.2  <W_{01->12}, W_{12->01}> = 4585/15552",
+   "pass": true
+  },
+  {
+   "id": "B3.3  ||S_{01->12}||^2 = 25/4  (= (5/2)^2, Paper III C-4)",
+   "pass": true
+  },
+  {
+   "id": "B3.4  <S_{01->12}, S_{12->01}> = 15/8",
+   "pass": true
+  },
+  {
+   "id": "B3.5  <W, S> same direction = 125/48",
+   "pass": true
+  },
+  {
+   "id": "B3.6  <W, S> cross direction = 1265/1728",
+   "pass": true
+  },
+  {
+   "id": "B3.7  ||W_sym||^2 = 25465/31104",
+   "pass": true
+  },
+  {
+   "id": "B3.8  ||W_anti||^2 = 16295/31104",
+   "pass": true
+  },
+  {
+   "id": "B3.9  ||Q_sym||^2 = 65/16",
+   "pass": true
+  },
+  {
+   "id": "B3.10 ||J_diss||^2 = 35/16",
+   "pass": true
+  },
+  {
+   "id": "B3.11 <W_sym, Q_sym> = 5765/3456",
+   "pass": true
+  },
+  {
+   "id": "B3.12 <W_anti, J_diss> = 3235/3456",
+   "pass": true
+  },
+  {
+   "id": "B3.13 reflection-parity block-diagonal Gram (even \u22a5 odd = 0 x4)",
+   "pass": true
+  },
+  {
+   "id": "B3.13b parity split is the R-eigen decomposition",
+   "pass": true
+  },
+  {
+   "id": "B3.14 Gram rank 4, eigenvalues match [0.103457, 0.113984, 2.607931, 4.767221]",
+   "pass": true
+  },
+  {
+   "id": "B3.15 D^dag_{01}(Sigma_{12}) = ledger combo of (W, S)",
+   "pass": true
+  },
+  {
+   "id": "B3.15 D^dag_{01}(P^(0)_{12}) = ledger combo of (W, S)",
+   "pass": true
+  },
+  {
+   "id": "B3.15 D^dag_{01}(P^(1)_{12}) = ledger combo of (W, S)",
+   "pass": true
+  },
+  {
+   "id": "B3.16 D^dag_{12}(Sigma_{01}) = ledger combo of (W, S)",
+   "pass": true
+  },
+  {
+   "id": "B3.16 D^dag_{12}(P^(0)_{01}) = ledger combo of (W, S)",
+   "pass": true
+  },
+  {
+   "id": "B3.16 D^dag_{12}(P^(1)_{01}) = ledger combo of (W, S)",
+   "pass": true
+  },
+  {
+   "id": "B3.17 D^dag(I) = 0  (tracelessness origin)",
+   "pass": true
+  },
+  {
+   "id": "B3.18 MEMBERSHIP: 6 generators D^dag_e(P^{(J)}_{e'}) span dim 4",
+   "pass": true
+  },
+  {
+   "id": "B3.19 every generator lies IN span(W_sym, W_anti, Q_sym, J_diss)",
+   "pass": true
+  },
+  {
+   "id": "B4.1  Schur count: dim SU(2)-invariant bond algebra (2 sites) = 3",
+   "pass": true
+  },
+  {
+   "id": "B4.2  Schur count: dim SU(2)-invariant corner algebra (3 sites) = 15",
+   "pass": true
+  },
+  {
+   "id": "B4.3  Jacobi flux: i[h_2, chi_012] + i[h_0, chi_123] = 0",
+   "pass": true
+  },
+  {
+   "id": "B4.4  ||i[h_2, chi_012]||_F^2 = 192  (conservative spatial momentum flux)",
+   "pass": true
+  },
+  {
+   "id": "B4.5  Pi strictly antisymmetric under 1<->2 bond reversal",
+   "pass": true
+  }
+ ],
+ "summary": "61/61 PASS"
+}

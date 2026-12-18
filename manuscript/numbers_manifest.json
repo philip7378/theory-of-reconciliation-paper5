@@ -1,0 +1,786 @@
+{
+  "generated_by": "paper5/generate_numbers.py",
+  "artifacts_root_env": "RCF_ARTIFACTS (default ../../artifacts-)",
+  "count": 99,
+  "kind_counts": {
+    "json": 96,
+    "exact_formula_or_design": 3
+  },
+  "source_files": {
+    "download/ident_membership_cert.json": {
+      "git_blob_sha": "adb71fdb",
+      "sha256": "7dedf6ffeb20a2e0",
+      "bytes": 5507
+    },
+    "download/p53_tip_ctrl.json": {
+      "git_blob_sha": "edc28fd7",
+      "sha256": "9f9c37f94bfdde23",
+      "bytes": 6175
+    },
+    "download/pr_native1_c4_chain_P4.json": {
+      "git_blob_sha": "98d046db",
+      "sha256": "fa6e6b40d7cd7553",
+      "bytes": 25901
+    },
+    "download/pr_native1_c4_chain_P5.json": {
+      "git_blob_sha": "a3baa18b",
+      "sha256": "1847cb098431c5f5",
+      "bytes": 29231
+    },
+    "download/pr_native1_c4_house_N5.json": {
+      "git_blob_sha": "6ba5fb7e",
+      "sha256": "5acf532812d9dd65",
+      "bytes": 30639
+    },
+    "download/pr_native1_c4_corner_wedge_5v.json": {
+      "git_blob_sha": "f669ffa2",
+      "sha256": "fbf161420e82fc87",
+      "bytes": 31449
+    },
+    "download/lat2_s1_results.json": {
+      "git_blob_sha": "151f5f1d",
+      "sha256": "85819455077b4a98",
+      "bytes": 30367
+    },
+    "r11_lat2/lat2_s1_n8_rerun.json": {
+      "git_blob_sha": "d78dde3a",
+      "sha256": "f6db6fbd49fa8678",
+      "bytes": 3664
+    },
+    "r11_lat2/lat2_s1_n8_covariance_certificate.json": {
+      "git_blob_sha": "1ead2d4a",
+      "sha256": "e6b5f68f0692ec13",
+      "bytes": 2168
+    },
+    "r15_metric3/r15_metric3_results.json": {
+      "git_blob_sha": "70ac62dd",
+      "sha256": "01210f11914c1953",
+      "bytes": 17015
+    },
+    "r14_p5p4/r14_cone_results.json": {
+      "git_blob_sha": "4a92a76d",
+      "sha256": "4fc01ccb0804c645",
+      "bytes": 60946
+    },
+    "r14_p5p4/r14b_results.json": {
+      "git_blob_sha": "4e565bed",
+      "sha256": "9b726256be362292",
+      "bytes": 14589
+    },
+    "r16_p5p4b/r16_p5p4b_results.json": {
+      "git_blob_sha": "1a689302",
+      "sha256": "aa6ca2b560cb8a69",
+      "bytes": 46795
+    },
+    "r16b_triaxis/r16b_triaxis_results.json": {
+      "git_blob_sha": "2207b94a",
+      "sha256": "71f60008e6d08089",
+      "bytes": 13237
+    },
+    "r16b_triaxis/r16b_a1_svd_verify.json": {
+      "git_blob_sha": "ee7d9e15",
+      "sha256": "943df9c8f3a72b81",
+      "bytes": 4273
+    },
+    "r10_6/pr_p4_6a_u5_3d_cluster_halo.json": {
+      "git_blob_sha": "3454fbd7",
+      "sha256": "afe659a88ba1a64d",
+      "bytes": 23606
+    }
+  },
+  "macros": [
+    {
+      "macro": "TidentTotal",
+      "value": "61",
+      "kind": "json",
+      "source": "download/ident_membership_cert.json",
+      "path": "len(checks)"
+    },
+    {
+      "macro": "TidentPass",
+      "value": "61",
+      "kind": "json",
+      "source": "download/ident_membership_cert.json",
+      "path": "count_pass(checks)"
+    },
+    {
+      "macro": "TipFoutFiveD",
+      "value": "0.500000000005",
+      "kind": "json",
+      "source": "download/p53_tip_ctrl.json",
+      "path": "chains|5d|f_out_chain"
+    },
+    {
+      "macro": "TipFoutMin",
+      "value": "0.500",
+      "kind": "json",
+      "source": "download/p53_tip_ctrl.json",
+      "path": "min(chains|*|f_out_chain)"
+    },
+    {
+      "macro": "TipFoutMax",
+      "value": "0.750",
+      "kind": "json",
+      "source": "download/p53_tip_ctrl.json",
+      "path": "max(chains|*|f_out_chain)"
+    },
+    {
+      "macro": "TipSigmaMax",
+      "value": "0.040302",
+      "kind": "json",
+      "source": "download/p53_tip_ctrl.json",
+      "path": "max_abs(chains|6d|sigma_r1)"
+    },
+    {
+      "macro": "TipDimKernel",
+      "value": "4",
+      "kind": "json",
+      "source": "download/p53_tip_ctrl.json",
+      "path": "chains|5d|dim_kernel"
+    },
+    {
+      "macro": "CfourPass",
+      "value": "30",
+      "kind": "json",
+      "source": "download/pr_native1_c4_*.json (4 files)",
+      "path": "sum(count_pass(checks))"
+    },
+    {
+      "macro": "CfourTotal",
+      "value": "30",
+      "kind": "json",
+      "source": "download/pr_native1_c4_*.json (4 files)",
+      "path": "sum(len(checks))"
+    },
+    {
+      "macro": "CfourBetaSpread",
+      "value": "106.2",
+      "kind": "json",
+      "source": "download/pr_native1_c4_house_N5.json",
+      "path": "100*(max-min)/min(beta_family|house_N5|*|mds_I|ev[1]/ev[0])"
+    },
+    {
+      "macro": "LatWeldTrials",
+      "value": "100",
+      "kind": "json",
+      "source": "download/lat2_s1_results.json",
+      "path": "R4|R4_3link_WELD|ndraws"
+    },
+    {
+      "macro": "LatWeldPass",
+      "value": "100",
+      "kind": "json",
+      "source": "download/lat2_s1_results.json",
+      "path": "R4|R4_3link_WELD|votes|RANK-3-STABLE"
+    },
+    {
+      "macro": "LatRankStable",
+      "value": "3",
+      "kind": "json",
+      "source": "download/lat2_s1_results.json",
+      "path": "R4|R4_3link_WELD|final_rank_dist"
+    },
+    {
+      "macro": "LatRankExcess",
+      "value": "4",
+      "kind": "json",
+      "source": "download/lat2_s1_results.json",
+      "path": "R4|R4_knot_WELD|final_rank_dist"
+    },
+    {
+      "macro": "LatNrtolRzero",
+      "value": "2.964e-14",
+      "kind": "json",
+      "source": "r11_lat2/lat2_s1_n8_rerun.json",
+      "path": "r0|stat"
+    },
+    {
+      "macro": "LatNrtolRone",
+      "value": "1.722e-13",
+      "kind": "json",
+      "source": "r11_lat2/lat2_s1_n8_rerun.json",
+      "path": "r1|stat"
+    },
+    {
+      "macro": "LatCovMax",
+      "value": "2.898e-13",
+      "kind": "json",
+      "source": "r11_lat2/lat2_s1_n8_covariance_certificate.json",
+      "path": "max(N8_asym_cell|{Sx,Sy,Sz}|max_abs_commutator)"
+    },
+    {
+      "macro": "MetricDev",
+      "value": "6.22e-15",
+      "kind": "json",
+      "source": "r15_metric3/r15_metric3_results.json",
+      "path": "anchors.tri7_rebuild_max_dev"
+    },
+    {
+      "macro": "MetricKnn",
+      "value": "0.668483",
+      "kind": "json",
+      "source": "r15_metric3/r15_metric3_results.json",
+      "path": "legA|chain_N6|K23_nn"
+    },
+    {
+      "macro": "MetricKnnPct",
+      "value": "0.27",
+      "kind": "json",
+      "source": "r15_metric3/r15_metric3_results.json",
+      "path": "100*|legA|chain_N6|K23_nn - 2/3|/(2/3)"
+    },
+    {
+      "macro": "MetricKtwo",
+      "value": "0.230094",
+      "kind": "json",
+      "source": "r15_metric3/r15_metric3_results.json",
+      "path": "legA|chain_N6|K24"
+    },
+    {
+      "macro": "MetricRawM",
+      "value": "0.663781",
+      "kind": "json",
+      "source": "r15_metric3/r15_metric3_results.json",
+      "path": "legA|chain_N6|raw_M_openchain"
+    },
+    {
+      "macro": "MetricLnTwoDev",
+      "value": "0.029367",
+      "kind": "json",
+      "source": "r15_metric3/r15_metric3_results.json",
+      "path": "legA|chain_N6|raw_M_dev_vs_ln2"
+    },
+    {
+      "macro": "WedgeCthreeTorig",
+      "value": "1.7435",
+      "kind": "json",
+      "source": "r15_metric3/r15_metric3_results.json",
+      "path": "legC1_lc_invariance|wedge|detail|C3|T_gauge_min_v1"
+    },
+    {
+      "macro": "WedgeCthreeTshift",
+      "value": "3.0353",
+      "kind": "json",
+      "source": "r15_metric3/r15_metric3_results.json",
+      "path": "legC1_lc_invariance|wedge|detail|C3|T_gauge_min_probe"
+    },
+    {
+      "macro": "WedgeCfourTorig",
+      "value": "0.4265",
+      "kind": "json",
+      "source": "r15_metric3/r15_metric3_results.json",
+      "path": "legC1_lc_invariance|wedge|detail|C4a|T_gauge_min_v1"
+    },
+    {
+      "macro": "ConeVphCfour",
+      "value": "0.49987",
+      "kind": "json",
+      "source": "r14_p5p4/r14_cone_results.json",
+      "path": "vph_channel|C4|vph_split_rel"
+    },
+    {
+      "macro": "ConeVphCsix",
+      "value": "0.42700",
+      "kind": "json",
+      "source": "r14_p5p4/r14_cone_results.json",
+      "path": "vph_channel|C6|vph_split_rel"
+    },
+    {
+      "macro": "ConeOmegaRes",
+      "value": "2.16",
+      "kind": "json",
+      "source": "r14_p5p4/r14_cone_results.json",
+      "path": "omega2_affine_in_q2|C6|max_residual"
+    },
+    {
+      "macro": "ConeOmegaMin",
+      "value": "3.15",
+      "kind": "json",
+      "source": "r14_p5p4/r14_cone_results.json",
+      "path": "min(omega2_affine_in_q2|C6|w_points^2)"
+    },
+    {
+      "macro": "ConeOmegaMax",
+      "value": "8.39",
+      "kind": "json",
+      "source": "r14_p5p4/r14_cone_results.json",
+      "path": "max(omega2_affine_in_q2|C6|w_points^2)"
+    },
+    {
+      "macro": "ConeC",
+      "value": "1.2280",
+      "kind": "json",
+      "source": "r14_p5p4/r14b_results.json",
+      "path": "implied_c_erratum|c_implied_sqrt_slope"
+    },
+    {
+      "macro": "ConeDtauLow",
+      "value": "1.071",
+      "kind": "json",
+      "source": "r14_p5p4/r14b_results.json",
+      "path": "z2z3_amplitude_confound|z2_Delta_tau_over_peak_amp"
+    },
+    {
+      "macro": "ConeDtauHigh",
+      "value": "2.390",
+      "kind": "json",
+      "source": "r14_p5p4/r14b_results.json",
+      "path": "z2z3_amplitude_confound|z3_Delta_tau_over_peak_amp"
+    },
+    {
+      "macro": "ConeAmpConfoundPct",
+      "value": "-59.29",
+      "kind": "json",
+      "source": "r14_p5p4/r14b_results.json",
+      "path": "z2z3_amplitude_confound|z3_over_z2_pct"
+    },
+    {
+      "macro": "RfourteenRatioChange",
+      "value": "3.4106",
+      "kind": "json",
+      "source": "r14_p5p4/r14b_results.json",
+      "path": "S_met_over_S_op_ratios|GS_to_R1_ratio_change_x"
+    },
+    {
+      "macro": "RfourteenLCGS",
+      "value": "0.8715",
+      "kind": "json",
+      "source": "r14_p5p4/r14b_results.json",
+      "path": "max(LC_TF_comparison|GS|*|deficit_minimal_twist)"
+    },
+    {
+      "macro": "RfourteenLCR",
+      "value": "0.5484",
+      "kind": "json",
+      "source": "r14_p5p4/r14b_results.json",
+      "path": "max(LC_TF_comparison|R1|*|deficit_minimal_twist)"
+    },
+    {
+      "macro": "RfourteenbSpreadMin",
+      "value": "28.6",
+      "kind": "json",
+      "source": "r14_p5p4/r14b_results.json",
+      "path": "min_deg(torsion_free_holonomy_TRI7|*|*|theta_TF_seed_spread)"
+    },
+    {
+      "macro": "RfourteenbSpreadMax",
+      "value": "75.0",
+      "kind": "json",
+      "source": "r14_p5p4/r14b_results.json",
+      "path": "max_deg(torsion_free_holonomy_TRI7|*|*|theta_TF_seed_spread)"
+    },
+    {
+      "macro": "RfourteenMinTwistSpreadGS",
+      "value": "3.18",
+      "kind": "json",
+      "source": "r14_p5p4/r14b_results.json",
+      "path": "ptp(LC_TF_comparison|GS|*|theta_minimal_twist_deg)"
+    },
+    {
+      "macro": "RfourteenMinTwistSpreadRone",
+      "value": "1.82",
+      "kind": "json",
+      "source": "r14_p5p4/r14b_results.json",
+      "path": "ptp(LC_TF_comparison|R1|*|theta_minimal_twist_deg)"
+    },
+    {
+      "macro": "LegAGSdeficitLegacy",
+      "value": "0.0371",
+      "kind": "json",
+      "source": "r16_p5p4b/r16_p5p4b_results.json",
+      "path": "legA_faces|TRI7_GS|1|deficit"
+    },
+    {
+      "macro": "LegAGSopLegacy",
+      "value": "0.36192",
+      "kind": "json",
+      "source": "r16_p5p4b/r16_p5p4b_results.json",
+      "path": "legA_faces|TRI7_GS|1|S_op"
+    },
+    {
+      "macro": "LegAGSdeficit",
+      "value": "0.4441",
+      "kind": "json",
+      "source": "r16_p5p4b/r16_p5p4b_results.json",
+      "path": "derived |S_met - S_op_r16/sqrt(3)|/S_met (Correction #13 trace-1 fix on J=1 TRI7_GS)"
+    },
+    {
+      "macro": "LegAGSop",
+      "value": "0.20896",
+      "kind": "json",
+      "source": "r16_p5p4b/r16_p5p4b_results.json",
+      "path": "derived S_op_r16/sqrt(3) (Correction #13 trace-1 fix on J=1 TRI7_GS)"
+    },
+    {
+      "macro": "LegARdeficit",
+      "value": "15.0368",
+      "kind": "json",
+      "source": "r16_p5p4b/r16_p5p4b_results.json",
+      "path": "legA_faces|TRI7_R1|1|deficit"
+    },
+    {
+      "macro": "LegAGStheta",
+      "value": "14.5219",
+      "kind": "json",
+      "source": "r16_p5p4b/r16_p5p4b_results.json",
+      "path": "legA_faces|TRI7_GS|1|theta_deg"
+    },
+    {
+      "macro": "LegARtheta",
+      "value": "2.9987",
+      "kind": "json",
+      "source": "r16_p5p4b/r16_p5p4b_results.json",
+      "path": "legA_faces|TRI7_R1|1|theta_deg"
+    },
+    {
+      "macro": "LegAGSmet",
+      "value": "0.37588",
+      "kind": "json",
+      "source": "r16_p5p4b/r16_p5p4b_results.json",
+      "path": "legA_faces|TRI7_GS|1|S_met"
+    },
+    {
+      "macro": "LegARmet",
+      "value": "0.04155",
+      "kind": "json",
+      "source": "r16_p5p4b/r16_p5p4b_results.json",
+      "path": "legA_faces|TRI7_R1|1|S_met"
+    },
+    {
+      "macro": "LegARop",
+      "value": "0.66627",
+      "kind": "json",
+      "source": "r16_p5p4b/r16_p5p4b_results.json",
+      "path": "legA_faces|TRI7_R1|1|S_op"
+    },
+    {
+      "macro": "LegASthreeGS",
+      "value": "2.5e-13",
+      "kind": "json",
+      "source": "r16_p5p4b/r16_p5p4b_results.json",
+      "path": "ptp(legA_faces|TRI7_GS|*|theta_deg)"
+    },
+    {
+      "macro": "LegASthreeRone",
+      "value": "4.4e-11",
+      "kind": "json",
+      "source": "r16_p5p4b/r16_p5p4b_results.json",
+      "path": "ptp(legA_faces|TRI7_R1|*|theta_deg)"
+    },
+    {
+      "macro": "LegADetFails",
+      "value": "10",
+      "kind": "json",
+      "source": "r16_p5p4b/r16_p5p4b_results.json",
+      "path": "count_neg(legA_dets|{TRI7_GS,TRI7_R1})"
+    },
+    {
+      "macro": "LegADetTotal",
+      "value": "18",
+      "kind": "json",
+      "source": "r16_p5p4b/r16_p5p4b_results.json",
+      "path": "count_all(legA_dets|{TRI7_GS,TRI7_R1})"
+    },
+    {
+      "macro": "LegAKslope",
+      "value": "1.0139",
+      "kind": "json",
+      "source": "r16_p5p4b/r16_p5p4b_results.json",
+      "path": "legD_Kstar_g|loglog_slope_K"
+    },
+    {
+      "macro": "LegAMBslopeA",
+      "value": "2.023",
+      "kind": "json",
+      "source": "r16_p5p4b/r16_p5p4b_results.json",
+      "path": "legD_Kstar_g|M_B_loglog_slopes|0"
+    },
+    {
+      "macro": "LegAMBslopeB",
+      "value": "2.003",
+      "kind": "json",
+      "source": "r16_p5p4b/r16_p5p4b_results.json",
+      "path": "legD_Kstar_g|M_B_loglog_slopes|1"
+    },
+    {
+      "macro": "LegAKoverg",
+      "value": "-0.6989",
+      "kind": "json",
+      "source": "r16_p5p4b/r16_p5p4b_results.json",
+      "path": "legD_Kstar_g|table|0.001|K_over_g"
+    },
+    {
+      "macro": "LegCMA",
+      "value": "0.250588",
+      "kind": "json",
+      "source": "r16_p5p4b/r16_p5p4b_results.json",
+      "path": "legC_decoupled_control|M_A"
+    },
+    {
+      "macro": "ChainAnchor",
+      "value": "0.250588",
+      "kind": "json",
+      "source": "r16_p5p4b/r16_p5p4b_results.json",
+      "path": "legC_decoupled_control|M_A"
+    },
+    {
+      "macro": "LegCCross",
+      "value": "3.89e-13",
+      "kind": "json",
+      "source": "r16_p5p4b/r16_p5p4b_results.json",
+      "path": "legC_decoupled_control|C_cross"
+    },
+    {
+      "macro": "LegEImut",
+      "value": "1.098612289",
+      "kind": "json",
+      "source": "r16_p5p4b/r16_p5p4b_results.json",
+      "path": "legE_provenance|I_mut_GS"
+    },
+    {
+      "macro": "LegEPone",
+      "value": "1.000000000000",
+      "kind": "json",
+      "source": "r16_p5p4b/r16_p5p4b_results.json",
+      "path": "legE_provenance|p_GS|1"
+    },
+    {
+      "macro": "TriRankTri",
+      "value": "3",
+      "kind": "json",
+      "source": "r16b_triaxis/r16b_triaxis_results.json",
+      "path": "legF_loop_census|cells|TRI_7|face_rank_gf2"
+    },
+    {
+      "macro": "TriRankWedge",
+      "value": "3",
+      "kind": "json",
+      "source": "r16b_triaxis/r16b_triaxis_results.json",
+      "path": "legF_loop_census|cells|corner_wedge_5v|face_rank_gf2"
+    },
+    {
+      "macro": "TriFluxCount",
+      "value": "15",
+      "kind": "json",
+      "source": "r16b_triaxis/r16b_triaxis_results.json",
+      "path": "len(legF_loop_census|face_flux)"
+    },
+    {
+      "macro": "TriMBslopeA",
+      "value": "1.986",
+      "kind": "json",
+      "source": "r16b_triaxis/r16b_triaxis_results.json",
+      "path": "legG_triaxis|slopes|M_A|slope"
+    },
+    {
+      "macro": "TriMBslopeB",
+      "value": "1.992",
+      "kind": "json",
+      "source": "r16b_triaxis/r16b_triaxis_results.json",
+      "path": "legG_triaxis|slopes|M_B|slope"
+    },
+    {
+      "macro": "TriMBslopeC",
+      "value": "1.986",
+      "kind": "json",
+      "source": "r16b_triaxis/r16b_triaxis_results.json",
+      "path": "legG_triaxis|slopes|M_C|slope"
+    },
+    {
+      "macro": "TriKABlimit",
+      "value": "-0.0951",
+      "kind": "json",
+      "source": "r16b_triaxis/r16b_triaxis_results.json",
+      "path": "legG_triaxis|table|0.001|K_AB"
+    },
+    {
+      "macro": "TriKAClimit",
+      "value": "0.0461",
+      "kind": "json",
+      "source": "r16b_triaxis/r16b_triaxis_results.json",
+      "path": "legG_triaxis|table|0.001|K_AC"
+    },
+    {
+      "macro": "TriNPartial",
+      "value": "7",
+      "kind": "exact_design",
+      "source": "r16b_triaxis/R16B_TRIAXIS_CERTIFICATE.md (chain_N3 + 2x chain_N2 => N=7)",
+      "path": null
+    },
+    {
+      "macro": "TriNFull",
+      "value": "8",
+      "kind": "exact_design",
+      "source": "r16b_triaxis/R16B_TRIAXIS_CERTIFICATE.md (2x chain_N3 + chain_N2 => N=8)",
+      "path": null
+    },
+    {
+      "macro": "AoneNuTwo",
+      "value": "3",
+      "kind": "json",
+      "source": "r16b_triaxis/r16b_a1_svd_verify.json",
+      "path": "chains|chain_N2|nU"
+    },
+    {
+      "macro": "AoneNuThree",
+      "value": "15",
+      "kind": "json",
+      "source": "r16b_triaxis/r16b_a1_svd_verify.json",
+      "path": "chains|chain_N3|nU"
+    },
+    {
+      "macro": "AoneNuFour",
+      "value": "91",
+      "kind": "json",
+      "source": "r16b_triaxis/r16b_a1_svd_verify.json",
+      "path": "chains|chain_N4|nU"
+    },
+    {
+      "macro": "AoneKerTwo",
+      "value": "2",
+      "kind": "json",
+      "source": "r16b_triaxis/r16b_a1_svd_verify.json",
+      "path": "chains|chain_N2|dim_ker_r1_commutant"
+    },
+    {
+      "macro": "AoneKerThree",
+      "value": "1",
+      "kind": "json",
+      "source": "r16b_triaxis/r16b_a1_svd_verify.json",
+      "path": "chains|chain_N3|dim_ker_r1_commutant"
+    },
+    {
+      "macro": "AoneKerFour",
+      "value": "1",
+      "kind": "json",
+      "source": "r16b_triaxis/r16b_a1_svd_verify.json",
+      "path": "chains|chain_N4|dim_ker_r1_commutant"
+    },
+    {
+      "macro": "AoneSvTwo",
+      "value": "5.56e-17",
+      "kind": "json",
+      "source": "r16b_triaxis/r16b_a1_svd_verify.json",
+      "path": "chains|chain_N2|sigma_min_B_aug_r1"
+    },
+    {
+      "macro": "AoneSvThree",
+      "value": "2.81e-02",
+      "kind": "json",
+      "source": "r16b_triaxis/r16b_a1_svd_verify.json",
+      "path": "chains|chain_N3|sigma_min_B_aug_r1"
+    },
+    {
+      "macro": "AoneSvFour",
+      "value": "7.90e-02",
+      "kind": "json",
+      "source": "r16b_triaxis/r16b_a1_svd_verify.json",
+      "path": "chains|chain_N4|sigma_min_B_aug_r1"
+    },
+    {
+      "macro": "AoneGapThree",
+      "value": "5.78e-02",
+      "kind": "json",
+      "source": "r16b_triaxis/r16b_a1_svd_verify.json",
+      "path": "chains|chain_N3|sigma_gap_L_r1"
+    },
+    {
+      "macro": "AoneGapFour",
+      "value": "7.91e-02",
+      "kind": "json",
+      "source": "r16b_triaxis/r16b_a1_svd_verify.json",
+      "path": "chains|chain_N4|sigma_gap_L_r1"
+    },
+    {
+      "macro": "Dvac",
+      "value": "0.405465",
+      "kind": "exact_formula",
+      "source": "ln(3/2) exact vacuum link length (Paper II / R16 sec.3 R-6)",
+      "path": null
+    },
+    {
+      "macro": "DarkKfourM",
+      "value": "0.264648",
+      "kind": "json",
+      "source": "r10_6/pr_p4_6a_u5_3d_cluster_halo.json",
+      "path": "part1_tetrahedral_K4_3d_cluster_family|isotropic_1shell_K4_plus_4spokes_N8|NESS_by_r|r=0.0|per_spoke_m_halo"
+    },
+    {
+      "macro": "DarkKfourSig",
+      "value": "-0.248043",
+      "kind": "json",
+      "source": "r10_6/pr_p4_6a_u5_3d_cluster_halo.json",
+      "path": "part1_tetrahedral_K4_3d_cluster_family|isotropic_1shell_K4_plus_4spokes_N8|NESS_by_r|r=0.0|per_spoke_Sigma_agr"
+    },
+    {
+      "macro": "DarkKfourPzero",
+      "value": "0.1624363",
+      "kind": "json",
+      "source": "r10_6/pr_p4_6a_u5_3d_cluster_halo.json",
+      "path": "derived (Sigma_agr + 1 - M)/3 from K4+4spokes r=0"
+    },
+    {
+      "macro": "DarkKfourC",
+      "value": "-0.6331404",
+      "kind": "json",
+      "source": "r10_6/pr_p4_6a_u5_3d_cluster_halo.json",
+      "path": "derived 2*M - 1 - p0 from K4+4spokes r=0"
+    },
+    {
+      "macro": "DarkKfourD",
+      "value": "1.15021",
+      "kind": "json",
+      "source": "r10_6/pr_p4_6a_u5_3d_cluster_halo.json",
+      "path": "derived -ln(-C/2) from K4+4spokes r=0"
+    },
+    {
+      "macro": "DarkKfourStretch",
+      "value": "0.7447",
+      "kind": "json",
+      "source": "r10_6/pr_p4_6a_u5_3d_cluster_halo.json",
+      "path": "derived d - ln(3/2) from K4+4spokes r=0"
+    },
+    {
+      "macro": "DarkTriM",
+      "value": "0.211792",
+      "kind": "json",
+      "source": "r10_6/pr_p4_6a_u5_3d_cluster_halo.json",
+      "path": "part2_trihedral_TRI7_3d_cluster_family|TRI7_plus_1spoke_N8_NESS|r=1.0|M_halo_spoke_4_7"
+    },
+    {
+      "macro": "DarkTriSig",
+      "value": "-0.033054",
+      "kind": "json",
+      "source": "r10_6/pr_p4_6a_u5_3d_cluster_halo.json",
+      "path": "part2_trihedral_TRI7_3d_cluster_family|TRI7_plus_1spoke_N8_NESS|r=1.0|halo_spoke_Sigma_agr"
+    },
+    {
+      "macro": "DarkTriPzero",
+      "value": "0.251718",
+      "kind": "json",
+      "source": "r10_6/pr_p4_6a_u5_3d_cluster_halo.json",
+      "path": "derived (Sigma_agr + 1 - M)/3 from TRI7+1spoke r=1"
+    },
+    {
+      "macro": "DarkTriC",
+      "value": "-0.828135",
+      "kind": "json",
+      "source": "r10_6/pr_p4_6a_u5_3d_cluster_halo.json",
+      "path": "derived 2*M - 1 - p0 from TRI7+1spoke r=1"
+    },
+    {
+      "macro": "DarkTriD",
+      "value": "0.8817",
+      "kind": "json",
+      "source": "r10_6/pr_p4_6a_u5_3d_cluster_halo.json",
+      "path": "derived -ln(-C/2) from TRI7+1spoke r=1"
+    },
+    {
+      "macro": "DarkTriStretch",
+      "value": "0.4763",
+      "kind": "json",
+      "source": "r10_6/pr_p4_6a_u5_3d_cluster_halo.json",
+      "path": "derived d - ln(3/2) from TRI7+1spoke r=1"
+    }
+  ]
+}

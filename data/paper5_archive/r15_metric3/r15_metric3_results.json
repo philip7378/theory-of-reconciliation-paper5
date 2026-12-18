@@ -1,0 +1,658 @@
+{
+ "anchors.tri7_rebuild_max_dev": 6.217248937900877e-15,
+ "legA": {
+  "chain_N6": {
+   "K23_nn": 0.668483156188074,
+   "K24": 0.23009367681498819,
+   "nn_vs_bulk_2over3_dev": 0.0018164895214073384,
+   "K24_vs_bulk_2over9": 0.007871454592765975,
+   "raw_M_openchain": 0.6637806041086798,
+   "ln2": 0.6931471805599453,
+   "raw_M_dev_vs_ln2": 0.029366576451265503,
+   "unit_intercept_Mprime": 0.0,
+   "note": "open-chain boundary corrections: nn kernel 0.28% off the bulk 2*3^-1; separation-2 kernel enhanced by boundary (0.2301 vs 2/9); raw M = 0.6640 vs bulk ln2 (4.2% open-boundary class)"
+  },
+  "sealed_acceptance_crosscheck": {
+   "raw_M_by_split_all_ln43": true,
+   "M_equals_ln_p": {
+    "1.3333333333333333": true,
+    "2.0": true,
+    "2.5": true
+   },
+   "primitive_max_abs_M": 3.552713678800501e-15,
+   "unit_intercept_K0": true,
+   "per_link_increment_ln3": 1.0986122886681098
+  },
+  "r1_coincidence_fence": {
+   "K_nn_moduleB": 0.668483156188074,
+   "K_nn_infinite_chain": 0.6666666666666666,
+   "vector_tier_rate_r1_paperI_thm8": 0.6666666666666666,
+   "numerically_equal_at_n1": true,
+   "fence": "|C(1)|/2 = 2/3 (the n.n. kernel, infinite chain) and r_1 = 2/3 (the vector-tier extension rate, Paper I Thm 8 r_k=(1,2/3,1/3)) are DIFFERENT objects numerically equal at n=1 -- Gate-O conflation hazard, registered"
+  },
+  "m2_over_m1": {
+   "m1_ln3over2": 0.4054651081081644,
+   "m2_ln3": 1.0986122886681098,
+   "ratio": 2.709511291351455,
+   "target": 2.709511,
+   "abs_err": 2.9135145496184123e-07
+  },
+  "synthetic_rows_role": {
+   "TRIPOD_4_Dscale_defect": 5.344545353840297e-15,
+   "WEDGE_5_Dscale_defect": 1.0764843154306896,
+   "declared": "the sealed synthetic constructions already carry unit-intercept link weights (LN3) with the register-stub d_link as the one Class-R anchor; the synthetic record IS the tail-class contrast of record; no synthetic recompute licensed"
+  },
+  "k32_provenance": {
+   "stub_cAO": -0.197674,
+   "d_from_stub": 1.6211360698465926,
+   "record_d_link": 1.621134,
+   "delta": 2.0698465925672593e-06,
+   "fence": "Gate-O class drift between the papers' stub value and the in-chat record"
+  }
+ },
+ "legB": {
+  "Y_L1": {
+   "N": 4,
+   "L": 1,
+   "lam0": 0.15287291161696334,
+   "dim_gs": 1,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "arm_tail": {
+    "K_by_n": [
+     0.6472975526546125
+    ],
+    "r_arm": null,
+    "p_arm": null,
+    "lambda_arm_perbond": null,
+    "fit_max_resid": null
+   },
+   "cross_tail": {
+    "pairs_symmetric_depth": [
+     [
+      1,
+      1,
+      2,
+      0.48063088598794623
+     ]
+    ]
+   },
+   "M_raw_depth1": -0.1372426963109632
+  },
+  "Y_L2": {
+   "N": 7,
+   "L": 2,
+   "lam0": 0.20061274709918542,
+   "dim_gs": 1,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "arm_tail": {
+    "K_by_n": [
+     0.6082541798511806,
+     0.37171213934749836
+    ],
+    "r_arm": 0.6111131689032435,
+    "p_arm": 0.9953216700317654,
+    "lambda_arm_perbond": 0.4924731178072468,
+    "fit_max_resid": null
+   },
+   "cross_tail": {
+    "pairs_symmetric_depth": [
+     [
+      1,
+      1,
+      3,
+      0.3633639774380378
+     ],
+     [
+      2,
+      2,
+      4,
+      0.3699501130147993
+     ]
+    ],
+    "r_c_perbond": 1.0090220264804366,
+    "p_c": 0.35689509329683355,
+    "lambda_c_perbond": -0.008981571143544106,
+    "fit_max_resid": null,
+    "non_geometric_rc_geq_1": true
+   },
+   "tail_fit_quality_note": "L>=3 fit residuals are reported; large residuals (or non-monotone tails) mean the geometric model fails on that axis and the fitted rate/amplitude/M' are formal-only (the r_c>=1 registration rule of the sheet extended at execution to residual-failure mode)",
+   "M_prime": {
+    "value": -1.0029093779015819,
+    "branch": "M'<0",
+    "band_5pct": 0.02462365589036234,
+    "cross_tail_monotone": false,
+    "arm_tail_monotone": true,
+    "fence": "cross tail non-geometric (r_c >= 1 or non-monotone): the formal branch is quoted with the fit-failure fence"
+   },
+   "p_arm_branch": "p_arm~1 (within 5%)",
+   "M_raw_depth1": 0.018025403585998467
+  },
+  "Y_L3": {
+   "N": 10,
+   "L": 3,
+   "lam0": 0.23208451826459225,
+   "dim_gs": 1,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     9
+    ]
+   ],
+   "arm_tail": {
+    "K_by_n": [
+     0.5888417126728567,
+     0.2665967568979072,
+     0.19796407684448641
+    ],
+    "r_arm": 0.5798209603533767,
+    "p_arm": 0.9351733403122954,
+    "lambda_arm_perbond": 0.5450359121418449,
+    "fit_max_resid": 0.16492283553399933
+   },
+   "cross_tail": {
+    "pairs_symmetric_depth": [
+     [
+      1,
+      1,
+      4,
+      0.310902131299807
+     ],
+     [
+      2,
+      2,
+      5,
+      0.1334019363767149
+     ],
+     [
+      3,
+      3,
+      6,
+      0.26291176127029847
+     ]
+    ],
+    "r_c_perbond": 0.9589513587156173,
+    "p_c": 0.26222794233749563,
+    "lambda_c_perbond": 0.04191492622381641,
+    "fit_max_resid": 0.5081877806054211,
+    "non_geometric_rc_geq_1": false
+   },
+   "tail_fit_quality_note": "L>=3 fit residuals are reported; large residuals (or non-monotone tails) mean the geometric model fails on that axis and the fitted rate/amplitude/M' are formal-only (the r_c>=1 registration rule of the sheet extended at execution to residual-failure mode)",
+   "M_prime": {
+    "value": -1.006241971836057,
+    "branch": "M'<0",
+    "band_5pct": 0.027251795607092247,
+    "cross_tail_monotone": false,
+    "arm_tail_monotone": true,
+    "fence": "cross tail non-geometric (r_c >= 1 or non-monotone): the formal branch is quoted with the fit-failure fence"
+   },
+   "p_arm_branch": "p_arm deviates > 5%",
+   "M_raw_depth1": 0.10908136559723802
+  }
+ },
+ "legC1_lc_invariance": {
+  "probe": "d_a -> d_a + ln2 at every vertex (K -> K/2, unit-intercept direction)",
+  "tri7": {
+   "max_theta_and_Smet_dev": 0.3988190552408035,
+   "T_norm_ratio_max_err_vs_2": 1.8330331766290289,
+   "detail": {
+    "GS": {
+     "1": {
+      "theta_dev": 0.2689225654208127,
+      "T_ratio": 2.164560283558414,
+      "S_met_dev": 0.39881905524079864
+     },
+     "2": {
+      "theta_dev": 0.010529493888976615,
+      "T_ratio": 0.16696682337097116,
+      "S_met_dev": 0.015615509239227165
+     },
+     "3": {
+      "theta_dev": 0.26892256542081605,
+      "T_ratio": 2.164560283558411,
+      "S_met_dev": 0.3988190552408035
+     }
+    },
+    "R1": {
+     "1": {
+      "theta_dev": 0.07382781224935187,
+      "T_ratio": 1.558956154939096,
+      "S_met_dev": 0.05860514903132019
+     },
+     "2": {
+      "theta_dev": 0.011580278711811554,
+      "T_ratio": 1.7597353745024964,
+      "S_met_dev": 0.009192524321833595
+     },
+     "3": {
+      "theta_dev": 0.07382781223220469,
+      "T_ratio": 1.5589561549249904,
+      "S_met_dev": 0.05860514901770841
+     }
+    }
+   },
+   "Omega0_gs": 0.6742971828626467,
+   "Omega0_r1": 1.2597495863357757,
+   "S_op_sealed": {
+    "GS": 0.3619232102504666,
+    "R1": 0.6662684396810764
+   },
+   "S_op_structural_note": "state-level variances on K_rot operators -- no frame/d content; carried from sealed r14 record, invariant by construction",
+   "pass_1e9": false
+  },
+  "wedge": {
+   "anchor_deg_dev_vs_r14b": 5.968558980384842e-13,
+   "max_theta_dev": 0.146268805276903,
+   "max_T_ratio_err_vs_2": 1.9999999999999991,
+   "zeroability_verdicts_match": false,
+   "detail": {
+    "C3": {
+     "theta_dev": 0.146268805276903,
+     "T_ratio": 1.7298765946505277,
+     "T_gauge_min_ratio": 1.7409286788876015,
+     "zeroable_v1": false,
+     "zeroable_probe": false,
+     "T_gauge_min_v1": 1.743489051466859,
+     "T_gauge_min_probe": 3.0352900910251965
+    },
+    "C4a": {
+     "theta_dev": 0.10407079848338663,
+     "T_ratio": 1.358707210377039,
+     "T_gauge_min_ratio": 1.59543302925427e-15,
+     "zeroable_v1": false,
+     "zeroable_probe": true,
+     "T_gauge_min_v1": 0.4264512324661299,
+     "T_gauge_min_probe": 6.803743816426546e-16
+    },
+    "C4b": {
+     "theta_dev": 0.04202549327083194,
+     "T_ratio": 1.3587072103770386,
+     "T_gauge_min_ratio": 8.852516171797852e-16,
+     "zeroable_v1": false,
+     "zeroable_probe": true,
+     "T_gauge_min_v1": 0.42645123246612904,
+     "T_gauge_min_probe": 3.775166431889533e-16
+    }
+   },
+   "pass_1e9": false
+  },
+  "verdict": {
+   "sealed_prediction_outcome": "FAILED the invariance prediction (falsifier fired)",
+   "finding": "the ADDITIVE +ln2 (unit-intercept direction) probe is NOT a uniform frame rescale in the sealed S = d (x) d Gamma convention: it distorts anisotropic vertex frames (corner register frames) non-uniformly, so theta_LC, S_met, T ratios and the wedge C4 zeroability verdicts MOVE -- the LC/torsion instruments are convention-sensitive at verdict level under an inadmissible blanket amplitude shift",
+   "diagnostic": "the MULTIPLICATIVE d->2d probe (the actual frame-rescale theorem) verified separately above"
+  },
+  "diagnostic_multiplicative_probe": {
+   "probe": "d_a -> 2*d_a (S -> 4S, E -> 2E at every vertex: the uniform frame rescale -- the theorem's own test)",
+   "status": "POST-FALSIFIER DIAGNOSTIC (not the sealed prediction; run to attribute the additive-probe firing)",
+   "tri7": {
+    "max_theta_Smet_dev": 0.0,
+    "T_ratio_err_vs_2": 0.0,
+    "detail": {
+     "GS": {
+      "1": {
+       "theta_dev": 0.0,
+       "T_ratio": 2.0
+      },
+      "2": {
+       "theta_dev": 0.0,
+       "T_ratio": 2.0
+      },
+      "3": {
+       "theta_dev": 0.0,
+       "T_ratio": 2.0
+      }
+     },
+     "R1": {
+      "1": {
+       "theta_dev": 0.0,
+       "T_ratio": 2.0
+      },
+      "2": {
+       "theta_dev": 0.0,
+       "T_ratio": 2.0
+      },
+      "3": {
+       "theta_dev": 0.0,
+       "T_ratio": 2.0
+      }
+     }
+    },
+    "pass_1e9": true
+   },
+   "wedge": {
+    "max_theta_dev": 0.0,
+    "zeroability_match": true,
+    "detail": {
+     "C3": {
+      "theta_dev": 0.0,
+      "T_gauge_min_ratio": 2.0,
+      "zeroable_v1": false,
+      "zeroable_probe": false
+     },
+     "C4a": {
+      "theta_dev": 0.0,
+      "T_gauge_min_ratio": 2.0,
+      "zeroable_v1": false,
+      "zeroable_probe": false
+     },
+     "C4b": {
+      "theta_dev": 0.0,
+      "T_gauge_min_ratio": 2.0,
+      "zeroable_v1": false,
+      "zeroable_probe": false
+     }
+    },
+    "pass_1e9": true
+   }
+  }
+ },
+ "legC2_wedge_fragility": {
+  "anchor_v1_defect": -0.0,
+  "sealed_v1_defect": 8.584086192709681e-15,
+  "anchor_abs_err": 8.584086192709681e-15,
+  "probe": "w_e -> w_e + ln2 (chords rebuilt from shifted d's, same Gamma)",
+  "plus_ln2_defect": 1.6416550935362836e-14,
+  "branch": "SURVIVES (structural)"
+ },
+ "legC3_telemetry": {
+  "K4": {
+   "v1": {
+    "raw": {
+     "max_tri_violation": 0.0,
+     "mds_defect_pct": -0.0,
+     "roundness_l3_over_l1": 0.9999999999999986
+    },
+    "d_int": {
+     "max_tri_violation": 0.0,
+     "mds_defect_pct": -0.0,
+     "roundness_l3_over_l1": 0.9999999999999986
+    },
+    "D_scale": {
+     "max_tri_violation": 0.0,
+     "mds_defect_pct": -0.0,
+     "roundness_l3_over_l1": 0.9999999999999986
+    }
+   },
+   "plus_ln2": {
+    "raw": {
+     "max_tri_violation": 0.0,
+     "mds_defect_pct": -0.0,
+     "roundness_l3_over_l1": 0.9999999999999994
+    },
+    "d_int": {
+     "max_tri_violation": 0.0,
+     "mds_defect_pct": -0.0,
+     "roundness_l3_over_l1": 0.9999999999999994
+    },
+    "D_scale": {
+     "max_tri_violation": 0.0,
+     "mds_defect_pct": -0.0,
+     "roundness_l3_over_l1": 0.9999999999999994
+    }
+   },
+   "raw_minus_ln2_admissible": true,
+   "edges_with_absC_gt_1": []
+  },
+  "house_N5": {
+   "v1": {
+    "raw": {
+     "max_tri_violation": 2.3838864578167933,
+     "mds_defect_pct": 37.69006748274652,
+     "roundness_l3_over_l1": 7.789352512783951e-17
+    },
+    "d_int": {
+     "max_tri_violation": 0.0,
+     "mds_defect_pct": 22.13275548614699,
+     "roundness_l3_over_l1": 9.613259874105407e-17
+    },
+    "D_scale": {
+     "max_tri_violation": 0.0,
+     "mds_defect_pct": 12.284348665316656,
+     "roundness_l3_over_l1": 0.04301293239593645
+    }
+   },
+   "plus_ln2": {
+    "raw": {
+     "max_tri_violation": 1.6907392772568477,
+     "mds_defect_pct": 28.346380104745567,
+     "roundness_l3_over_l1": 0.014240367567422176
+    },
+    "d_int": {
+     "max_tri_violation": 2.220446049250313e-16,
+     "mds_defect_pct": 11.928334408549242,
+     "roundness_l3_over_l1": 2.6680100094680935e-17
+    },
+    "D_scale": {
+     "max_tri_violation": 0.0,
+     "mds_defect_pct": 8.010597877044933,
+     "roundness_l3_over_l1": 0.19045043102008882
+    }
+   },
+   "raw_minus_ln2_admissible": false,
+   "edges_with_absC_gt_1": [
+    "(0,1)",
+    "(2,3)",
+    "(3,0)",
+    "(1,4)",
+    "(2,4)"
+   ]
+  },
+  "corner_wedge_5v": {
+   "v1": {
+    "raw": {
+     "max_tri_violation": 0.1177830356563847,
+     "mds_defect_pct": 9.482769037866847,
+     "roundness_l3_over_l1": 0.16364874402541577
+    },
+    "d_int": {
+     "max_tri_violation": 1.1102230246251565e-16,
+     "mds_defect_pct": 4.898426075388265,
+     "roundness_l3_over_l1": 0.1287324198120959
+    },
+    "D_scale": {
+     "max_tri_violation": 0.0,
+     "mds_defect_pct": -0.0,
+     "roundness_l3_over_l1": 0.04334819775896843
+    }
+   },
+   "plus_ln2": {
+    "raw": {
+     "max_tri_violation": 0.0,
+     "mds_defect_pct": -0.0,
+     "roundness_l3_over_l1": 0.3075781940777542
+    },
+    "d_int": {
+     "max_tri_violation": 1.1102230246251565e-16,
+     "mds_defect_pct": 14.525563539298272,
+     "roundness_l3_over_l1": 0.19868394280316976
+    },
+    "D_scale": {
+     "max_tri_violation": 0.0,
+     "mds_defect_pct": 1.6416550935362836e-14,
+     "roundness_l3_over_l1": 0.19555538614220644
+    }
+   },
+   "raw_minus_ln2_admissible": false,
+   "edges_with_absC_gt_1": [
+    "(0,3)",
+    "(0,4)"
+   ]
+  },
+  "TRI_7": {
+   "v1": {
+    "raw": {
+     "max_tri_violation": 0.01876186535469776,
+     "mds_defect_pct": 13.050568559887898,
+     "roundness_l3_over_l1": 0.3844502752949232
+    },
+    "d_int": {
+     "max_tri_violation": 5.551115123125783e-17,
+     "mds_defect_pct": 29.556231945941953,
+     "roundness_l3_over_l1": 0.5490355114497814
+    },
+    "D_scale": {
+     "max_tri_violation": 0.0,
+     "mds_defect_pct": 30.618161563236878,
+     "roundness_l3_over_l1": 0.893636948941722
+    }
+   },
+   "plus_ln2": {
+    "raw": {
+     "max_tri_violation": 0.0,
+     "mds_defect_pct": 0.886878145190565,
+     "roundness_l3_over_l1": 0.5395563596525335
+    },
+    "d_int": {
+     "max_tri_violation": 2.220446049250313e-16,
+     "mds_defect_pct": 30.374308861101657,
+     "roundness_l3_over_l1": 0.5051740888724116
+    },
+    "D_scale": {
+     "max_tri_violation": 2.220446049250313e-16,
+     "mds_defect_pct": 31.38077443457945,
+     "roundness_l3_over_l1": 0.8931121464619953
+    }
+   },
+   "raw_minus_ln2_admissible": false,
+   "edges_with_absC_gt_1": [
+    "(0,1)",
+    "(0,2)",
+    "(0,3)",
+    "(1,4)",
+    "(4,2)",
+    "(2,5)",
+    "(5,3)",
+    "(3,6)",
+    "(6,1)"
+   ]
+  },
+  "strip": {
+   "v1": {
+    "raw": {
+     "max_tri_violation": 0.19283658905483952,
+     "mds_defect_pct": 17.361106799386572,
+     "roundness_l3_over_l1": 0.10954616628280223
+    },
+    "d_int": {
+     "max_tri_violation": 5.551115123125783e-17,
+     "mds_defect_pct": 18.880852746672073,
+     "roundness_l3_over_l1": 0.042123872479492355
+    },
+    "D_scale": {
+     "max_tri_violation": 5.551115123125783e-17,
+     "mds_defect_pct": 26.1682421667073,
+     "roundness_l3_over_l1": 0.5687940129126635
+    }
+   },
+   "plus_ln2": {
+    "raw": {
+     "max_tri_violation": 0.0,
+     "mds_defect_pct": 3.588500912863767,
+     "roundness_l3_over_l1": 0.2834919266186182
+    },
+    "d_int": {
+     "max_tri_violation": 1.1102230246251565e-16,
+     "mds_defect_pct": 21.80478226950954,
+     "roundness_l3_over_l1": 0.06089909432254305
+    },
+    "D_scale": {
+     "max_tri_violation": 0.0,
+     "mds_defect_pct": 24.103858927738365,
+     "roundness_l3_over_l1": 0.32767742666178207
+    }
+   },
+   "raw_minus_ln2_admissible": false,
+   "edges_with_absC_gt_1": [
+    "(0,1)",
+    "(1,2)",
+    "(2,3)",
+    "(3,0)",
+    "(2,4)",
+    "(4,5)",
+    "(5,3)"
+   ]
+  },
+  "strip_T3class_ratio": {
+   "long_over_short_v1": 2.94915163511858,
+   "long_over_short_plus_ln2": 2.270937847195068,
+   "note": "(0,5) across-plaquette 2-hop vs (0,1) within-plaquette 1-hop; the registered dumbbell 1.5648 T3 object lives in the PR-LAT-1 record (cell data not in this sandbox) and stays certified (do-not-correct class)"
+  }
+ },
+ "provenance": {
+  "date": "2026-12-03",
+  "gate": "PR-METRIC-3 / SCALE-TOWER-2",
+  "prereg": "r15_metric3/PR_METRIC3_SCALETOWER2.md (sha256 57f182a3a57eec1f369d8c41ab46b21d4d38793523f96849cb1fe3d71caea8bb, pushed before execution)",
+  "instrument": "scripts/r15_metric3_executor.py",
+  "no_retrofit": "zero edits to sealed r11-r14b files; zero C8 compute",
+  "runtime_s": 82.94738507270813
+ }
+}

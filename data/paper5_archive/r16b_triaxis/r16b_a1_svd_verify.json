@@ -1,0 +1,165 @@
+{
+  "schema": "r16b_a1_svd_verify_v1",
+  "description": "Standalone basis-invariant Hilbert-Schmidt SVD verification of the r16b A1 cell-design adjudication at drive r=1 on open spin-1 chains chain_N2, chain_N3, chain_N4.",
+  "operator_definition": {
+    "space": "SU(2)-invariant commutant End_{SU(2)}(H) equipped with Hilbert-Schmidt inner product",
+    "L_r1": "L(r=1)(rho) = -i[H_XXX, rho] + sum_b (sum_a L_{b,a} rho L_{b,a}^dag - 1/2 {P2_b, rho})",
+    "B_aug_r1": "Vertical stack [L(r=1); tr_HS^T] enforcing trace normalization Tr(rho) = 1",
+    "note_legacy_minv": "Legacy PrunedNess bordered(r=1) o minv singular values (3.16e6, 1.94, 5.33e-23 for N=2; 9.80e-2 for N=3; 3.81e-2 for N=4) used a basis-dependent diagonal preconditioner minv with floor 1e-6; the basis-invariant HS operator B_aug(r=1) confirms the identical rank verdict (singular iff N=2; nonsingular unique NESS for N=3, 4) with zero basis ambiguity."
+  },
+  "chains": {
+    "chain_N2": {
+      "cell": "chain_N2",
+      "N": 2,
+      "edges": [
+        [
+          0,
+          1
+        ]
+      ],
+      "r": 1.0,
+      "nU": 3,
+      "J_multiplicities": {
+        "2": 1,
+        "1": 1,
+        "0": 1
+      },
+      "trace_preservation_max_abs": 2.6645352591003757e-15,
+      "dim_ker_r0_commutant": 2,
+      "dim_ker_r1_commutant": 2,
+      "sv_L_r1_smallest_5": [
+        1.632993161855451,
+        6.409875621278545e-17,
+        4.807406715958912e-17
+      ],
+      "sv_B_aug_r1_smallest_5": [
+        3.2659863237109037,
+        0.9999999999999991,
+        5.559478185134526e-17
+      ],
+      "sigma_min_B_aug_r1": 5.559478185134526e-17,
+      "sigma_gap_L_r1": 6.409875621278545e-17,
+      "verdict": "singular",
+      "unique_ness_r1": false,
+      "legacy_precond_minv_floor1e6_sv": [
+        3162277.660172332,
+        1.9436506316126698,
+        1.2772532845596992e-11
+      ]
+    },
+    "chain_N3": {
+      "cell": "chain_N3",
+      "N": 3,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "r": 1.0,
+      "nU": 15,
+      "J_multiplicities": {
+        "3": 1,
+        "2": 2,
+        "1": 3,
+        "0": 1
+      },
+      "trace_preservation_max_abs": 2.6645352591003757e-15,
+      "dim_ker_r0_commutant": 2,
+      "dim_ker_r1_commutant": 1,
+      "sv_L_r1_smallest_5": [
+        1.3402660177437127,
+        0.9249306078956602,
+        0.41594908906063977,
+        0.057818292388500836,
+        1.706674675017635e-17
+      ],
+      "sv_B_aug_r1_smallest_5": [
+        1.3402660177437122,
+        1.0618755174259824,
+        0.8850135414822383,
+        0.2572157328044488,
+        0.02812548763787761
+      ],
+      "sigma_min_B_aug_r1": 0.02812548763787761,
+      "sigma_gap_L_r1": 0.057818292388500836,
+      "verdict": "nonsingular",
+      "unique_ness_r1": true
+    },
+    "chain_N4": {
+      "cell": "chain_N4",
+      "N": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "r": 1.0,
+      "nU": 91,
+      "J_multiplicities": {
+        "4": 1,
+        "3": 3,
+        "2": 6,
+        "1": 6,
+        "0": 3
+      },
+      "trace_preservation_max_abs": 5.773159728050814e-15,
+      "dim_ker_r0_commutant": 2,
+      "dim_ker_r1_commutant": 1,
+      "sv_L_r1_smallest_5": [
+        0.48669581270327206,
+        0.43191779426411003,
+        0.28613195374266776,
+        0.07913088983302342,
+        9.190501907421409e-17
+      ],
+      "sv_B_aug_r1_smallest_5": [
+        0.5971257541653036,
+        0.43191779426411003,
+        0.37028359380672005,
+        0.20556367143908455,
+        0.07903990460261215
+      ],
+      "sigma_min_B_aug_r1": 0.07903990460261215,
+      "sigma_gap_L_r1": 0.07913088983302342,
+      "verdict": "nonsingular",
+      "unique_ness_r1": true
+    }
+  },
+  "checks": {
+    "total": 4,
+    "passed": 4,
+    "all_pass": true,
+    "items": [
+      {
+        "id": "A1.chain_N2_singular",
+        "pass": true
+      },
+      {
+        "id": "A1.chain_N3_nonsingular",
+        "pass": true
+      },
+      {
+        "id": "A1.chain_N4_nonsingular",
+        "pass": true
+      },
+      {
+        "id": "A1.trace_preservation",
+        "pass": true
+      }
+    ]
+  }
+}

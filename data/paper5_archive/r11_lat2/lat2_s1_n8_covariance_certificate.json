@@ -1,0 +1,143 @@
+{
+ "tag": "LAT2_S1_N8_COVARIANCE_CERTIFICATE",
+ "N8_asym_cell": {
+  "Sx": {
+   "max_abs_commutator": 2.8983748427382927e-13,
+   "max_relative": 5.878551671128489e-16,
+   "worst_probe": "H_G^2/r=1"
+  },
+  "Sy": {
+   "max_abs_commutator": 2.8983748427382927e-13,
+   "max_relative": 5.878551671128489e-16,
+   "worst_probe": "H_G^2/r=1"
+  },
+  "Sz": {
+   "max_abs_commutator": 4.4938668397781776e-14,
+   "max_relative": 2.9698477963604478e-15,
+   "worst_probe": "random_sparse_2/r=1"
+  }
+ },
+ "N8_probes": [
+  "H_G",
+  "P2_G",
+  "Sig_G",
+  "H_G@P2_G",
+  "H_G^2",
+  "P2_G^2",
+  "Sig_G^2",
+  "H_G@Sig_G",
+  "random_sparse_0",
+  "random_sparse_1",
+  "random_sparse_2"
+ ],
+ "N6_asym_cell": {
+  "Sx": {
+   "max_abs_commutator": 3.592459381734991e-14,
+   "max_relative": 1.4515789867965881e-15,
+   "worst_probe": "dense_random_2/r=1"
+  },
+  "Sy": {
+   "max_abs_commutator": 3.557151798805476e-14,
+   "max_relative": 1.3779260221137013e-15,
+   "worst_probe": "dense_random_1/r=1"
+  },
+  "Sz": {
+   "max_abs_commutator": 7.184918763469982e-14,
+   "max_relative": 3.2535358725769305e-15,
+   "worst_probe": "dense_random_0/r=1"
+  }
+ },
+ "N5_anchor_vs_NessSolver": {
+  "r=0": {
+   "sparse_vs_dense_full_image_max": 1.0851826666857713e-14
+  },
+  "r=1": {
+   "sparse_vs_dense_full_image_max": 2.368733089206314e-14
+  }
+ },
+ "provenance": {
+  "edges_N8": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    3,
+    6
+   ],
+   [
+    6,
+    7
+   ]
+  ],
+  "edges_N6": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    5
+   ]
+  ],
+  "generators": [
+   "Sx_tot",
+   "Sy_tot",
+   "Sz_tot"
+  ],
+  "probe_classes_N8": [
+   "invariant scalars (H_G, P2_G, Sig_G, products)",
+   "random Hermitian sparse x3"
+  ],
+  "probe_classes_N6": [
+   "dense random Hermitian x4",
+   "H_G dense"
+  ],
+  "r_values": [
+   0,
+   1
+  ],
+  "certificate_definition": "max | L_r([S_g,X]) - [S_g, L_r(X)] | over probes, r in {0,1}, g in {Sx,Sy,Sz}; relative = / max|L_r(X)|",
+  "wall_time_s": 235.1
+ }
+}

@@ -1,0 +1,217 @@
+{
+ "tag": "LAT2_S1_N8_RERUN",
+ "rtol": 1e-13,
+ "r0": {
+  "stat": 2.964212127707158e-14,
+  "herm": 0.0,
+  "tr": 1.0000000000000002,
+  "gmres_iters": 39,
+  "info": 0,
+  "gmres_hist_tail": [
+   2.6206483201000173e-13,
+   1.175380129167186e-13,
+   5.279958575650578e-14
+  ],
+  "restart": 60,
+  "dim_ker_MG_full": 0,
+  "t_solve": 69.39803695678711
+ },
+ "r1_rung1": {
+  "rtol": 1e-12,
+  "stat": 1.501890666412499e-12,
+  "herm": 0.0,
+  "tr": 0.9999999999999521,
+  "gmres_iters": 176,
+  "info": 0,
+  "t_solve": 313.77348041534424
+ },
+ "r1": {
+  "stat": 1.722242547148079e-13,
+  "herm": 0.0,
+  "tr": 1.000000000000006,
+  "gmres_iters": 199,
+  "info": 0,
+  "gmres_hist_tail": [
+   1.2345993102549455e-13,
+   1.0569671929231843e-13,
+   9.159608494201532e-14
+  ],
+  "restart": 60,
+  "warm_start": "rung-1 solution at rtol 1e-12",
+  "t_solve": 340.44371581077576
+ },
+ "edges": [
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   5,
+   3
+  ],
+  [
+   3,
+   6
+  ],
+  [
+   6,
+   7
+  ]
+ ],
+ "nU": 227475,
+ "covariance_certificate": {
+  "N8_cell": {
+   "Sx": {
+    "max_abs_commutator": 2.8983748427382927e-13,
+    "max_relative": 5.878551671128489e-16,
+    "worst_probe": "H_G^2/r=1"
+   },
+   "Sy": {
+    "max_abs_commutator": 2.8983748427382927e-13,
+    "max_relative": 5.878551671128489e-16,
+    "worst_probe": "H_G^2/r=1"
+   },
+   "Sz": {
+    "max_abs_commutator": 4.4938668397781776e-14,
+    "max_relative": 2.9698477963604478e-15,
+    "worst_probe": "random_sparse_2/r=1"
+   }
+  },
+  "N6_dense": {
+   "Sx": {
+    "max_abs_commutator": 3.592459381734991e-14,
+    "max_relative": 1.4515789867965881e-15,
+    "worst_probe": "dense_random_2/r=1"
+   },
+   "Sy": {
+    "max_abs_commutator": 3.557151798805476e-14,
+    "max_relative": 1.3779260221137013e-15,
+    "worst_probe": "dense_random_1/r=1"
+   },
+   "Sz": {
+    "max_abs_commutator": 7.184918763469982e-14,
+    "max_relative": 3.2535358725769305e-15,
+    "worst_probe": "dense_random_0/r=1"
+   }
+  },
+  "N5_anchor_vs_NessSolver": {
+   "r=0": {
+    "sparse_vs_dense_full_image_max": 1.0851826666857713e-14
+   },
+   "r=1": {
+    "sparse_vs_dense_full_image_max": 2.368733089206314e-14
+   }
+  },
+  "provenance": {
+   "edges_N8": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "edges_N6": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "generators": [
+    "Sx_tot",
+    "Sy_tot",
+    "Sz_tot"
+   ],
+   "probe_classes_N8": [
+    "invariant scalars (H_G, P2_G, Sig_G, products)",
+    "random Hermitian sparse x3"
+   ],
+   "probe_classes_N6": [
+    "dense random Hermitian x4",
+    "H_G dense"
+   ],
+   "r_values": [
+    0,
+    1
+   ],
+   "certificate_definition": "max | L_r([S_g,X]) - [S_g, L_r(X)] | over probes, r in {0,1}, g in {Sx,Sy,Sz}; relative = / max|L_r(X)|",
+   "wall_time_s": 235.1
+  }
+ },
+ "provenance": {
+  "supersedes": "the rtol 1e-10 test-leg in lat2_s1_n8_reach.json (n8 block) as the acceptance-of-record for the N=8 reach rows",
+  "r11_disposition_sec3c": "items 1 (rtol 1e-13 re-run) + 2 (weak SU(2) covariance certificate) both executed",
+  "solver": "PrunedNess (pr53_solver) restart=60 memory-forced (disclosed), blockwise per-J commutant residual readout, warm ladder 1e-12 -> 1e-13 for r=1",
+  "instrument": "scripts/lat2_s1_n8_rerun.py + scripts/lat2_s1_n8_covariance_cert.py"
+ }
+}

@@ -1,0 +1,134 @@
+{
+  "block": "P5-E6",
+  "prereg_sha256": "909e766bcc7c7282d22b08ee5be5bbc179ae3d1e1b5d98630f7df6bb09247bae",
+  "E6a_tident_and_R6": {
+    "det_Bh": 6.0,
+    "det_Bm": 3.0000000000000004,
+    "eos_max_abs": 4.440892098500626e-16,
+    "tident_json_checks": "61/61 PASS",
+    "R6_K4_stretch": 0.7447452308545446,
+    "R6_TRI7_stretch": 0.4762612491740156,
+    "d_vac_ln_3_over_2": 0.4054651081081644
+  },
+  "E6a_exit_b_tip_control": {
+    "chains": {
+      "chain_P5": {
+        "M_bar_r1": 0.23351100531771196,
+        "M_b": [
+          0.04686135720936002,
+          0.06989414544949618,
+          0.06989414544949665,
+          0.04686135720935909
+        ],
+        "Sigma_b": [
+          0.06729581487816017,
+          0.1028519795179389,
+          0.10285197951793706,
+          0.06729581487815936
+        ],
+        "max_abs_Sigma": 0.1028519795179389,
+        "unreduced_res": 3.0651675506860196e-15
+      },
+      "chain_P6": {
+        "M_bar_r1": 0.5498793381975199,
+        "M_b": [
+          0.07799512721177249,
+          0.13779731043954796,
+          0.11829446289487892,
+          0.13779731043954804,
+          0.07799512721177244
+        ],
+        "Sigma_b": [
+          0.33438742812881217,
+          0.12653910133268875,
+          0.16228776300487638,
+          0.12653910133268859,
+          0.3343874281288125
+        ],
+        "max_abs_Sigma": 0.3343874281288125,
+        "unreduced_res": 6.770980046304141e-16
+      }
+    },
+    "tip_ctrl_json_keys": [
+      "chains",
+      "tip_matched"
+    ]
+  },
+  "E6a_R1_and_A1_SVD": {
+    "R1_max_abs_Tr_WG": 3.410605131648481e-13,
+    "P5_C4_4_A1_SVD_live": {
+      "chain_N2": {
+        "nU": 3,
+        "dim_ker_L": 2,
+        "sigma_min_B_aug": 0.0,
+        "sigma_nU_minus_1_L": 0.0
+      },
+      "chain_N3": {
+        "nU": 15,
+        "dim_ker_L": 1,
+        "sigma_min_B_aug": 0.028125487637877516,
+        "sigma_nU_minus_1_L": 0.057818292388501294
+      },
+      "chain_N4": {
+        "nU": 91,
+        "dim_ker_L": 1,
+        "sigma_min_B_aug": 0.07903990460261204,
+        "sigma_nU_minus_1_L": 0.07913088983302356
+      }
+    }
+  },
+  "E6a_paper5_97_macros": {
+    "n_macros": 97,
+    "n_json_files": 14,
+    "all_synced": true
+  },
+  "E6b_asymptotic_honesty_probe": {
+    "open_expansion_N2_to_N3_tau2": {
+      "M0_old_bond": 0.0776240959224713,
+      "M1_new_bond": 0.11115800948170917,
+      "ratio_M0_over_M1": 0.6983221117794862,
+      "n_active_nonzero_eigenmodes_gt_1e4": 9,
+      "active_modes": [
+        {
+          "rate": 0.3876714104575128,
+          "weight_abs": 0.2975071236393484
+        },
+        {
+          "rate": 0.41666666666666663,
+          "weight_abs": 0.06515479401353406
+        },
+        {
+          "rate": 0.5833333333333334,
+          "weight_abs": 0.04384017165025564
+        },
+        {
+          "rate": 0.5833333333333338,
+          "weight_abs": 0.07929999483549094
+        },
+        {
+          "rate": 0.7308626075076075,
+          "weight_abs": 0.08332126848306001
+        },
+        {
+          "rate": 1.0995701125715927,
+          "weight_abs": 0.11776958123917536
+        },
+        {
+          "rate": 1.1003218391657599,
+          "weight_abs": 0.05009846017948754
+        },
+        {
+          "rate": 1.2615409985395205,
+          "weight_abs": 0.19784868896175614
+        },
+        {
+          "rate": 1.4200330317580112,
+          "weight_abs": 0.040789421061505134
+        }
+      ]
+    },
+    "honest_verdict": "Multiple non-degenerate Liouvillian eigenmodes (not a single chi=2 or Thm-8 tier) carry O(1) weight in both Open Expansion (kappa_past) and late-time chain decay (lambda_N); both remain honest large-N / Part II continuum targets (E3/E2-open), with zero forced E4 closure."
+  },
+  "gate_E6_pass": true,
+  "runtime_sec": 20.984
+}

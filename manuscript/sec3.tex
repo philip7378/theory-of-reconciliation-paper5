@@ -1,0 +1,158 @@
+\section{The non-contractible-loop census}\label{sec:loop}
+
+The loop census is closed as \textsc{vacuous-by-cycle-rank} (\texttt{P5-C5.6}). On
+$\mathrm{TRI}_7$ ($V=7$, $E=9$, $F=3$) and
+\texttt{corner\_\allowbreak wedge\_\allowbreak 5v} ($V=5$, $E=7$, $F=3$) the cycle rank
+is $E-V+1=3$ and the face boundary matrix has $\rank_{\mathbb{F}_2}=\TriRankTri$ and
+\TriRankWedge{} respectively, so the declared faces span the cycle space. Flux is
+multiplicative under cycle addition, and all \TriFluxCount{} certified face fluxes
+$\det H_f$ are $+1$ (to $3.3\times10^{-15}$); hence every cycle flux is $+1$ and
+$\sgn\det M_b$ is a $\mathbb{Z}_2$ coboundary, removable by \emph{left-acting}
+vertex-wise frame reflections $E(v)\mapsto S_v E(v)$ with
+$S_v=\mathrm{diag}(g_v,1,1)\in O(3)$ ($g_v\in\{+1,-1\}$; Adjudication Correction~14).
+Left multiplication preserves the intrinsic vertex metric $S(v)=E(v)^{\mathsf T}E(v)$
+identically, transforms $M_b\mapsto S_v M_b S_u^{-1}$ and
+$R_b=\polar(M_b)\mapsto S_v R_b S_u^{-1}$, and conjugates every face holonomy
+$H_f\mapsto S_{v_0}H_f S_{v_0}^{-1}$ with zero shift to any holonomy angle~$\theta_f$.
+The \LegADetFails/\LegADetTotal{} per-bond determinant failures on $\mathrm{TRI}_7$
+(5 of 9 bonds at GS and 5 of 9 at R1; and 4 of 7 bonds per state on
+\texttt{corner\_\allowbreak wedge\_\allowbreak 5v}) are therefore a gauge artifact, not a
+topological obstruction, superseding the convention-bound \texttt{P5-C5.3} obstruction
+reading on both $H_1=0$ cells.
+
+The argument is worth stating in full because it replaces a computation that would
+otherwise have been run for no information. For a connected 2-complex that is a
+topological disk ($\chi=1$), the face boundaries are linearly independent over
+$\mathbb{F}_2$ and equal in number to the cycle rank, so they span the cycle space. The
+sign assignment $\sgn\det M_b$ is a $\mathbb{Z}_2$ 1-cochain; its holonomy around any
+cycle is the product of the face holonomies, and each face holonomy is $+1$. A cochain
+with trivial holonomy on every cycle is a coboundary, and a coboundary is removable by a
+left-acting vertex-wise $\mathbb{Z}_2$ gauge. A non-vacuous loop census requires a cell
+with $H_1(\mathcal{K};\mathbb{Z}_2)\neq 0$; Section~\ref{sec:prp5ext} (\texttt{P5-E5b})
+proves the general $E4$ cohomology theorem and exhibits the explicit 6-vertex
+triangular-prism cylinder witness ($H_1=\mathbb{Z}_2$).
+
+\section{The 3-axis composite and the cone}\label{sec:triaxis}
+
+\subsection{The burden order and the degenerate kernel}
+
+The 3-axis composite (\texttt{P5-C5.7}) confirms the burden order: on three coupled
+\texttt{chain\_\allowbreak N2} arms ($N=6$), $M_A$, $M_B$, and $M_C$ scale with log-log
+slopes \TriMBslopeA, \TriMBslopeB, and \TriMBslopeC, all $O(g^2)$ with machine-zero
+$M(0)\le 2.3\times10^{-14}$. The kernel, however, is not testable on this $N=6$ cell.
+Every axis is a two-site invariant-algebra axis, so the $g=0$ stationary space is
+degenerate; the raw and connected kernels coincide (single-site polarization vanishes to
+$1.9\times10^{-32}$) and approach an $O(1)$ $g\to 0$ limit, $K_{AB}\to\TriKABlimit$ and
+$K_{AC}\to\TriKAClimit$. The $g=0$ solve is non-unique and non-symmetric, while the $g>0$
+solves are unique and symmetric. This is a cell-design limitation, not a refutation of the
+$O(g)$ law certified on \texttt{chain\_\allowbreak N4} $\oplus$
+\texttt{chain\_\allowbreak N2}.
+
+\subsection{The cell-design question, settled by measurement}
+
+The cell-design question became a blocking dispute during the session. One review claimed
+that no open chain has a unique $g=0$ stationary state at any $N$, because
+$\dim K_N=4$ for every $N\ge 2$; another proposed an $N=7$ partial test with a
+\texttt{chain\_\allowbreak N3} axis. The dispute is settled cleanly by the standalone
+basis-invariant Hilbert--Schmidt singular-value verification of \texttt{P5-C4.4}
+(Appendix~B): assembling the $SU(2)$-commutant Lindbladian $\mathcal{L}(r{=}1)$ and its
+trace-bordered stack $B_{\rm aug}(r{=}1)=[\mathcal{L}(r{=}1);\,\mathrm{tr}_{\rm HS}^{\mathsf T}]$
+for \texttt{chain\_\allowbreak N2} ($n_U=\AoneNuTwo$), \texttt{chain\_\allowbreak N3}
+($n_U=\AoneNuThree$), and \texttt{chain\_\allowbreak N4} ($n_U=\AoneNuFour$) gives
+$\sigma_{\min}(B_{\rm aug})=\AoneSvTwo$ ($\dim\ker\mathcal{L}=\AoneKerTwo$, singular) on
+\texttt{chain\_\allowbreak N2}, versus $\sigma_{\min}(B_{\rm aug})=\AoneSvThree$
+($\dim\ker\mathcal{L}=\AoneKerThree$, nonsingular) on \texttt{chain\_\allowbreak N3} and
+$\sigma_{\min}(B_{\rm aug})=\AoneSvFour$ ($\dim\ker\mathcal{L}=\AoneKerFour$,
+nonsingular) on \texttt{chain\_\allowbreak N4}. At $r=1$, lengthening the chain lifts the
+$r=0$ degeneracy; only the two-site axis is structurally degenerate. The
+$N=\TriNPartial$ partial test (\texttt{chain\_N3} $\oplus$ \texttt{chain\_N2} $\oplus$
+\texttt{chain\_N2}) and the $N=\TriNFull$ full test
+(\texttt{chain\_N3} $\oplus$ \texttt{chain\_N3} $\oplus$ \texttt{chain\_N2}) are
+therefore valid arms; both are executed and closed at machine precision in
+Section~\ref{sec:prp5ext} (\texttt{P5-E3}, $\dim=227{,}475$,
+$\mathrm{res}\le 3.9\times 10^{-12}$).
+
+\subsection{The cone and the hardware fence}
+
+The cone sector is unified with a hardware fence (\texttt{P5-C5.4}). The relative
+phase-velocity split between acoustic and optical sectors is \ConeVphCfour{} on $C_4$ and
+\ConeVphCsix{} on $C_6$, with fitted speed $c=\ConeC$ (corrected in \texttt{r14b} from
+the intercept square root). On the burden-medium covariance leg at $r=1$, the
+$\Delta\tau/\text{peak amplitude}$ ratio moves from \ConeDtauLow{} on the $z=2$ corridor
+cell to \ConeDtauHigh{} on the $z=3$ junction cell (a $2.23\times$ jump), which carries
+an explicit amplitude-confound disclosure: the detector peak amplitude itself drops by
+$\ConeAmpConfoundPct\%$ between the $z=2$ corridor and the $z=3$ junction, so the ratio
+is amplitude-normalized resistance rather than an unconfounded clock dilation. The $C_4$
+phase-velocity split is tautological at equal $k$ (restating the sealed $3r/2r$ ratio),
+and the informative result is the negative verdict of the $\omega^2$-affine
+discriminator: the $C_6$ maximum residual is \ConeOmegaRes{} across
+$\omega^2\in[\ConeOmegaMin,\ConeOmegaMax]$. The $C_8$ cone gate, left hardware-gated in
+the sealed \texttt{r14} ledger, is closed directly at exact finite $r\in\{0,1,10\}$ in
+Section~\ref{sec:prp5ext} (\texttt{P5-E2}, $\dim\approx 28{,}500$, eigenresiduals
+$\le 1.1\times 10^{-13}$), together with $C_4$--$C_{12}$ secular Haldane dispersion.
+
+\section{Dark-sector slot discipline}\label{sec:dark}
+
+The dark-sector entries are shape classes, not cosmological energy densities. The flux
+channel \texttt{R-1} (\texttt{P5-C6.1a}) is certified at grade~$E4$: $\W_G$ and
+$\hat{S}_{\rm cross}$ are strictly traceless ($\Tr\W_G\equiv 0$), and the negative census
+traces belong to the total drift $\deriv^\dagger(\M_G)$, never to $\W_G$. The proof is a
+trace identity on the jump algebra: for disjoint bonds the cross term vanishes, and for
+adjacent bonds the trace of the commutator is zero by the Paper~IV Table~2 pre-jump
+weights~\cite{PaperIV}. The DE-shaped and DM-shaped slots \texttt{R-2} and \texttt{R-3}
+(\texttt{P5-C6.1b}) are $E0$ shape matches with the equation-of-state blocker attached:
+no certified spatial stress block exists, so no $w=p/\rho$ discrimination is possible.
+
+The recession identity \texttt{R-4} (\texttt{P5-C6.1b}) is certified as an algebraic
+identity on the unital class ($\dot{d}=n\,c$, with no event horizon at constant coupling)
+and fenced at $E0$ as cosmology. \texttt{R-5} separates the causal order ($E4$,
+state-independent) from the causal slope ($E3$, probe-dependent). \texttt{R-6}
+(\texttt{P5-C6.2}) is the signed spatial response of First-Law re-equilibration: halo
+links stretch while bridge links contract. The Paper~IV Table~9 channel inversion
+$p_0=(\Sigma^{\rm agr}+1-M)/3$, anchored in the time channel
+$\hat{\Theta}_{00}=\tfrac73\M_b-\tfrac13\hat{\Sigma}^{\rm agr}_b$ of the constitutive
+equation (the same $(7/3,-1/3)$ pair as Eq.~(\ref{eq:eos})), together with
+$C = 2M - 1 - p_0$ and $d = -\ln(-C/2)$, gives for the $K_4+4\text{ spokes}$ cell at
+$r=0$, $M=\DarkKfourM$, $\Sigma^{\rm agr}=\DarkKfourSig$, $p_0=\DarkKfourPzero$,
+$C=\DarkKfourC$, $d=\DarkKfourD$, a stretch of $+\DarkKfourStretch$ over the vacuum link
+length $d_{\rm vac}=\ln(3/2)=\Dvac$; for $\mathrm{TRI}_7+1\text{ spoke}$ at $r=1$,
+$M=\DarkTriM$, $\Sigma^{\rm agr}=\DarkTriSig$, $p_0=\DarkTriPzero$, $C=\DarkTriC$,
+$d=\DarkTriD$, a stretch of $+\DarkTriStretch$ (exact $0.476261$). The sign theorem
+stands strictly as an anti-expansion no-go: any local energy-imbalance compensation on a
+fixed graph forces singlet enrichment and hence contraction; expansion-ward compensation
+does not exist. The halo stretch is expansion-adjacent in sign but bounded and static,
+which is one more independent reason the DE slot holds no sustained-expansion mechanism.
+
+\section{O-EXP, O-CAP, and the E0 hand-off}\label{sec:oexp}
+
+The kernel/burden order separation is the measured content of \texttt{O-EXP} Leg~D
+(\texttt{P5-C6.3a}). Because the $N=7$ composite
+\texttt{chain\_\allowbreak N4} $\oplus$ \texttt{chain\_\allowbreak N3} proved slow to
+converge in bordered GMRES, the executor substituted the $N=6$ cell
+\texttt{chain\_\allowbreak N4} $\oplus$ \texttt{chain\_\allowbreak N2} inside the sealed
+cell class (declared in \texttt{PR\_P5P4B\_EXECUTION\_CERTIFICATE.md}~\S10.2 and logged
+as Correction~3 in Section~\ref{sec:corrections}). On
+\texttt{chain\_\allowbreak N4} $\oplus$ \texttt{chain\_\allowbreak N2}, the cross-axis
+kernel scales as $K^*(g)=O(g)$ with log-log slope \LegAKslope{} and signed small-$g$
+limit $K^*/g\to\LegAKoverg$ (at $g=10^{-3}$), while the burden scales as $O(g^2)$ with
+log-log slopes \LegAMBslopeA{} and \LegAMBslopeB. The consequence is the channel split
+\begin{equation}
+d^K\sim\ell_0\ln(1/g),\qquad d^I\sim2\ell_0\ln(1/g),\qquad M_B\sim O(g^2),
+\label{eq:channels}
+\end{equation}
+where the $2\ell_0$ coefficient survives only on the sign-free mutual-information channel
+($I_{\rm mut}\sim C^2\sim O(g^2)$). The decoupled control certifies the connectedness
+clause: $M_A=\LegCMA$ anchors the chain ladder (reproducing Paper~II~\S4.2,
+$0.061203+0.128182+0.061203=\ChainAnchor$, and Paper~IV Table~4~\cite{PaperII,PaperIV}),
+and the cross-axis correlation is machine zero at $|C_{\rm cross}|=\LegCCross$. The
+finite-$N$ exclusivity of \texttt{O-EXP} (\texttt{P5-C6.3b}), \texttt{O-CAP}
+(\texttt{P5-C6.4}), and the Part~II (\emph{Continuum Reconciliation}) hand-off to
+Paper~VI (\texttt{P5-C6.5}) remain explicitly graded~$E0$.
+
+The order separation is worth emphasizing as a physics result rather than merely a
+bookkeeping correction. The kernel is a first-order (linear-response) object and the
+burden is a second-order (Zeno) object; the measurement separates two orders that earlier
+interim claims had conflated. The $d^*$ coefficient is therefore $1$ on the signed-kernel
+channel and $2$ on the sign-free mutual-information channel, and the earlier
+$2\ell_0\ln(1/g)$ estimate survives only on the latter (Correction~2,
+Section~\ref{sec:corrections}).

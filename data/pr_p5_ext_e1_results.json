@@ -1,0 +1,82 @@
+{
+  "block": "P5-E1",
+  "prereg_sha256": "909e766bcc7c7282d22b08ee5be5bbc179ae3d1e1b5d98630f7df6bb09247bae",
+  "symbolic_proofs": {
+    "cauchy_schwarz_sos_exact": true,
+    "rank2_g_pp_formula": "2/(4-p)^2 + 1/(2+p)^2",
+    "rank2_detC_endpoint_Q": "1/4",
+    "pure_state_detC_universal_formula": "det C(|u + i v>) = a*(1-a)*(1-2a)^2 = (1/4)*x*(1-x) <= 1/16 (x = 4a(1-a))",
+    "pure_state_max_detC_Q": "1/16",
+    "pure_state_max_orbit_angle": "theta = pi/8 (a = cos^2(pi/8), b = sin^2(pi/8))"
+  },
+  "random_curve_checks": {
+    "n_curves": 500,
+    "n_violations": 0,
+    "min_margin_g_minus_CS": 5.830119197133012
+  },
+  "finite_boundary_witnesses": {
+    "rank2_diag_half_0_half": {
+      "det_rho": 0.0,
+      "det_C": 0.25,
+      "L_numeric": 0.5772179388925041,
+      "L_closed_integral": 0.577217938892504,
+      "diff": 1.1102230246251565e-16
+    },
+    "pure_max_detC_pi_over_8": {
+      "det_rho": 0.0,
+      "det_C": 0.062499999999999924,
+      "det_C_exact": "1/16",
+      "m_vec": [
+        0.0,
+        0.0,
+        0.7071067811865472
+      ],
+      "C_eigs": [
+        0.1464466094067261,
+        0.5000000000000002,
+        0.8535533905932733
+      ],
+      "L_numeric": 2.062130056160405,
+      "global_CP2_max_detC_opt": 0.06250000000000003,
+      "global_CP2_max_err": 2.7755575615628914e-17
+    }
+  },
+  "singular_boundary_divergence": {
+    "detC_ket0": 0.0,
+    "detC_ket_plus1": 0.0,
+    "divergence_to_ket0": [
+      {
+        "eps": 0.1,
+        "detC": 0.062296296296296245,
+        "L_actual": 2.39168496707573,
+        "CS_lower_bound": 0.9003534846174346
+      },
+      {
+        "eps": 0.01,
+        "detC": 0.006622296296296294,
+        "L_actual": 4.694845514832635,
+        "CS_lower_bound": 2.19446089900665
+      },
+      {
+        "eps": 0.0001,
+        "detC": 6.666222229629623e-05,
+        "L_actual": 9.300021280589386,
+        "CS_lower_bound": 4.84944020512149
+      },
+      {
+        "eps": 1e-06,
+        "detC": 6.666662222222953e-07,
+        "L_actual": 13.905191467061808,
+        "CS_lower_bound": 7.5081983459065365
+      },
+      {
+        "eps": 1e-08,
+        "detC": 6.666666622222211e-09,
+        "L_actual": 18.51036164368866,
+        "CS_lower_bound": 10.166994211399558
+      }
+    ]
+  },
+  "gate_E1_pass": true,
+  "runtime_sec": 3.039
+}
