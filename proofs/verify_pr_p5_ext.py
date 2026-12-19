@@ -243,7 +243,7 @@ def verify_live_e6(d6: dict) -> None:
     assert abs(oe["ratio_M0_over_M1"] - ref["ratio_M0_over_M1"]) < 1e-10
     print(
         f"[PASS] Live P5-E6b: Open Expansion N=2->3 M0/M1={oe['ratio_M0_over_M1']:.6f}, "
-        f"{oe['n_active_nonzero_eigenmodes_gt_1e4']} active non-degenerate modes"
+        f"{oe['n_active_nonzero_eigenmodes_gt_1e4']} active modes (8 distinct decay rates, incl. 2-fold Gamma=7/12)"
     )
 
 
