@@ -1,7 +1,7 @@
 \section{Part~I Final Algebraic Closure (\texttt{PR-P5-EXT})}\label{sec:prp5ext}
 
-To close Part~I (\emph{Algebraic Reconciliation}) with zero owed finite-dimensional
-algebraic debt while maintaining strict No-Retrofit hygiene, six pre-registered pure-CPU
+To complete all scheduled Part~I (\emph{Algebraic Reconciliation}) finite-dimensional
+verification gates while maintaining strict No-Retrofit hygiene, six pre-registered pure-CPU
 blocks (\texttt{P5-E1}--\texttt{P5-E6}) were SHA-256 locked prior to execution in
 \texttt{PreRegistration\_\allowbreak PR\_\allowbreak P5\_\allowbreak EXT.md}
 (\texttt{909e766b\allowbreak cc7c7282\allowbreak d22b08ee\allowbreak 5be5bbc1})
@@ -13,7 +13,9 @@ Proof Note~\cite{PaperVCompanion}. Every block passed its blind gate ($6/6$ gree
 
 For the internal single-site covariance metric $g_{\rm cov}$ on
 $\mathcal{M}_{\rm full}=\{\rho\succ 0,\,\det C(\rho)>0\}$ (Paper~II Theorem~A,
-\texttt{r8.5} metric split), setting $A:=C^{-1/2}\dot{C}C^{-1/2}$ gives
+\texttt{r8.5} metric split; geometrically the pullback of twice the Gaussian Fisher--Rao
+metric under $\rho\mapsto(m,C)$~\cite{Amari2016}, with its covariance block matching the
+affine-invariant SPD metric~\cite{Bhatia2007}), setting $A:=C^{-1/2}\dot{C}C^{-1/2}$ gives
 $\Tr(C^{-1}\dot{C}C^{-1}\dot{C})=\|A\|_F^2$ and $\frac{d}{dt}\ln\det C=\Tr(A)$.
 Exact symbolic sum-of-squares verification of $3\Tr(A^2)-(\Tr A)^2\ge 0$ (paired with
 $2\dot{m}^{\mathsf T}C^{-1}\dot{m}\ge 0$ and $0/500$ random-curve violations) establishes
@@ -78,10 +80,12 @@ while outer $K^*_{AC}=-0.0210=O(g^0)$.
 \item On the declared $N=8$ full 3-axis arm
 (\texttt{chain\_N3} $\oplus$ \texttt{chain\_N3} $\oplus$ \texttt{chain\_N2},
 $\dim_{\rm comm}=227{,}475$, $\mathrm{res}=7.5\times 10^{-13}$--$3.9\times 10^{-12}$,
-$\lambda_{\min}(\rho)>0$), at most one arm is degenerate, eliminating all inter-arm
-zero-space degeneracy and certifying every perturbative order law ($g=10^{-2}\to 10^{-3}$):
+$\lambda_{\min}(\rho)>0$), arm~C (\texttt{chain\_N2}) retains its own 2D uncoupled $g=0$
+stationary degeneracy, but removing the second \texttt{chain\_N2} arm eliminates all
+\emph{inter-arm} $O(g^0)$ zero-space pinning (\texttt{T2-7}). Measured across
+$g\in\{10^{-1},10^{-2},10^{-3}\}$ ($E3$ small-$g$ slopes from $g=10^{-2}\to 10^{-3}$):
 direct kernels $K^*_{AB}$ (slope $1.0108$, $K^*_{AB}/g\to -0.3396$) and $K^*_{BC}$
-(slope $0.9857$, $K^*_{BC}/g\to -0.3528$) are $O(g)$; second-order indirect $K^*_{AC}$
+(slope $0.9857$, $K^*_{BC}/g\to -0.3528$) scale as $O(g)$; second-order indirect $K^*_{AC}$
 scales with slope $1.9879$ ($+6.3095\times 10^{-6}$ at $g=10^{-3}$, positive sign flip,
 $+O(g^2)$); arm burdens $M_A, M_B, M_C$ scale with slopes $2.0061, 2.0011, 2.0051$
 ($O(g^2)$); and sign-free mutual-information channels double cleanly
@@ -90,20 +94,25 @@ $+O(g^2)$); arm burdens $M_A, M_B, M_C$ scale with slopes $2.0061, 2.0011, 2.005
 
 \subsection{Block~\texttt{P5-E4}: No-Go~XV, Defect~D7, \texorpdfstring{$\Phi_b^{\rm LJ}$}{Phi\_LJ}, Tradeoffs, and 9-Regime \texorpdfstring{$\mathrm{TRI}_7$}{TRI\_7}}
 
-Block~\texttt{P5-E4} resolves structurally why every continuous-time linear GKSL drive
-carries a declared scale~$r$, characterizes a discrete single-link Lie--Jordan channel
-without continuous~$r$, maps Burden--Structure tradeoffs, and audits $\mathrm{TRI}_7$'s
-polar connection across nine dynamical regimes:
+Block~\texttt{P5-E4} resolves structurally why abstract continuous-time linear GKSL axioms
+leave the Hamiltonian scale~$r$ unconstrained, characterizes a discrete single-link
+Lie--Jordan channel without continuous~$r$, maps Burden--Structure tradeoffs, and audits
+$\mathrm{TRI}_7$'s polar connection across nine dynamical regimes:
 \begin{enumerate}
-\item \textbf{No-Go~XV (GKSL Lie--Jordan Scale-Decoupling Theorem, $E4$):}
-For any trace-preserving Markovian generator
+\item \textbf{No-Go~XV (Abstract Linear GKSL Lie--Jordan Scale-Decoupling Theorem, $E4$):}
+For any abstract trace-preserving Markovian generator
 $\mathcal{L}(\rho)=-\mathrm{i}r[H,\rho]+\sum_\alpha(L_\alpha\rho L_\alpha^\dagger-\tfrac12\{L_\alpha^\dagger L_\alpha,\rho\})$,
 trace preservation $\mathcal{L}^\dagger(\mathbb{I})=0$ constrains only the Jordan
 anticommutator $-\tfrac12\{\M_G,\rho\}$ while Choi/Kossakowski positivity
 $P_\perp J(\mathcal{L})P_\perp\succeq 0$ constrains only $\{L_\alpha\}$ (verified leak
 $3.09\times 10^{-15}$ across 25 random Hermitian $H$). Thus $H\mapsto rH$ ($r\in\mathbb{R}$)
-is algebraically unconstrained inside continuous-time linear GKSL; fixing $r/\gamma$
-internally requires a nonlinear self-consistency loop outside linear GKSL (Part~II).
+is unconstrained by the \emph{abstract linear CPTP axioms alone} (\texttt{T2-10}, distinct
+from physical microscopic derivations where $H$ and $\{L_\alpha\}$ share a common
+system--bath coupling); fixing $r/\gamma$ internally requires either a microscopic
+bath/coupling model or a nonlinear self-consistency loop in Part~II (which, under Gisin's
+no-signaling theorem~\cite{Gisin1989,Gisin1990}, must preserve operational equivalence of
+ensembles representing the same density matrix, e.g.\ via a controlled effective/mean-field
+reduction).
 \item \textbf{Defect~D7 (Single-Bond Contraction Wall, $E4$):}
 On one spin-1 bond, $\Tr\mathcal{D}_b=-45$ ($\det e^{t\mathcal{D}_b}=e^{-45t}<1$ for
 all $t>0$, never unimodular), the fixed-point map $\Pi_b=\lim_{t\to\infty}e^{t\mathcal{D}_b}$
@@ -111,13 +120,21 @@ has rank~16 and nullity~65, and its $2\times 2$ Hilbert--Schmidt spin-dipole tra
 matrix $(T_{\rm spin})_{ij}:=\Tr(S_i^z\Pi_b^\dagger(S_j^z))/\Tr((S_i^z)^2)$ equals
 $\tfrac{1}{72}\bigl(\begin{smallmatrix}37&5\\5&37\end{smallmatrix}\bigr)$ with exact
 eigenvalues $\tfrac{7}{12}$ (symmetric $S_0^z+S_1^z$) and $\tfrac{4}{9}$ (antisymmetric
-$S_0^z-S_1^z$) and $\det T_{\rm spin}=\tfrac{7}{27}$.
+$S_0^z-S_1^z$) and $\det T_{\rm spin}=\tfrac{7}{27}$ (\emph{Pre-registration erratum
+annotation, \texttt{PART1\_ERRATA.md}~\texttt{T1-2}:} locked
+\texttt{PreRegistration\_PR\_P5\_EXT.md} line~68 historically predicted
+$\det T_{\rm cov3}=-1/3$, conflating the 1D AKLT virtual-transfer eigenvalue $-1/3$ with
+this $2\times 2$ spin-dipole determinant; the locked file stays immutable and Defect~D7's
+non-unimodularity conclusion survives verbatim).
 \item \textbf{Canonical-Phase Unified Lie--Jordan Kraus Channel $\Phi_b^{\rm LJ}$ ($E4$/$E3$, fenced):}
 Setting $K_{b,0}(\phi):=P_b^{(0)}+e^{-\mathrm{i}\phi}P_b^{(1)}$ and
 $K_{b,q}:=L_{b,q}^{\rm cov3}$ yields an exact CPTP map with no continuous parameter~$r$
 ($\mathrm{err}=1.63\times 10^{-15}$). At the canonical imaginary unit $\phi=\pi/2$,
-$\mathcal{L}_b^{\rm LJ}(\rho):=\Phi_b^{\rm LJ}(\rho)-\rho$ carries algebraically locked
-$H_{\rm eff}=-\tfrac13 P_b^{(0)}+\tfrac19 P_b^{(1)}$ ($\|H_{\rm eff}\|_F=\tfrac{2}{3\sqrt{3}}$),
+the continuous-time jump generator $\mathcal{L}_b^{\rm LJ}(\rho):=\Phi_b^{\rm LJ}(\rho)-\rho$
+(whose graph sum $\mathcal{L}_G^{\rm LJ}=\sum_{b\in E}(\Phi_b^{\rm LJ}-\mathrm{id})$ is
+distinct from a discrete sequential sweep $\prod_b\Phi_b^{\rm LJ}$, \texttt{T2-10}) carries
+algebraically locked canonical $H_{\rm eff}=-\tfrac13 P_b^{(0)}+\tfrac19 P_b^{(1)}$
+($\|H_{\rm eff}\|_F=\tfrac{2}{3\sqrt{3}}$~\cite{Hall2014,HaydenSorce2022}),
 preserves the $N=3$ dark singlet, unlocks \texttt{chain\_N4}
 ($\bar{M}=0.617132$, $J_{H_{\rm eff}}=+0.037388$, non-adjacent triple chirality
 $|\langle\chi_{013}\rangle|=|\langle\chi_{023}\rangle|=0.068881$ vs.\ adjacent
@@ -130,7 +147,7 @@ one unique fixed point with $\langle\chi\rangle(-\phi)=-\langle\chi\rangle(\phi)
 $3\Delta_{\rm gap}$-window $Q_{\rm slow}=0.96958$ at $\phi=\pi/4$); and (iii)~at
 $\phi=\pi$ ($H_{\rm eff}\equiv 0$), $P_b^{(0)}\leftrightarrow P_b^{(1)}$ dephasing alone
 already unlocks \texttt{chain\_N4} ($\bar{M}=0.651889$, $|\chi|=0$), so $\Phi_b^{\rm LJ}$
-is not vacuum-silent on $K_4$.
+is not vacuum-silent on the 4-site open-chain kernel $K_{N=4}$ (\texttt{T3-1}).
 \item \textbf{Burden--Structure Tradeoffs (\texttt{E4c-1}):}
 With $\bar{I}_{\rm mut}$ defined as the mean over graph edges of the bond von~Neumann
 mutual information $I_{\rm mut}(b)=2\ln 3+\sum_{J=0}^2 p_J(b)\ln(p_J(b)/(2J+1))$,
@@ -152,8 +169,9 @@ on \texttt{star\_z3\_N4}; \texttt{H\_land}: $0.4801$ and $0.3297$), while vacuum
 Table~\ref{tab:tri7regimes} reports all nine regimes (every $S_3$ face spread
 $\le 2.6\times 10^{-11\,\circ}$, every NESS residual $\le 2.5\times 10^{-13}$).
 Holonomy flattening ($14.52^\circ\to 3.78^\circ$) and the $12.46\times$ deficit appear
-already at pure $H\equiv 0$ (\texttt{pure\_H0}), proving they stem from frustrated
-\texttt{cov3} mixed-state entropy rather than from \texttt{global\_H\_XXX}.
+already at pure $H\equiv 0$ (\texttt{pure\_H0}), ruling out \texttt{global\_H\_XXX} as
+necessary for flattening while not isolating mixed-state entropy from the concomitant
+correlation-matrix restructuring ($\det\Gamma_{v_0}\colon 0.6230\to 0.9756$).
 \end{enumerate}
 
 \begin{table}[ht]
@@ -174,25 +192,38 @@ $\mathrm{TRI}_7$ regime & $\bar{M}$ & $J$ & $\bar{I}_{\rm mut}$ & $\theta_{\rm L
 \texttt{global\_H\_curr} ($r=1$) & 3.7270 & 2.3302 & 0.0435 & 2.4192 & 0.02132 & 0.94019 & 43.0902 \\
 \bottomrule
 \end{tabular}
-\caption{Nine-regime Canonical Polar Connection audit on $\mathrm{TRI}_7$ (\texttt{P5-E4c-2}).
-Static GS reports exact trace-1 $S_{\rm op}=\LegAGSop$ and deficit~\LegAGSdeficit{}
-(Correction~13); holonomy flattening to $3.78^\circ$ and deficit $12.46\times$ already
-occur at pure $H\equiv 0$.}
+\caption{Nine-regime Canonical Polar Connection audit on $\mathrm{TRI}_7$ (\texttt{P5-E4c-2};
+3-hop $z=2$ completion of \S\ref{sec:polar}). Static GS reports exact trace-1
+$S_{\rm op}=\LegAGSop$ and deficit~\LegAGSdeficit{} (Correction~13); holonomy flattening to
+$3.78^\circ$ and deficit $12.46\times$ already occur at pure $H\equiv 0$.}
 \label{tab:tri7regimes}
 \end{table}
 
 \subsection{Blocks~\texttt{P5-E5} and \texttt{P5-E6}: Dynamic \texorpdfstring{$z\le 3$}{z <= 3} Selection, Cohomology, and Self-Containment}
 
 \begin{itemize}
-\item \textbf{\texttt{P5-E5a} (\texttt{LAT-2 S2} dynamic $z_{\max}\le 3$ selection, $E3$):}
+\item \textbf{\texttt{P5-E5a} (\texttt{LAT-2 S2} $z_{\max}\le 3$ leaf-attachment selection,
+$E3$; Correction~16 / \texttt{T1-4}):}
 Across \texttt{star\_z3\_N4} ($N=4\to 5$), \texttt{house\_N5} ($N=5\to 6$), and
-\texttt{corner\_wedge\_5v} ($N=5\to 6$), comparing leaf addition preserving $z_{\max}=3$
-against creation of $z_{\max}=4$ under rule \texttt{R5} ($\min\Delta\bar{M}_G$) yields
-\textbf{12/12 dynamical wins for $z_{\max}\le 3$} ($14/15$ overall, $\mathrm{res}\le 1.6\times 10^{-13}$):
-on \texttt{house\_N5}, static $\lambda_0$ favors $z=4$ ($\Delta=-0.0482$), yet all four
-dynamical regimes (\texttt{pure\_H0} $+0.1258$, \texttt{global\_H\_XXX} $+0.0807$,
-\texttt{H\_sand\_native} $+0.1242$, $\Phi_b^{\rm LJ}$ $+0.0767$) overturn statics and
-select $z_{\max}\le 3$.
+\texttt{corner\_wedge\_5v} ($N=5\to 6$), the sealed pre-registered pairwise comparison
+(\texttt{pr\_p5\_ext\_e5\_results.json}, comparing one $z\le 2$ vertex against one $z=3$
+vertex per cell) recorded \textbf{14/15} wins for $z_{\max}\le 3$ ($12/12$ dynamical,
+$\mathrm{res}\le 1.6\times 10^{-13}$), with the lone $z=4$ pairwise entry on
+\texttt{house\_N5} static $\lambda_0$ comparing triangle apex $v=0$ against hub $v=1$
+($\Delta_{v1}-\Delta_{v0}=-0.0482$). Post-audit complete-orbit analysis
+(\texttt{pr\_p5\_ext\_e5a\_full\_orbits.json}, additive and strictly separated from the
+sealed pre-registered certificate; Companion~\S6) evaluates \emph{all} graph-automorphism
+orbits on all three seed cells, restoring the omitted $z=2$ square-base orbit
+$v\in\{3,4\}$ on \texttt{house\_N5} and the second $z=3$ orbit $v\in\{1,2\}$ on
+\texttt{corner\_wedge\_5v}. Including $v=3$ on \texttt{house\_N5} yields
+$\Delta\lambda_0(v{=}3)=+0.131723<\Delta\lambda_0(v{=}1)=+0.233399$ (margin $+0.101676$)
+and beats $v=1$ across all four dynamical regimes ($+0.1090$ to $+0.2079$), giving
+\textbf{15/15 post-audit complete-orbit wins} for $z_{\max}\le 3$ across the three tested
+seed cells and five regimes. Accordingly, Revision~v2.2 \textbf{withdraws} the Revision~v2.1
+narrative that dynamics overturns a static $z=4$ \texttt{R5} optimum on \texttt{house\_N5}
+(preserving $-0.0482$ solely as the historical two-vertex $v=0$ vs.\ $v=1$ comparison, and
+scoping $15/15$ strictly to the three tested seed cells and five regimes rather than a
+general growth law).
 \item \textbf{\texttt{P5-E5b} (Universal Polar Conformal \& $\mathbb{Z}_2$ Cohomology Theorem, $E4$):}
 Vertex-wise positive conformal invariance holds to $1.85\times 10^{-15}$ across 100
 random frames; explicit left-acting vertex reflections $E(v)\mapsto\mathrm{diag}(g_v,1,1)\,E(v)$
@@ -208,13 +239,14 @@ $4.44\times 10^{-16}$), \texttt{EXIT-B-UNIMODULAR} tip-control chains \texttt{ch
 divergence $|\sigma_{e,r=1}|=\TipSigmaMax$ in \S\ref{sec:tident}; $\mathrm{res}\le 3.1\times 10^{-15}$), \texttt{R-1}
 $\Tr\W_G\equiv 0$ ($3.41\times 10^{-13}$), \texttt{R-6} halo stretches ($K_4\colon +0.744745$,
 $\mathrm{TRI}_7\colon +0.476261$), \texttt{P5-C4.4} A1 SVD, and all 97 pre-v2.1 baseline
-Paper~V macros in locked \texttt{pr\_p5\_ext\_e6\_results.json} (extended to all 99/99
-Revision~v2.1 macros in \texttt{verify\_paper5\_core.py}) with zero off-repo sandbox
-imports. \texttt{P5-E6b} probes the $N=2\to 3$ Open Expansion
-step ($M_0/M_1=0.6983$) and finds 9 nonzero Liouvillian eigenmodes (8 distinct decay
-rates, including a 2-fold degenerate pair at $\Gamma=7/12$) carrying $O(1)$
-weight, honestly confirming that neither $\kappa_{\rm past}\approx 1/2$ nor $\lambda_\infty$
-collapses to a single $\chi=2$ or Theorem-8 tier and both properly belong to Part~II.
+Paper~V macros in locked \texttt{pr\_p5\_ext\_e6\_results.json} (extended to all 101/101
+Revision~v2.2 macros in \texttt{verify\_paper5\_core.py}, adding the two \texttt{r16} and
+two \texttt{r14} Correction~13/15 macros) with zero off-repo sandbox imports.
+\texttt{P5-E6b} probes the $N=2\to 3$ Open Expansion step ($M_0/M_1=0.6983$) and finds 9
+nonzero Liouvillian eigenmodes (8 distinct decay rates, including a 2-fold degenerate pair
+at $\Gamma=7/12$) carrying $O(1)$ weight, honestly confirming that neither
+$\kappa_{\rm past}\approx 1/2$ nor $\lambda_\infty$ collapses to a single $\chi=2$ or
+Theorem-8 tier and both properly belong to Part~II.
 \end{itemize}
 
 \begin{table}[ht]
@@ -224,26 +256,34 @@ collapses to a single $\chi=2$ or Theorem-8 tier and both properly belong to Par
 \toprule
 Boundary Layer & Status at Close of Part~I (Papers~I--V + \texttt{PR-P5-EXT}) \\
 \midrule
-Closed Finite-$N$ / Algebraic Core ($E4$/$E3$, zero algebraic debt) &
-Paper~I Thms~1--10 \& dual $\mu_{\min}$; Paper~II Thm~A (Item~3 $E4$ via \texttt{P5-E1}), Thm~B, Frobenius $D_{\rm loc}{=}3/M_2(\mathbb{C})$ (\texttt{PR-G}), No-Gos~VIII--XIII; Paper~III $\mathbb{Z}_2$ parity, $K_{\rm rot}$, $N\le 10$ $\lambda_N$ (\texttt{PR-P3-EXT}); Paper~IV EoS, $K_4{=}\tfrac{221}{127}$, No-Go~XIV \& silent-vacuum $H_{\rm sand}$ (\texttt{PR-P4-EXT}); Paper~V \texttt{P5-C5.4} $C_8$ (\texttt{P5-E2}), \texttt{P5-C5.7} $N{=}8$ 3-axis (\texttt{P5-E3}), No-Go~XV / D7 / $\Phi_b^{\rm LJ}$ / 9-regime $\mathrm{TRI}_7$ (\texttt{P5-E4}), dynamic $z\le 3$ \& $H^1(\mathcal{K};\mathbb{Z}_2)$ (\texttt{P5-E5}), and clean-room retirement of \texttt{UNPUSHED-ARCHIVED} (\texttt{P5-E6}). \\
-Handed to Part~II (\emph{Continuum Reconciliation}, Papers~VI--VII, $E2$/$E0$) &
-Nonlinear self-consistency fixing physical $r/\gamma$ and asynchronous causal-set dynamics; thermodynamic $N\ge 11$ asymptotics ($\lambda_\infty$ vs.\ $\tfrac12\Delta_{\rm AKLT}$, $\kappa_{\rm past}$, $\delta_{J=2}$); \texttt{O-EXP} finite-$N$ exclusivity \& \texttt{O-CAP}; smooth 3-manifold \texttt{T-3} \& continuum \texttt{U3}/\texttt{U4} field equations; macroscopic Lorentz boosts \texttt{U1-sig} (\emph{Sense~B}); durable macroscopic records; and \texttt{U5-physical} dark-sector cosmology/EoS. \\
+Scheduled Part~I Finite-$N$ / Algebraic Gates Complete ($E4$/$E3$) &
+Paper~I Thms~1--10 \& dual $\mu_{\min}$ (with \texttt{PART1\_ERRATA.md}); Paper~II Thm~A (coercivity + Item~3 $E4$ via \texttt{P5-E1}), Thm~B, Frobenius $D_{\rm loc}{=}3/M_2(\mathbb{C})$ (\texttt{PR-G}), No-Gos~VIII--XIII; Paper~III $\mathbb{Z}_2$ parity, $K_{\rm rot}$, $N\le 10$ $\lambda_N$ + $E4$ invisible-mode bound (\texttt{PR-P3-EXT}); Paper~IV EoS, $K_4{=}\tfrac{221}{127}$, No-Go~XIV \& silent-vacuum $H_{\rm sand}$ (\texttt{PR-P4-EXT}); Paper~V \texttt{P5-C5.4} $C_8$ (\texttt{P5-E2}), \texttt{P5-C5.7} $N{=}8$ 3-axis (\texttt{P5-E3}), No-Go~XV / D7 / $\Phi_b^{\rm LJ}$ / 9-regime $\mathrm{TRI}_7$ (\texttt{P5-E4}), $z\le 3$ leaf selection (historical $14/15$, full-orbit $15/15$) \& $H^1(\mathcal{K};\mathbb{Z}_2)$ (\texttt{P5-E5}), and clean-room retirement of \texttt{UNPUSHED-ARCHIVED} (\texttt{P5-E6}). \\
+Handed to Part~II (\emph{Continuum Reconciliation}, Paper~VI onward, $E2$/$E0$) &
+Physical $r/\gamma$ operating point (any nonlinear self-consistency loop fenced by Gisin operational mixture-equivalence / no-signaling~\cite{Gisin1989,Gisin1990}, e.g.\ via a controlled effective/mean-field reduction) and asynchronous causal-set dynamics; thermodynamic $N\ge 11$ asymptotics ($\lambda_\infty$ vs.\ $\tfrac12\Delta_{\rm AKLT}$, $\kappa_{\rm past}$, $\delta_{J=2}$); \texttt{O-EXP} finite-$N$ exclusivity \& \texttt{O-CAP}; smooth 3-manifold \texttt{T-3} \& continuum \texttt{U3}/\texttt{U4} field equations; macroscopic Lorentz boosts \texttt{U1-sig} (\emph{Sense~B}); durable macroscopic records; and \texttt{U5-physical} dark-sector cosmology/EoS. \\
 \bottomrule
 \end{tabular}
-\caption{Part~I (\emph{Algebraic Reconciliation}) final closure versus Part~II (\emph{Continuum Reconciliation}) hand-off.}
+\caption{Part~I (\emph{Algebraic Reconciliation}) completed scheduled gates versus Part~II (\emph{Continuum Reconciliation}) hand-off.}
 \label{tab:part1handoff}
 \end{table}
 
 \section{Claim-reconciliation register}\label{sec:register}
 
-Table~\ref{tab:register} is the normative register. Grades follow the series discipline:
-$E4$ exact algebraic identity or theorem with machine witness; $E3$ numerical measurement
-with declared finite-cell instrument; $E2$-cond declared conditional premise; $E0$ open
-question or continuum/cosmological fence; \texttt{process} declared methodological
-convention. Every sealed \texttt{r11}--\texttt{r16b} row names its committed source in
+Table~\ref{tab:register} is the normative register. Evidence grades follow the explicit
+Part~I method-split discipline:
+\textbf{$E4$} denotes an exact symbolic/analytic theorem or algebraic identity with
+machine-precision witness;
+\textbf{$E3$} denotes a sealed solver-certified finite-$N$ numerical measurement, scan,
+or regression on a declared cell instrument (not an analytic proof);
+\textbf{$E2$} (\textbf{$E2$-cond}) denotes a declared conditional premise, finite-$N$
+extrapolation, or numerical search candidate (never an analytic global lower bound);
+\textbf{$E0$} denotes a fenced open continuum, thermodynamic, or cosmological target
+handed to Part~II; and \texttt{process} denotes a declared methodological convention.
+Every sealed \texttt{r11}--\texttt{r16b} row names its committed source in
 \texttt{philip7378/artifacts-} (private archival provenance), while the six
-\texttt{PR-P5-EXT} closure blocks are certified in~\cite{PaperVCompanion}; every
-quantitative macro in this manuscript resolves through \texttt{paper5/numbers\_manifest.json}.
+\texttt{PR-P5-EXT} closure blocks (indexed collectively as \texttt{P5-C7.1}) and the
+post-audit full-orbit \texttt{P5-E5a} addendum are certified in~\cite{PaperVCompanion};
+every quantitative macro in this manuscript resolves through
+\texttt{paper5/numbers\_manifest.json}.
 
 \begin{longtable}{@{}L{1.9cm}L{4.9cm}L{1.6cm}L{4.2cm}L{2.2cm}@{}}
 \toprule
@@ -267,12 +307,12 @@ P5-C4.1 & \texttt{LAT-2 WELD} 3-link rank-3 stable & E3 & \texttt{lat2\_\allowbr
 P5-C4.2 & \texttt{knot/WELD} rank-4 excess & E3 & \texttt{lat2\_\allowbreak s1\_\allowbreak results} & closed \\
 P5-C4.3 & $N=8$ $\mathrm{rtol}=10^{-13}$ rerun + cov. & E3 & \texttt{lat2\_\allowbreak s1\_\allowbreak n8\_\allowbreak rerun} (\texttt{d78dde3a}) & closed \\
 P5-C4.4 & A1 SVD $r=1$ chain uniqueness & E4 & \texttt{r16b\_\allowbreak a1\_\allowbreak svd\_\allowbreak verify.json}, \texttt{P5-E6} & closed \\
-P5-C5.0 & \texttt{r14}/\texttt{r14b} minimal-twist baseline & E3 & \texttt{r14b\_\allowbreak results} & closed \\
+P5-C5.0 & \texttt{r14}/\texttt{r14b} minimal-twist baseline (Corr.~15) & E3 & \texttt{r14b\_\allowbreak results} (+ trace-1 Corr.~15) & closed \\
 P5-C5.1 & Canonical polar connection in $O(n)$ & E4 & \texttt{PR\_\allowbreak P5P4B\_\allowbreak PREREG}, \texttt{r16}, \texttt{P5-E5b} & closed \\
 P5-C5.2 & \texttt{SPLIT-CONFIRMED} (+ \texttt{r15} fence) & E3 & \texttt{r16} results, cert~\S3, \texttt{r15}~\S5 & closed \\
 P5-C5.3 & $\det/S_3$ unsatisfiability (sup.\ by C5.6) & E4 & cert~\S1--\S2 (sup.\ on $H_1{=}0$) & closed/\allowbreak sup. \\
 P5-C5.4 & \texttt{CONE-UNIFIED}; $C_8$ closed in \texttt{P5-E2} & E3 & \texttt{r14\_\allowbreak cone\_\allowbreak results}, \texttt{P5-E2} & closed (\texttt{PR-P5-EXT}) \\
-P5-C5.5 & Per-state LC reading (Corr.~13: $44.41\%$) & E3 & cert~\S3, \texttt{P5-E4c} (9-regime) & closed \\
+P5-C5.5 & Per-state LC reading (Corr.~13: $44.41\%$) & E3 & cert~\S3, \texttt{P5-E4c} (tested completions) & closed \\
 P5-C5.6 & Loop census \texttt{VACUOUS-BY-CYCLE-RANK} & E4 & \texttt{r16b} results, \texttt{P5-E5b} & closed \\
 P5-C5.7 & 3-axis $N=6..8$ burden \& kernel scaling & E3 & \texttt{r16b} results, \texttt{P5-E3} ($N{=}8$) & closed (\texttt{PR-P5-EXT}) \\
 P5-C6.1a & \texttt{R-1} flux: $\Tr\W_G\equiv 0$ & E4 & register~\S1--\S2, \texttt{P5-E6} & closed \\
@@ -281,17 +321,19 @@ P5-C6.2 & Halo-stretch / bridge-contract (\texttt{R-6}) & E4 & register~\S3, \te
 P5-C6.3a & Leg~D order separation ($N=6$ cell) & E3 & register~\S4, \S10.3, \texttt{P5-E3} & closed \\
 P5-C6.3b & \texttt{O-EXP} finite-$N$ exclusivity fence & E0 & register~\S4 & open (E0) \\
 P5-C6.4 & \texttt{O-CAP} & E0 & register~\S5 & open (E0) \\
-P5-C6.5 & $E0$ hand-off to Part~II (Paper~VI) & E0 & register~\S4, \texttt{SERIES\_MAP\_V3} & open (E0) \\
+P5-C6.5 & $E0$ hand-off to Part~II (Paper~VI+) & E0 & register~\S4, \texttt{SERIES\_MAP\_V3} & open (E0) \\
+P5-C7.1 & \texttt{PR-P5-EXT} blocks \texttt{P5-E1}--\texttt{P5-E6} + full-orbit \texttt{P5-E5a} ($15/15$) & E4/\allowbreak E3 & \texttt{pr\_\allowbreak p5\_\allowbreak ext\_\allowbreak e1..e6}, \texttt{e5a\_\allowbreak full\_\allowbreak orbits}~\cite{PaperVCompanion} & closed (Rev.~v2.2) \\
 \bottomrule
-\caption{Claim-reconciliation register for Paper~V (28 normative rows; both technical open rows \texttt{P5-C5.4} and \texttt{P5-C5.7} closed by \texttt{PR-P5-EXT}).}\label{tab:register}
+\caption{Claim-reconciliation register for Paper~V (29 normative rows; both technical open rows \texttt{P5-C5.4} and \texttt{P5-C5.7} closed by \texttt{PR-P5-EXT}, indexed in \texttt{P5-C7.1}).}\label{tab:register}
 \end{longtable}
 
 \section{Adjudication corrections of the session}\label{sec:corrections}
 
-Fourteen adjudication corrections are recorded as explicit before/after statements
-(twelve from the sealed \texttt{r11}--\texttt{r16b} session plus two clean-room
-pre-publication catches from \texttt{PR-P5-EXT}) because a paper that silently absorbs
-its corrections is not auditable.
+Sixteen adjudication corrections are recorded as explicit before/after statements
+(twelve from the sealed \texttt{r11}--\texttt{r16b} session, two clean-room
+pre-publication catches from \texttt{PR-P5-EXT}, and two Revision~v2.2 post-audit
+corrections logged forward alongside \texttt{PART1\_ERRATA.md}) because a paper that
+silently absorbs its corrections is not auditable.
 
 \begin{longtable}{@{}L{0.5cm}L{3.5cm}L{5.3cm}L{5.4cm}@{}}
 \toprule
@@ -316,19 +358,24 @@ its corrections is not auditable.
 12 & Byte hygiene & seal claims trusted after push; \texttt{r16} labeled first seal break & fetch-back SHA on every push; earlier \texttt{r15} self-hash mismatch + \texttt{r14b} empty repair logged forward in \texttt{SEAL\_ERRATA\_2026\_12\_05.md} \\
 13 & $\mathrm{TRI}_7$ GS $S_{\rm op}$ & legacy \texttt{r14}/\texttt{r16} $S_{\rm op}=\LegAGSopLegacy$, deficit \LegAGSdeficitLegacy{} ($3.71\%$) from $2J+1=3$ double-counting in \texttt{ExpectCore.expect} & exact trace-1 $S_{\rm op}=\LegAGSop$, deficit \LegAGSdeficit{} ($44.41\%$; $\sqrt{3}$ bug verified to $5.00\times 10^{-16}$ in \texttt{P5-E4}; sealed \texttt{r16} blob untouched, R1 \& wedge unaffected) \\
 14 & $\mathbb{Z}_2$ gauge side & pre-v2.1 \S7 wrote right-acting reflection $E(v)\mapsto E(v)\,\mathrm{diag}(-1,1,1)$ & corrected to left-acting $E(v)\mapsto\mathrm{diag}(g_v,1,1)\,E(v)$ preserving $S(v)=E^{\mathsf T}E$ and face holonomies ($0.0$ error in \texttt{P5-E5b}) \\
+15 & \texttt{r14} minimal-twist trace-1 & archived \texttt{r14b} GS deficit \RfourteenLCGSLegacy{} and GS/R1 ratio shift \RfourteenRatioChangeLegacy{} inherited the Corr.~13 $\sqrt{3}$ inflation on $S_{\rm op}^{\rm GS}$ & exact trace-1 propagation yields GS deficit \RfourteenLCGS{} ($92.58\%$) and GS/R1 ratio shift \RfourteenRatioChange{}; archived \texttt{r14b\_results.json} kept immutable with legacy macros labeled superseded \\
+16 & \texttt{P5-E5a} full-orbit census & pairwise \texttt{house\_N5} run ($v{=}0$ vs.\ $v{=}1$, $14/15$) omitted the second $z{=}2$ orbit $v{=}3$ ($[3,4]$), giving an apparent static $z{=}4$ win ($-0.048200$) & post-audit addendum \texttt{pr\_\allowbreak p5\_\allowbreak ext\_\allowbreak e5a\_\allowbreak full\_\allowbreak orbits.json} tests all orbits: $v{=}3$ beats $v{=}1$ in all 5 regimes ($+0.101676$ static), yielding $15/15$ post-audit across the 3 tested cells; static-vs-dynamic reversal withdrawn; sealed $14/15$ JSON untouched \\
 \bottomrule
-\caption{Fourteen adjudication corrections carried into the text (1--12 sealed session; 13--14 pre-publication clean-room catches).}\label{tab:corrections}
+\caption{Sixteen adjudication corrections carried into the text (1--12 sealed session; 13--14 pre-publication clean-room catches; 15--16 Revision~v2.2 post-audit corrections).}\label{tab:corrections}
 \end{longtable}
 
-Corrections~1 and~13 together settle the $\mathrm{TRI}_7$ Levi-Civita reading cleanly:
-applying \texttt{r14}'s $5\%$ tolerance to \texttt{PR-P5-4b}'s $10^{-9}$ branch gate was
-already invalid (Correction~1), and clean-room trace-1 verification (\texttt{P5-E4},
-Correction~13) shows the apparent \LegAGSdeficitLegacy{} ($3.71\%$) near-threshold
-reading was itself a factor-of-$\sqrt{3}$ trace-normalization bug on the $J=1$ ground
-multiplet, with the true static deficit at \LegAGSdeficit{} ($44.41\%$) while the
-properly normalized driven NESS remains \LegARdeficit$\times$ (and pure-$H\equiv 0$
-reconciliation already flattens $\theta_{\rm LC}$ to $3.78^\circ$ with deficit
-$12.46\times$).
+Corrections~1, 13, and~15 together settle the $\mathrm{TRI}_7$ Levi-Civita reading cleanly
+across all tested frame completions: applying \texttt{r14}'s $5\%$ tolerance to
+\texttt{PR-P5-4b}'s $10^{-9}$ branch gate was already invalid (Correction~1), clean-room
+trace-1 verification (\texttt{P5-E4}, Correction~13) shows the apparent
+\LegAGSdeficitLegacy{} ($3.71\%$) near-threshold reading was itself a factor-of-$\sqrt{3}$
+trace-normalization bug on the $J=1$ ground multiplet, with the true static deficit at
+\LegAGSdeficit{} ($44.41\%$) while the properly normalized driven NESS remains
+\LegARdeficit$\times$ (and pure-$H\equiv 0$ reconciliation already flattens
+$\theta_{\rm LC}$ to $3.78^\circ$ with deficit $12.46\times$), and propagating the same
+exact $1/\sqrt{3}$ factor into the minimal-twist \texttt{r14} baseline (Correction~15)
+shifts its static GS deficit from archived \RfourteenLCGSLegacy{} to \RfourteenLCGS{} and
+its GS/R1 ratio shift from archived \RfourteenRatioChangeLegacy{} to \RfourteenRatioChange{}.
 
 Correction~12 is infrastructural and load-bearing. During \texttt{r16}, an equal-length
 line-wrap transcription slip falsified the internal pre-registration seal prior to
@@ -361,19 +408,19 @@ clipped words or tables.
 \# & dimension & check & status \\
 \midrule
 \endhead
-1 & Traceability & all 99 macros resolve via \texttt{paper5/generate\_numbers.py} to 16 committed JSON files (96 JSON/derived incl.\ Corr.~13 + 3 exact constants) & pass \\
-2 & No-Retrofit & zero edits to sealed \texttt{r11}--\texttt{r16b} files; discrepancies logged forward in \texttt{SEAL\_ERRATA\_2026\_12\_05.md} & pass \\
-3 & ID integrity & all 28 \texttt{P5-C*} register IDs referenced in body; zero bare \texttt{C}-ID leaks or dangling IDs & pass \\
+1 & Traceability & all 101 macros resolve via \texttt{paper5/generate\_numbers.py} to 16 immutable JSON files (98 JSON/derived incl.\ Corr.~13/15 + 3 exact constants) & pass \\
+2 & No-Retrofit & zero edits to sealed \texttt{r11}--\texttt{r16b} files, locked \texttt{PR-P5-EXT} sheets/JSONs, or Paper~I v1.0.0; discrepancies logged forward in \texttt{SEAL\_ERRATA\_2026\_12\_05.md} and \texttt{PART1\_ERRATA.md} & pass \\
+3 & ID integrity & all 29 \texttt{P5-C*} register IDs (incl.\ \texttt{P5-C7.1}) referenced in body; zero bare \texttt{C}-ID leaks or dangling IDs & pass \\
 4 & Sense firewall & no $E0$ row stated as certified; continuum Cartan torsion and cosmology fenced at $E0$; zero forbidden bare acronyms & pass \\
-5 & Open-row marking & both technical open rows (\texttt{P5-C5.4}, \texttt{P5-C5.7}) closed in \texttt{PR-P5-EXT}; strictly 3 $E0$-fenced rows handed to Paper~VI & pass \\
+5 & Open-row marking & both technical open rows (\texttt{P5-C5.4}, \texttt{P5-C5.7}) closed in \texttt{PR-P5-EXT}; strictly 3 $E0$-fenced rows handed to Part~II (Paper~VI+) & pass \\
 6 & Byte hygiene & all 31 committed JSON/script blobs verified on \texttt{artifacts- main}; \texttt{P5-E6a} clean-room retires \texttt{UNPUSHED-ARCHIVED} & pass \\
 7 & Cross-paper & anchor \ChainAnchor{} attributed to Paper~II~\S4.2 and Paper~IV~\S5.3; Paper~I Theorem~8 \& Paper~IV Tables~2/9 cited & pass \\
-8 & LaTeX build & two-pass \texttt{pdflatex} build succeeds with 0 errors and 0 undefined references & pass \\
+8 & LaTeX build & three-pass \texttt{pdflatex} build succeeds with 0 errors and 0 undefined references & pass \\
 9 & Box geometry & 0 overfull boxes $>1\,$pt and 0 clipped words (\texttt{pdftotext -bbox} margin gate) & pass \\
-10 & Abstract $\subseteq$ register & every abstract claim maps to Table~\ref{tab:register} or \texttt{PR-P5-EXT} (\S\ref{sec:prp5ext}), incl.\ Corr.~13 ($44.41\%$) & pass \\
+10 & Abstract $\subseteq$ register & every abstract claim maps to Table~\ref{tab:register} (incl.\ \texttt{P5-C7.1}) and Corr.~13/15/16 & pass \\
 11 & Residual-norm rule & every quoted residual carries its norm definition, units, and instrument & pass \\
 \bottomrule
-\caption{Eleven-dimension automated compilation sweep (Revision~v2.1).}\label{tab:sweep}
+\caption{Eleven-dimension automated compilation sweep (Revision~v2.2).}\label{tab:sweep}
 \end{longtable}
 
 \appendix
@@ -477,9 +524,9 @@ preserving the exact rank verdict $\dim\ker\mathcal{L}=\{2,1,1\}$ identically.
 
 \section{Number provenance, terminology bridge, and archived exceptions}
 
-All 99 numerical macros in \texttt{paper5/\allowbreak numbers.tex} are emitted directly by the
-portable, repo-relative generator \texttt{paper5/\allowbreak generate\_\allowbreak numbers.py} (96 live JSON
-and Correction~13 derived extractions from 16 committed JSON files in \texttt{philip7378/artifacts-}
+All 101 numerical macros in \texttt{paper5/\allowbreak numbers.tex} are emitted directly by the
+portable, repo-relative generator \texttt{paper5/\allowbreak generate\_\allowbreak numbers.py} (98 live JSON
+and Correction~13/15 derived extractions from 16 immutable JSON files in \texttt{philip7378/artifacts-}
 plus 3 exact mathematical/design constants: $d_{\rm vac}=\ln(3/2)$, $N_{\rm partial}=7$,
 $N_{\rm full}=8$). The generator writes \texttt{paper5/\allowbreak numbers\_\allowbreak manifest.json} recording
 the exact source file, JSON path, and git blob hash for every macro, and fails loudly on
@@ -513,18 +560,20 @@ empty \texttt{r14b} repair commit \texttt{6c72678}
 internal self-hash mismatch in \texttt{r15\_metric3/PR\_METRIC3\_SCALETOWER2.md:177}
 (\texttt{57f182a3} vs.\ \texttt{e68d33c4}).
 \end{itemize}
-In Revision~v2.1, \texttt{PR-P5-EXT} Block~\texttt{P5-E6a} retires the functional
+In Revision~v2.1/v2.2, \texttt{PR-P5-EXT} Block~\texttt{P5-E6a} retires the functional
 dependency on all four sandbox libraries for every normative $E4$/$E3$ claim: the
 standalone offline verification suite (\texttt{verify\_all.py} in the public Paper~V
 repository) reproduces \texttt{T-IDENT}, \texttt{EXIT-B-UNIMODULAR}, \texttt{R-1},
 \texttt{R-6}, \texttt{P5-C4.4} A1 SVD, \texttt{TRI\_7} polar connection, and all six
-\texttt{PR-P5-EXT} blocks from first principles with zero external repository imports.
+\texttt{PR-P5-EXT} blocks from first principles with zero external repository imports,
+and runs the post-audit \texttt{P5-E5a} complete-orbit check (\texttt{verify\_post\_audit\_addendum.py})
+as a clearly separated post-audit block alongside the unchanged pre-registered suites.
 
 \section{Open and fenced rows}
 
-At the close of Part~I (Revision~v2.1), zero finite-dimensional algebraic rows remain
-open; the five rows tracked in the sealed \texttt{r11}--\texttt{r16b} ledger resolve as
-follows:
+At the close of Part~I (Revision~v2.2), all scheduled Part~I finite-dimensional
+algebraic verification gates are complete; the five rows tracked in the sealed
+\texttt{r11}--\texttt{r16b} ledger resolve as follows:
 \begin{enumerate}
 \item \textbf{$C_8$ cone gate (\texttt{P5-C5.4}, \texttt{CONE-UNIFIED}) --- CLOSED (\texttt{PR-P5-EXT} \texttt{P5-E2}).}
 Exact finite-$r$ Bloch--$H$ momentum-$K$ Liouvillian spectroscopy across $m=1\dots 4$,
@@ -536,13 +585,16 @@ Executed on $N=7$ partial/symmetric arms and $N=8$ full 3-axis
 ($\dim=227{,}475$, $\mathrm{res}\le 3.9\times 10^{-12}$), certifying $O(g)$ direct kernels,
 $+O(g^2)$ second-order $K^*_{AC}$, and $O(g^2)$ Zeno burdens.
 \item \textbf{\texttt{O-EXP} finite-$N$ exclusivity fence (\texttt{P5-C6.3b}).}
-\emph{$E0$-fenced row.} Handed to Part~II (Paper~VI).
+\emph{$E0$-fenced row.} Handed to Part~II (Paper~VI onward).
 \item \textbf{\texttt{O-CAP} (\texttt{P5-C6.4}).}
-\emph{$E0$-fenced row.} Handed to Part~II (Paper~VI).
+\emph{$E0$-fenced row.} Handed to Part~II (Paper~VI onward).
 \item \textbf{Continuum hand-off (\texttt{P5-C6.5}).}
-\emph{$E0$-fenced row.} Part~II (\emph{Continuum Reconciliation}, Papers~VI--VII):
-nonlinear $r/\gamma$ operating point, thermodynamic $N\ge 11$ asymptotics, emergent
-continuum geometry, and cosmological constraints.
+\emph{$E0$-fenced row.} Part~II (\emph{Continuum Reconciliation}, Paper~VI onward):
+physical $r/\gamma$ operating point (any proposed fundamental nonlinear self-consistency
+loop fenced by Gisin's operational no-signaling theorem~\cite{Gisin1989,Gisin1990} to
+preserve operational equivalence of distinct ensembles representing the same density
+matrix, e.g.\ via a controlled effective/mean-field reduction), thermodynamic $N\ge 11$
+asymptotics, emergent continuum geometry, and cosmological constraints.
 \end{enumerate}
 The non-contractible-loop census (\texttt{P5-C5.6}) is \textbf{CLOSED} as
 \textsc{vacuous-by-cycle-rank} on both $H_1=0$ cells and generalized to $H^1(\mathcal{K};\mathbb{Z}_2)$
@@ -555,34 +607,35 @@ generation, and LaTeX audit tooling for the \texttt{r11}--\texttt{r16b} and
 theoretical framing, governance adjudications, and authorship remain solely those of the
 author.
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{14}
 \bibitem{PaperI}
 P.~D. Efiong, \emph{The Theory of Reconciliation --- Part~I: Algebraic Reconciliation,
-Paper~I: The Algebra of Reconciliation}, Zenodo DOI~\texttt{\PaperIDOI} (2026);
+Paper~I: The Algebra of Reconciliation} (v1.0.0 frozen under No-Retrofit; canonical errata
+in \texttt{PART1\_ERRATA.md}), Zenodo DOI~\texttt{\PaperIDOI} (2026);
 public repository \texttt{github.com/philip7378/theory-of-reconciliation-paper1}.
 
 \bibitem{PaperII}
 P.~D. Efiong, \emph{The Theory of Reconciliation --- Part~I: Algebraic Reconciliation,
-Paper~II: Emergent 3D Link Space, Time, and the Scaling Metric} (Rev.~v2.1),
+Paper~II: Emergent 3D Link Space, Time, and the Scaling Metric} (Rev.~v2.2),
 Zenodo DOI~\texttt{\PaperIIDOI} (2026);
 public repository \texttt{github.com/philip7378/theory-of-reconciliation-paper2}.
 
 \bibitem{PaperIII}
 P.~D. Efiong, \emph{The Theory of Reconciliation --- Part~I: Algebraic Reconciliation,
 Paper~III: Energy Bookkeeping, Curvature Quantization, and the $\mathbb{Z}_2$
-Drive-Parity Theorem} (Rev.~v2.1), Zenodo DOI~\texttt{\PaperIIIDOI} (2026);
+Drive-Parity Theorem} (Rev.~v2.2), Zenodo DOI~\texttt{\PaperIIIDOI} (2026);
 public repository \texttt{github.com/philip7378/theory-of-reconciliation-paper3}.
 
 \bibitem{PaperIV}
 P.~D. Efiong, \emph{The Theory of Reconciliation --- Part~I: Algebraic Reconciliation,
 Paper~IV: Excitations, Topological Defects, Chirality, and Burden Non-Additivity}
-(Rev.~v2.1), Zenodo DOI~\texttt{\PaperIVDOI} (2026);
+(Rev.~v2.2), Zenodo DOI~\texttt{\PaperIVDOI} (2026);
 public repository \texttt{github.com/philip7378/theory-of-reconciliation-paper4}.
 
 \bibitem{PaperVCompanion}
 P.~D. Efiong, \emph{Part~I Final Algebraic Closure (\texttt{PR-P5-EXT}): Exact Proofs,
 $C_8$ Cone and $N=8$ 3-Axis Closures, No-Go~XV, Unified Lie--Jordan Kraus Dynamics,
-and Clean-Room Verification Dossier}, Companion Proof Note to Paper~V (Rev.~v2.1),
+and Clean-Room Verification Dossier}, Companion Proof Note to Paper~V (Rev.~v2.2),
 Zenodo DOI~\texttt{\PaperVDOI} (2026).
 
 \bibitem{SeriesMapV3}
@@ -596,4 +649,29 @@ private archival repository \texttt{philip7378/artifacts- @ d482627} (2026).
 \bibitem{RcfDocument}
 P.~D. Efiong, \emph{Relational Constraints Framework (RCF) Exploratory Corpus},
 frozen private read-only archive \texttt{philip7378/Rcf-document @ 505d269} (2026).
+
+\bibitem{Amari2016}
+S.-i. Amari, \emph{Information Geometry and Its Applications}, Applied Mathematical
+Sciences~194, Springer, Tokyo (2016).
+
+\bibitem{Bhatia2007}
+R.~Bhatia, \emph{Positive Definite Matrices}, Princeton Series in Applied Mathematics,
+Princeton University Press, Princeton (2007).
+
+\bibitem{Hall2014}
+M.~J.~W. Hall, J.~D. Cresser, L.~Li, and E.~Andersson, ``Canonical form of master
+equations and characterization of non-Markovianity,'' \emph{Phys.\ Rev.\ A} \textbf{89},
+042120 (2014).
+
+\bibitem{HaydenSorce2022}
+P.~Hayden and J.~Sorce, ``A canonical Hamiltonian for open quantum systems,''
+\emph{J.\ Phys.\ A: Math.\ Theor.} \textbf{55}, 225302 (2022).
+
+\bibitem{Gisin1989}
+N.~Gisin, ``Stochastic quantum dynamics and relativity,'' \emph{Helv.\ Phys.\ Acta}
+\textbf{62}, 363--371 (1989).
+
+\bibitem{Gisin1990}
+N.~Gisin, ``Weinberg's non-linear quantum mechanics and supraluminal communications,''
+\emph{Phys.\ Lett.\ A} \textbf{143}, 1--2 (1990).
 \end{thebibliography}

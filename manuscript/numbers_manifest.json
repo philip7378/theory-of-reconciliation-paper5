@@ -1,9 +1,9 @@
 {
   "generated_by": "paper5/generate_numbers.py",
   "artifacts_root_env": "RCF_ARTIFACTS (default ../../artifacts-)",
-  "count": 99,
+  "count": 101,
   "kind_counts": {
-    "json": 96,
+    "json": 98,
     "exact_formula_or_design": 3
   },
   "source_files": {
@@ -335,18 +335,32 @@
       "path": "z2z3_amplitude_confound|z3_over_z2_pct"
     },
     {
-      "macro": "RfourteenRatioChange",
+      "macro": "RfourteenRatioChangeLegacy",
       "value": "3.4106",
       "kind": "json",
       "source": "r14_p5p4/r14b_results.json",
       "path": "S_met_over_S_op_ratios|GS_to_R1_ratio_change_x"
     },
     {
-      "macro": "RfourteenLCGS",
+      "macro": "RfourteenRatioChange",
+      "value": "5.9073",
+      "kind": "json",
+      "source": "r14_p5p4/r14b_results.json",
+      "path": "derived (S_met_GS/(S_op_GS/sqrt(3)))/(S_met_R1/S_op_R1) on face 1 (Correction #13 trace-1 fix, T1-3)"
+    },
+    {
+      "macro": "RfourteenLCGSLegacy",
       "value": "0.8715",
       "kind": "json",
       "source": "r14_p5p4/r14b_results.json",
-      "path": "max(LC_TF_comparison|GS|*|deficit_minimal_twist)"
+      "path": "max(LC_TF_comparison|GS|*|deficit_minimal_twist) [archived/superseded]"
+    },
+    {
+      "macro": "RfourteenLCGS",
+      "value": "0.9258",
+      "kind": "json",
+      "source": "r14_p5p4/r14b_results.json",
+      "path": "derived max(|S_met_minimal_twist - S_op/sqrt(3)|/S_met_minimal_twist) over GS faces (Correction #13 trace-1 fix, T1-3)"
     },
     {
       "macro": "RfourteenLCR",

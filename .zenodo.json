@@ -2,8 +2,8 @@
   "title": "The Theory of Reconciliation — Part I: Algebraic Reconciliation, Paper V: Canonical Polar Connection, Slot Discipline, and the Boundary of the Relational Programme",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "publication_date": "2026-12-19",
-  "version": "1.0.1",
+  "publication_date": "2026-12-21",
+  "version": "1.1.0",
   "language": "eng",
   "access_right": "open",
   "license": "cc-by-4.0",
@@ -13,7 +13,7 @@
       "orcid": "0009-0001-8613-7969"
     }
   ],
-  "description": "Paper V (Revision v2.1) of The Theory of Reconciliation (Part I: Algebraic Reconciliation): Canonical Polar Connection, Slot Discipline, and the Boundary of the Relational Programme, which closes Part I, together with its 11-page Companion Proof Note (Part I Final Algebraic Closure (PR-P5-EXT): Exact Proofs, C_8 Cone and N=8 3-Axis Closures, No-Go XV, Unified Lie-Jordan Kraus Dynamics, and Clean-Room Verification Dossier). Includes the compiled 19-page Paper V manuscript (manuscript/main.pdf), the 11-page Companion Proof Note (companion/paper5_ext_proofs.pdf), full LaTeX sources and provenance-tagged macro generator (99/99 macros), the locked pre-registration PreRegistration_PR_P5_EXT.md, all 22 certified JSON datasets (16 archival certificates + 6 PR-P5-EXT pure-CPU certificates), the portable pure-CPU PR-P5-EXT generator suite (proofs/full_runs/), and the standalone offline verification runner (verify_all.py). Dual-licensed: CC-BY-4.0 for manuscripts, documentation, and certified data; MIT for Python verification software.",
+  "description": "Paper V (Revision v2.2) of The Theory of Reconciliation (Part I: Algebraic Reconciliation): Canonical Polar Connection, Slot Discipline, and the Boundary of the Relational Programme, which closes Part I and hands off to Part II (Continuum Reconciliation, Paper VI onward), together with its 13-page Companion Proof Note (Part I Final Algebraic Closure (PR-P5-EXT): Exact Proofs, C_8 Cone and N=8 3-Axis Closures, No-Go XV, Unified Lie-Jordan Kraus Dynamics, Post-Audit Complete-Orbit Addendum, and Clean-Room Verification Dossier) and the canonical PART1_ERRATA.md ledger. Includes the compiled 21-page Paper V manuscript (manuscript/main.pdf), the 13-page Companion Proof Note (companion/paper5_ext_proofs.pdf), full LaTeX sources and provenance-tagged macro generator (101/101 macros), the immutable locked pre-registration PreRegistration_PR_P5_EXT.md, all 23 certified JSON datasets (16 immutable archival certificates + 6 immutable PR-P5-EXT pure-CPU certificates + 1 post-audit complete-orbit P5-E5a addendum JSON), the portable pure-CPU PR-P5-EXT generator suite (proofs/full_runs/), and the standalone offline verification runner (verify_all.py: 2/2 pre-registered suites + separated [POST-AUDIT ADDENDUM]). Dual-licensed: CC-BY-4.0 for manuscripts, documentation, and certified data; MIT for Python verification software.",
   "keywords": [
     "The Theory of Reconciliation",
     "Algebraic Reconciliation",
@@ -28,22 +28,22 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "10.5281/zenodo.25370521",
+      "identifier": "10.5281/zenodo.25509674",
       "relation": "continues",
       "scheme": "doi"
     },
     {
-      "identifier": "10.5281/zenodo.25370521",
+      "identifier": "10.5281/zenodo.25509674",
       "relation": "cites",
       "scheme": "doi"
     },
     {
-      "identifier": "10.5281/zenodo.25290741",
+      "identifier": "10.5281/zenodo.25509617",
       "relation": "cites",
       "scheme": "doi"
     },
     {
-      "identifier": "10.5281/zenodo.25139844",
+      "identifier": "10.5281/zenodo.25509558",
       "relation": "cites",
       "scheme": "doi"
     },
@@ -58,5 +58,5 @@
       "scheme": "url"
     }
   ],
-  "notes": "Reserved DOI: 10.5281/zenodo.25394331. Continues Paper IV (DOI 10.5281/zenodo.25370521) and cites Papers III (10.5281/zenodo.25290741), II (10.5281/zenodo.25139844) and I (10.5281/zenodo.24982546). Dual license: CC-BY-4.0 (manuscripts, PDFs, documentation, certified JSON datasets) and MIT (Python verification software). Synced from private Part I archival repository Rcf-Theory (immutable Part I seal tag part1-v2.0-seal @ 1a0c7d3)."
+  "notes": "Revision v2.2 (Zenodo v1.1.0, reserved Version DOI: 10.5281/zenodo.25509692, superseding v1.0.0 DOI 10.5281/zenodo.25394331; see bundled PART1_ERRATA.md). Continues Paper IV (Rev. v2.2 DOI 10.5281/zenodo.25509674) and cites Papers III (10.5281/zenodo.25509617), II (10.5281/zenodo.25509558) and I (10.5281/zenodo.24982546). Dual license: CC-BY-4.0 (manuscripts, PDFs, documentation, certified JSON datasets) and MIT (Python verification software). All locked pre-registrations and sealed JSON archives remain byte-for-byte immutable under No-Retrofit."
 }

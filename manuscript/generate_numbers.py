@@ -199,19 +199,48 @@ def build_all():
     from_json("ConeDtauLow", r14b_rel, "z2z3_amplitude_confound|z2_Delta_tau_over_peak_amp", "{:.3f}")
     from_json("ConeDtauHigh", r14b_rel, "z2z3_amplitude_confound|z3_Delta_tau_over_peak_amp", "{:.3f}")
     from_json("ConeAmpConfoundPct", r14b_rel, "z2z3_amplitude_confound|z3_over_z2_pct", "{:.2f}")
-    from_json("RfourteenRatioChange", r14b_rel, "S_met_over_S_op_ratios|GS_to_R1_ratio_change_x", "{:.4f}")
+    # ADJUDICATION CORRECTION #13 PROPAGATION TO r14 (PART1_ERRATA.md T1-3):
+    # Legacy r14b_results.json inherited the same 2J+1=3 (sqrt(3) in S_op) J=1 GS trace
+    # bug from r14/r16 while S_met_minimal_twist and R1 (properly trace-1 normalized) are
+    # unaffected. Under No-Retrofit, sealed r14b_results.json is untouched; we emit both
+    # the archived/superseded legacy values and the exact trace-1 values derived directly
+    # from raw S_met_minimal_twist and S_op / sqrt(3).
+    from_json("RfourteenRatioChangeLegacy", r14b_rel, "S_met_over_S_op_ratios|GS_to_R1_ratio_change_x", "{:.4f}")
+    r14_gs_f1 = r14b["LC_TF_comparison"]["GS"]["1"]
+    r14_r1_f1 = r14b["LC_TF_comparison"]["R1"]["1"]
+    r14_ratio_true = (
+        float(r14_gs_f1["S_met_minimal_twist"]) / (float(r14_gs_f1["S_op"]) / math.sqrt(3.0))
+    ) / (
+        float(r14_r1_f1["S_met_minimal_twist"]) / float(r14_r1_f1["S_op"])
+    )
+    add(
+        "RfourteenRatioChange",
+        f"{r14_ratio_true:.4f}",
+        "json",
+        r14b_rel,
+        "derived (S_met_GS/(S_op_GS/sqrt(3)))/(S_met_R1/S_op_R1) on face 1 (Correction #13 trace-1 fix, T1-3)",
+    )
 
-    lc_gs_defs = [
+    lc_gs_defs_legacy = [
         float(v["deficit_minimal_twist"])
         for v in r14b["LC_TF_comparison"]["GS"].values()
         if isinstance(v, dict)
     ]
+    lc_gs_defs_true = []
+    for v in r14b["LC_TF_comparison"]["GS"].values():
+        if isinstance(v, dict):
+            s_met = float(v["S_met_minimal_twist"])
+            s_op_leg = float(v["S_op"])
+            assert s_met > s_op_leg > 0.0, f"Unexpected r14b GS geometry: {s_met} vs {s_op_leg}"
+            s_op_true = s_op_leg / math.sqrt(3.0)
+            lc_gs_defs_true.append(abs(s_met - s_op_true) / s_met)
     lc_r1_defs = [
         float(v["deficit_minimal_twist"])
         for v in r14b["LC_TF_comparison"]["R1"].values()
         if isinstance(v, dict)
     ]
-    add("RfourteenLCGS", f"{max(lc_gs_defs):.4f}", "json", r14b_rel, "max(LC_TF_comparison|GS|*|deficit_minimal_twist)")
+    add("RfourteenLCGSLegacy", f"{max(lc_gs_defs_legacy):.4f}", "json", r14b_rel, "max(LC_TF_comparison|GS|*|deficit_minimal_twist) [archived/superseded]")
+    add("RfourteenLCGS", f"{max(lc_gs_defs_true):.4f}", "json", r14b_rel, "derived max(|S_met_minimal_twist - S_op/sqrt(3)|/S_met_minimal_twist) over GS faces (Correction #13 trace-1 fix, T1-3)")
     add("RfourteenLCR", f"{max(lc_r1_defs):.4f}", "json", r14b_rel, "max(LC_TF_comparison|R1|*|deficit_minimal_twist)")
 
     tf_spreads_deg = [

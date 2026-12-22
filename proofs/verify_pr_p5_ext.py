@@ -137,11 +137,14 @@ def verify_live_e3(d3: dict) -> None:
     )
     ref = d3["LegD_control_N6"]
     errs = []
+    kstar_errs = []
     for gk in ("0.1", "0.01", "0.001"):
         k_live = live["by_g"][gk]["kernels"]["AB"]["K_over_g"]
         k_ref = ref["by_g"][gk]["kernels"]["AB"]["K_over_g"]
         errs.append(abs(k_live - k_ref))
-    assert max(errs) < 1e-9, f"Leg D mismatch: {errs}"
+        kstar_errs.append(abs(live["by_g"][gk]["kernels"]["AB"]["K_star"] - ref["by_g"][gk]["kernels"]["AB"]["K_star"]))
+    # At rtol=1e-12 (res ~ 1.3e-11), cross-BLAS eigh gauge shifts K* by ~3e-12 -> ~3e-9 in K*/g at g=1e-3
+    assert max(kstar_errs) < 1e-10 and max(errs) < 1e-8, f"Leg D mismatch: K*/g={errs}, K*={kstar_errs}"
     k_over_g = live["by_g"]["0.001"]["kernels"]["AB"]["K_over_g"]
     assert abs(k_over_g - (-0.6989)) < 1e-3
 

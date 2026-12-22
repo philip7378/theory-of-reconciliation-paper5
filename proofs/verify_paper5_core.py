@@ -66,7 +66,7 @@ def verify_r1_and_a1_svd() -> None:
 
 
 def verify_correction_13_and_manifest_sync() -> None:
-    """Adjudication Correction #13 (TRI_7 GS trace-1) and 16-JSON / 99-macro sync."""
+    """Adjudication Correction #13 (r16 & r14 TRI_7 GS trace-1) and 16-JSON / 101-macro sync."""
     r16 = json.loads((ARCHIVE / "r16_p5p4b/r16_p5p4b_results.json").read_text())
     cell = r16["legA_faces"]["TRI7_GS"]["1"]
     s_met = float(cell["S_met"])
@@ -75,9 +75,23 @@ def verify_correction_13_and_manifest_sync() -> None:
     def_true = abs(s_met - s_op_true) / s_met
     assert abs(s_op_true - 0.2089564628640807) < 1e-12
     assert abs(def_true - 0.4440873914845235) < 1e-12
+
+    # T1-3: Correction #13 propagation to r14 minimal-twist baseline (r14b_results.json untouched)
+    r14b = json.loads((ARCHIVE / "r14_p5p4/r14b_results.json").read_text())
+    r14_defs_true = []
+    for v in r14b["LC_TF_comparison"]["GS"].values():
+        if isinstance(v, dict):
+            sm, so = float(v["S_met_minimal_twist"]), float(v["S_op"])
+            assert sm > so > 0.0
+            r14_defs_true.append(abs(sm - so / math.sqrt(3.0)) / sm)
+    r14_max_def_true = max(r14_defs_true)
+    r14_ratio_true = float(r14b["S_met_over_S_op_ratios"]["GS_to_R1_ratio_change_x"]) * math.sqrt(3.0)
+    assert abs(r14_max_def_true - 0.9257816533409726) < 1e-12
+    assert abs(r14_ratio_true - 5.907299236343638) < 1e-12
     print(
         f"[PASS] Adjudication Correction #13 (TRI_7 GS J=1 trace-1): "
-        f"S_op={s_op_true:.5f} (legacy sqrt(3)={s_op_leg:.5f}), deficit={def_true:.4f} (44.41%)"
+        f"r16 S_op={s_op_true:.5f} (legacy {s_op_leg:.5f}), deficit={def_true:.4f} (44.41%); "
+        f"r14 trace-1 deficit={r14_max_def_true:.4f}, GS/R1 shift={r14_ratio_true:.4f}x"
     )
 
     man = json.loads((MANUSCRIPT / "numbers_manifest.json").read_text())
@@ -89,7 +103,7 @@ def verify_correction_13_and_manifest_sync() -> None:
         assert sha16 == meta["sha256"], f"SHA-256 mismatch on {rel}: {sha16} vs {meta['sha256']}"
 
     macros, _blobs = gn5.build_all()
-    assert len(macros) == 99 == man["count"], f"Expected 99 macros, got {len(macros)}"
+    assert len(macros) == 101 == man["count"], f"Expected 101 macros, got {len(macros)}"
     num_tex = (MANUSCRIPT / "numbers.tex").read_text()
     for m in macros:
         needle = f"\\newcommand{{\\{m['macro']}}}{{{m['value']}}}"
@@ -99,7 +113,7 @@ def verify_correction_13_and_manifest_sync() -> None:
     )
     unused = [m["macro"] for m in macros if not re.search(rf"\\{m['macro']}(?![A-Za-z])", body)]
     assert not unused, f"Unused macros detected: {unused}"
-    print("[PASS] 16/16 Archival JSON SHA-256 Certificates & 99/99 numbers.tex Macro Sync (0 unused)")
+    print("[PASS] 16/16 Archival JSON SHA-256 Certificates & 101/101 numbers.tex Macro Sync (0 unused)")
 
 
 def verify_no_host_paths_or_placeholders() -> None:

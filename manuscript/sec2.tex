@@ -52,23 +52,27 @@ follow Paper~I Theorem~8~\cite{PaperI}, attributed explicitly here.
 
 \subsection{The minimal-twist baseline and torsion-free underdetermination}
 
-The \texttt{r14} minimal-twist baseline is a blind reject (\texttt{P5-C5.0}). Under the
-minimal-twist Rodrigues connection the LC amplitude deficit is \RfourteenLCGS{} at the
-static state (GS) and \RfourteenLCR{} at the driven state (R1), with the $S_{\rm
-met}/S_{\rm op}$ ratio shifting by a factor \RfourteenRatioChange{} between GS and R1 and
-minimal-twist per-face $S_3$ spreads of \RfourteenMinTwistSpreadGS$^\circ$ (GS) and
-\RfourteenMinTwistSpreadRone$^\circ$ (R1). The \texttt{r14b} addendum then solved the
-residual axial $SO(2)$ twist family on each $C_4$ face (4 bond twists against 3 torsion
-equations) to extract torsion-free holonomies $\theta_{\rm LC}^{\rm TF}$: because a
-1-parameter residual gauge survives $T^\nabla=0$, independent solver seeds at
-machine-zero torsion spread $\theta_{\rm LC}^{\rm TF}$ across
+The \texttt{r14} minimal-twist baseline is a blind reject (\texttt{P5-C5.0}). Propagating
+Adjudication Correction~13's exact trace-1 normalization ($S_{\rm op}\mapsto S_{\rm op}/\sqrt{3}$
+on $\mathrm{TRI}_7$'s $J=1$ ground multiplet; \texttt{PART1\_ERRATA.md}~\texttt{T1-3},
+with sealed \texttt{r14b\_results.json} left untouched), the minimal-twist Rodrigues
+connection gives a trace-1 LC amplitude deficit of \RfourteenLCGS{} at the static state
+(GS; archived/superseded legacy \texttt{r14b} value \RfourteenLCGSLegacy) and
+\RfourteenLCR{} at the driven state (R1), with the trace-1 $S_{\rm met}/S_{\rm op}$ ratio
+shifting by a factor \RfourteenRatioChange{} between GS and R1 (archived/superseded legacy
+value \RfourteenRatioChangeLegacy) and minimal-twist per-face $S_3$ spreads of
+\RfourteenMinTwistSpreadGS$^\circ$ (GS) and \RfourteenMinTwistSpreadRone$^\circ$ (R1).
+The \texttt{r14b} addendum then solved the residual axial $SO(2)$ twist family on each
+$C_4$ face (4 bond twists against 3 torsion equations) to extract torsion-free holonomies
+$\theta_{\rm LC}^{\rm TF}$: because a 1-parameter residual gauge survives $T^\nabla=0$,
+independent solver seeds at machine-zero torsion spread $\theta_{\rm LC}^{\rm TF}$ across
 \RfourteenbSpreadMin$^\circ$--\RfourteenbSpreadMax$^\circ$ per face
 (\texttt{R14B\_ADDENDUM.md}~\S2.1). Accordingly, \texttt{R15\_REGISTER.md} attaches the
 \texttt{LC-GAUGE-UNDERDETERMINED} scope annotation to the \texttt{r14} minimal-twist
 baseline: matching one vector pair per bond leaves residual $SO(2)$ freedom that the
-polar construction removes by matching the full local frame.
+polar construction removes at full-rank $z=3$ vertices by matching the full local frame.
 
-\subsection{The unique orthogonal polar connection}
+\subsection{The unique orthogonal polar connection and \texorpdfstring{$z=2$}{z=2} completion disclosure}
 
 The canonical polar connection $R_b=\polar(M_b)$ with $M_b=E(v)P_{\pi_b}E(u)^{-1}$ is the
 unique Frobenius-optimal orthogonal map in $O(n)$ (\texttt{P5-C5.1}):
@@ -77,8 +81,8 @@ unique Frobenius-optimal orthogonal map in $O(n)$ (\texttt{P5-C5.1}):
 \label{eq:polar}
 \end{equation}
 For the three-dimensional local vertex frames ($n=3$), each bond transport
-$R_b\in O(3)$ is uniquely fixed without free $SO(2)$ twist parameters and may carry
-$\det R_b=-1$, whereas every certified closed-face holonomy
+$R_b\in O(3)$ is uniquely fixed without free $SO(2)$ twist parameters at full-rank $z=3$
+vertices and may carry $\det R_b=-1$, whereas every certified closed-face holonomy
 $H_f=\prod_{b\in\partial f}R_b$ lies in $SO(3)$ with $\det H_f=+1$ to machine precision
 (Section~\ref{sec:loop}). The execution certificate records the immediate restoration of
 $S_3$ symmetry on $\mathrm{TRI}_7$: the three face holonomy angles agree to peak-to-peak
@@ -89,13 +93,40 @@ and the torsion-free $SO(2)$-solver seed spread
 exact: if $E(v)=Q_v E_0$ with $Q_v\in O(3)$, then $E(v)E(u)^{-1}=Q_v Q_u^{\mathsf T}$ is
 already orthogonal and is returned unchanged by $\polar$.
 
+\paragraph{Explicit $z=2$ boundary-completion disclosure (\texttt{PART1\_ERRATA.md}~\texttt{T2-3}).}
+Parameter-free uniqueness of Eq.~(\ref{eq:polar}) applies strictly to vertices whose
+incident edges already span a full-rank $3\times 3$ frame ($z=3$ interior vertices
+$v\in\{0,1,2,3\}$ on $\mathrm{TRI}_7$ and $v\in\{1,2,3,4\}$ on
+\texttt{corner\_\allowbreak wedge\_\allowbreak 5v}). Forming a $3\times 3$ frame at a
+degree-$2$ boundary vertex requires a declared third-port completion rule:
+\begin{enumerate}
+\item On $\mathrm{TRI}_7$ (edges $[(0,1),(0,2),(0,3),(1,4),(2,4),(2,5),(3,5),(3,6),(1,6)]$),
+the sealed executor assigns \texttt{ports=[1,2,3]} to every degree-$2$ corner
+$v\in\{4,5,6\}$, which adjoins the \textbf{3-hop antipodal} inner vertex
+($\mathrm{dist}(4,3)=\mathrm{dist}(5,1)=\mathrm{dist}(6,2)=3$, verified programmatically
+by BFS in \texttt{verify\_post\_audit\_addendum.py}). This completion is \emph{non-local}
+and specific to $\mathrm{TRI}_7$'s vertex labeling rather than a general local rule for
+arbitrary $z=2$ vertices; replacing the 3-hop port by a local synthetic orthogonal normal
+of length $\alpha\in[\bar{d},5]$ varies $\theta_{\rm LC}$ across
+$4.89^\circ\text{--}22.72^\circ$ ($4.64\times$ sensitivity), confirming that the numerical
+angle $\theta_{\rm LC}=\LegAGStheta^\circ$ depends on the chosen $z=2$ completion while
+every tested completion remains above the $10^{-9}$ Levi-Civita threshold.
+\item On \texttt{corner\_\allowbreak wedge\_\allowbreak 5v} (edges
+$[(0,3),(0,4),(1,2),(1,3),(1,4),(2,3),(2,4)]$), the degree-$2$ apex $v=0$ (adjacent to
+$\{3,4\}$) uses \texttt{ports=[3,4,1]} or \texttt{[3,4,2]}, adjoining a \textbf{2-hop}
+non-adjacent vertex ($\mathrm{dist}(0,1)=\mathrm{dist}(0,2)=2$).
+\end{enumerate}
+
 \subsection{The split verdict and the \texttt{r15} convention-class fence}
 
 The four-branch question is decided as \textsc{split-confirmed} (\texttt{P5-C5.2}).
-$\mathrm{TRI}_7$ carries \texttt{LC-REJECT}: the deficits are \LegAGSdeficit{} at GS and
+$\mathrm{TRI}_7$ carries \texttt{LC-REJECT} across \emph{all tested completions}: the
+deficits under the canonical \texttt{r16} completion are \LegAGSdeficit{} at GS and
 \LegARdeficit{} at R1, both above the sealed $10^{-9}$ threshold, with $S_{\rm op}$
 unchanged and the torsion verdict \textsc{torsion-gauge-trivial} (the per-face $SO(2)$
-contorsion is zeroable on the canonical base). \texttt{corner\_\allowbreak wedge\_\allowbreak 5v}
+contorsion is zeroable on the canonical base; excluding every conceivable completion over
+an unrestricted admissible class is not claimed without a general proof).
+\texttt{corner\_\allowbreak wedge\_\allowbreak 5v}
 carries an irreducible discrete loop closure defect (archived register verdict
 \texttt{METRIC-AFFINE-CANONICAL}): the mismatch lives on the $\Gamma$ side rather than
 the connection side. Under the \texttt{r15} invariance audit
@@ -134,7 +165,8 @@ Two adjudication corrections govern this reading without mutating any sealed art
 $5\%$ tolerance to the \texttt{PR-P5-4b} sheet (whose frozen blind gate is
 deficit~$<10^{-9}$), which was an improper cross-round gate-parameter transfer. Both
 $\mathrm{TRI}_7$ states carry the sealed \texttt{LC-REJECT} label.
-\item \emph{Correction~13 (trace-1 clean-room catch, \texttt{PR-P5-EXT} \texttt{P5-E4}):}
+\item \emph{Correction~13 (trace-1 clean-room catch, \texttt{PR-P5-EXT} \texttt{P5-E4},
+extended to \texttt{r14} in Correction~15):}
 During clean-room verification prior to publication, direct diagonalization of
 $\M_{\mathrm{TRI}_7}$ established that its ground state is a $J=1$ spin triplet
 ($2J+1=3$). In the legacy executor \texttt{r16\_\allowbreak p5p4b\_\allowbreak executor.py}
@@ -143,18 +175,23 @@ $\M_{\mathrm{TRI}_7}$ established that its ground state is a $J=1$ spin triplet
 $\mathrm{expect}(\rho_{7,{\rm GS}},\mathbb{I})=3$, inflating $\mathrm{Var}(K_{\rm rot})$
 by $3$ and $S_{\rm op}$ by $\sqrt{3}$ ($\LegAGSop\times\sqrt{3}=\LegAGSopLegacy$,
 reproducing the sealed \texttt{r16} entry to $5.00\times 10^{-16}$) and creating the
-apparent \LegAGSdeficitLegacy{} ($3.71\%$) near-threshold match. Neither
+apparent \LegAGSdeficitLegacy{} ($3.71\%$) near-threshold match. The same $J=1$ trace-3
+factor propagated into \texttt{r14b}'s GS minimal-twist summary (archived deficit
+\RfourteenLCGSLegacy{} $\to$ trace-1 \RfourteenLCGS; archived GS/R1 ratio shift
+\RfourteenRatioChangeLegacy{} $\to$ trace-1 \RfourteenRatioChange). Neither
 $\theta_{\rm LC}=\LegAGStheta^\circ$ nor $S_{\rm met}=\LegAGSmet$ (computed from direct
 trace), nor \texttt{corner\_wedge\_5v} GS ($J=0$, $2J+1=1$), nor any properly normalized
 NESS (including $\mathrm{TRI}_7$ R1 at \LegARdeficit$\times$) is affected. Under
-No-Retrofit, the sealed \texttt{r16} JSON blob is left untouched, while normative prose
-and \texttt{paper5/generate\_numbers.py} report the exact trace-1 values
+No-Retrofit, the sealed \texttt{r14b} and \texttt{r16} JSON blobs are left untouched, while
+normative prose and \texttt{paper5/generate\_numbers.py} report the exact trace-1 values
 $S_{\rm op}=\LegAGSop$ and deficit~\LegAGSdeficit{} ($44.41\%$, far outside even
 \texttt{r14}'s $5\%$ band).
 \end{itemize}
 Furthermore, the 9-regime $\mathrm{TRI}_7$ audit of Section~\ref{sec:prp5ext}
 (\texttt{P5-E4c}) proves that the dramatic holonomy flattening
 ($14.52^\circ\to 3.78^\circ$) and order-of-magnitude deficit jump ($0.4441\to 12.46\times$)
-occur \emph{already at pure $H\equiv 0$} (\texttt{pure\_H0}): the flattening is an
-intrinsic mixed-state entropy property of frustrated \texttt{cov3} reconciliation rather
-than an artifact of the global $H_{\rm XXX}$ drive.
+occur \emph{already at pure $H\equiv 0$} (\texttt{pure\_H0}): this rules out the global
+$H_{\rm XXX}$ drive as necessary for flattening (showing it arises already under drive-free
+frustrated \texttt{cov3} relaxation, where mixed-state relaxation and near-isotropic
+correlation restructuring $\det\Gamma_{v_0}\colon 0.6230\to 0.9756$ act jointly, without
+claiming to isolate entropy from correlation structure alone).

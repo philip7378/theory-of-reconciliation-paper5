@@ -17,7 +17,7 @@
   unicode=true,
   pdftitle={The Theory of Reconciliation -- Part I: Algebraic Reconciliation, Paper V: Canonical Polar Connection, Slot Discipline, and the Boundary of the Relational Programme},
   pdfauthor={Philip D. Efiong},
-  pdfsubject={The Theory of Reconciliation, Part I: Algebraic Reconciliation, Paper V (Revision v2.1)}
+  pdfsubject={The Theory of Reconciliation, Part I: Algebraic Reconciliation, Paper V (Revision v2.2)}
 ]{hyperref}
 \usepackage{xcolor}
 \setlength{\tabcolsep}{4pt}
@@ -31,10 +31,10 @@
 
 % Parameterized Series DOIs (Papers I-V all live on Zenodo)
 \newcommand{\PaperIDOI}{10.5281/zenodo.24982546}
-\newcommand{\PaperIIDOI}{10.5281/zenodo.25139844}
-\newcommand{\PaperIIIDOI}{10.5281/zenodo.25290741}
-\newcommand{\PaperIVDOI}{10.5281/zenodo.25370521}
-\newcommand{\PaperVDOI}{10.5281/zenodo.25394331}
+\newcommand{\PaperIIDOI}{10.5281/zenodo.25509558}
+\newcommand{\PaperIIIDOI}{10.5281/zenodo.25509617}
+\newcommand{\PaperIVDOI}{10.5281/zenodo.25509674}
+\newcommand{\PaperVDOI}{10.5281/zenodo.25509692}
 
 \newcommand{\eg}{e.g.}
 \newcommand{\ie}{i.e.}
@@ -47,9 +47,9 @@
 \newcommand{\M}{\hat{M}}
 
 \title{\bfseries The Theory of Reconciliation\\[3pt]
-{\large Part I: Algebraic Reconciliation --- Paper V (Revision~v2.1)}\\[5pt]
+{\large Part I: Algebraic Reconciliation --- Paper V (Revision~v2.2)}\\[5pt]
 Canonical Polar Connection, Slot Discipline, and the Boundary of the Relational Programme\\[4pt]
-\normalsize\normalfont Claims, verifications, adjudication corrections across the \texttt{r11}--\texttt{r16b} machine ledger, and Part~I Final Algebraic Closure (\texttt{PR-P5-EXT})}
+\normalsize\normalfont Claims, verifications, adjudication corrections across the \texttt{r11}--\texttt{r16b} machine ledger, Part~I Closure (\texttt{PR-P5-EXT}), and \texttt{PART1\_ERRATA.md} synchronization}
 \author{Philip D. Efiong}
 \date{December 2026\\[4pt]
 {\small ORCID: \href{https://orcid.org/0009-0001-8613-7969}{\texttt{0009-0001-8613-7969}}
@@ -60,38 +60,43 @@ DOI: \texttt{\PaperVDOI}}}
 \maketitle
 
 \begin{abstract}
-This paper (Revision~v2.1) closes Part~I (\emph{Algebraic Reconciliation}) of
-\emph{The Theory of Reconciliation} by consolidating the sealed
-\texttt{r11}--\texttt{r16b} machine ledger, integrating the pre-registered six-block
-pure-CPU closure campaign \texttt{PR-P5-EXT} (full proofs and SHA-256 ledger in the
-Companion Proof Note~\cite{PaperVCompanion}), and stating the exact boundary at which
-the closed finite-dimensional algebraic core hands off to Part~II
-(\emph{Continuum Reconciliation}, Papers~VI--VII). The canonical polar connection
-$R_b=\polar(E(v)P_{\pi_b}E(u)^{-1})$ is established as the unique Frobenius-optimal
-orthogonal map in $O(3)$ per bond (with every certified face holonomy in $SO(3)$), and
-the four-branch Levi-Civita question is decided on the two canonical three-dimensional
-cells as \textsc{split-confirmed}: $\mathrm{TRI}_7$ carries \texttt{LC-REJECT} at both
-static and driven states while \texttt{corner\_\allowbreak wedge\_\allowbreak 5v} carries
-an irreducible discrete loop closure defect (archived register tag
-\texttt{METRIC-AFFINE-CANONICAL}; continuum Cartan torsion fenced at $E0$, with the
-\texttt{r15} probe-robust $C_3$ vs.\ convention-class-dependent $C_4$ fence intact).
-Under clean-room verification (\texttt{PR-P5-EXT} Block~\texttt{P5-E4}, Adjudication
-Correction~13), a trace-normalization factor of $2J+1=3$ on $\mathrm{TRI}_7$'s $J=1$
-ground multiplet in the legacy \texttt{r14}/\texttt{r16} executor is diagnosed to
-$5.00\times 10^{-16}$: the true trace-1 static ground-state amplitude is
-$S_{\rm op}=\LegAGSop$ against $S_{\rm met}=\LegAGSmet$ (fractional deficit
-\LegAGSdeficit, i.e.\ $44.41\%$, retiring the legacy $\sqrt{3}$-inflated
-\LegAGSdeficitLegacy{} reading without altering the sealed \texttt{LC-REJECT} verdict,
-\texttt{corner\_wedge\_5v} [$J=0$], or the properly normalized driven NESS
-\LegARdeficit$\times$); moreover, a 9-regime $\mathrm{TRI}_7$ audit shows holonomy
-flattening ($14.52^\circ\to 3.78^\circ$, deficit $12.46\times$) occurs already at pure
-$H\equiv 0$ from intrinsic frustrated \texttt{cov3} mixed-state entropy. The
-non-contractible-loop $\mathbb{Z}_2$ census is closed as \textsc{vacuous-by-cycle-rank}
-on both $H_1=0$ disks ($\rank_{\mathbb{F}_2}=\TriRankTri$ and \TriRankWedge{} against
-cycle rank~$3$, with \LegADetFails/\LegADetTotal{} negative determinants removed by
-left-acting vertex reflections $E(v)\mapsto\mathrm{diag}(g_v,1,1)\,E(v)$, Correction~14)
-and generalized in \texttt{P5-E5b} ($E4$) to arbitrary complexes via a 6-vertex
-$H_1=\mathbb{Z}_2$ triangular-prism obstruction witness. On
+This paper (Revision~v2.2; post-audit synchronization with \texttt{PART1\_ERRATA.md}) closes
+Part~I (\emph{Algebraic Reconciliation}) of \emph{The Theory of Reconciliation} by
+consolidating the sealed \texttt{r11}--\texttt{r16b} machine ledger, integrating the
+pre-registered six-block pure-CPU closure campaign \texttt{PR-P5-EXT} (full proofs and
+SHA-256 ledger in the Companion Proof Note~\cite{PaperVCompanion}), and stating the exact
+boundary at which the scheduled Part~I finite-dimensional algebraic verification gates hand
+off to Part~II (\emph{Continuum Reconciliation}, Paper~VI onward). The canonical polar
+connection $R_b=\polar(E(v)P_{\pi_b}E(u)^{-1})$ is established as the unique
+Frobenius-optimal orthogonal map in $O(3)$ per bond at full-rank $z=3$ vertices (with every
+certified face holonomy in $SO(3)$, while explicitly documenting the non-adjacent $z=2$
+frame completions on $\mathrm{TRI}_7$ [3-hop antipodal] and
+\texttt{corner\_\allowbreak wedge\_\allowbreak 5v} [2-hop]), and the four-branch
+Levi-Civita question is decided on the two canonical three-dimensional cells as
+\textsc{split-confirmed}: $\mathrm{TRI}_7$ carries \texttt{LC-REJECT} across all tested
+completions at both static and driven states while
+\texttt{corner\_\allowbreak wedge\_\allowbreak 5v} carries an irreducible discrete loop
+closure defect (archived register tag \texttt{METRIC-AFFINE-CANONICAL}; continuum Cartan
+torsion fenced at $E0$, with the \texttt{r15} probe-robust $C_3$ vs.\
+convention-class-dependent $C_4$ fence intact). Under clean-room verification
+(\texttt{PR-P5-EXT} Block~\texttt{P5-E4}, Adjudication Correction~13), a trace-normalization
+factor of $2J+1=3$ on $\mathrm{TRI}_7$'s $J=1$ ground multiplet in the legacy
+\texttt{r14}/\texttt{r16} executor is diagnosed to $5.00\times 10^{-16}$: the true trace-1
+static ground-state amplitude is $S_{\rm op}=\LegAGSop$ against $S_{\rm met}=\LegAGSmet$
+(fractional deficit \LegAGSdeficit, i.e.\ $44.41\%$, retiring the legacy $\sqrt{3}$-inflated
+\LegAGSdeficitLegacy{} reading in \texttt{r16} and updating \texttt{r14}'s minimal-twist GS
+deficit from archived \RfourteenLCGSLegacy{} to trace-1 \RfourteenLCGS{} and GS/R1 ratio
+shift from archived \RfourteenRatioChangeLegacy{} to trace-1 \RfourteenRatioChange, without
+altering the sealed \texttt{LC-REJECT} verdict, \texttt{corner\_wedge\_5v} [$J=0$], or the
+properly normalized driven NESS \LegARdeficit$\times$); moreover, a 9-regime $\mathrm{TRI}_7$
+audit shows holonomy flattening ($14.52^\circ\to 3.78^\circ$, deficit $12.46\times$) occurs
+already at pure $H\equiv 0$ under drive-free frustrated \texttt{cov3} relaxation (ruling out
+$H_{\rm XXX}$ as necessary). The non-contractible-loop $\mathbb{Z}_2$ census is closed as
+\textsc{vacuous-by-cycle-rank} on both $H_1=0$ disks ($\rank_{\mathbb{F}_2}=\TriRankTri$ and
+\TriRankWedge{} against cycle rank~$3$, with \LegADetFails/\LegADetTotal{} negative
+determinants removed by left-acting vertex reflections $E(v)\mapsto\mathrm{diag}(g_v,1,1)\,E(v)$,
+Correction~14) and generalized in \texttt{P5-E5b} ($E4$) to arbitrary complexes via a
+6-vertex $H_1=\mathbb{Z}_2$ triangular-prism obstruction witness. On
 \texttt{chain\_\allowbreak N4} $\oplus$ \texttt{chain\_\allowbreak N2}, the cross-axis
 kernel/burden separation is $K^*(g)=O(g)$ (slope \LegAKslope, $K^*/g\to\LegAKoverg$)
 versus $M_B(g)=O(g^2)$ (slopes \LegAMBslopeA, \LegAMBslopeB), while the $N=6$ 3-axis
@@ -100,22 +105,26 @@ the standalone basis-invariant Hilbert--Schmidt SVD check (\texttt{P5-C4.4}) est
 uniqueness at $r=1$ for $N\ge 3$ ($\sigma_{\min}=\AoneSvTwo$, $\dim\ker=\AoneKerTwo$ on
 \texttt{chain\_N2} vs.\ $\AoneSvThree$/\AoneKerThree{} on \texttt{chain\_N3} and
 $\AoneSvFour$/\AoneKerFour{} on \texttt{chain\_N4}, validating $N=\TriNPartial$ partial
-and $N=\TriNFull$ full 3-axis arms). Across its six blocks, \texttt{PR-P5-EXT} closes
-\emph{both} technical open rows of the sealed \texttt{r11}--\texttt{r16b} ledger---the
-$C_8$ cone hardware gate (\texttt{P5-C5.4}, \texttt{P5-E2}, $\dim\approx 28{,}500$,
-eigenresiduals $\le 1.1\times 10^{-13}$, plus $C_4$--$C_{12}$ Haldane band closure) and
-the $N=8$ full 3-axis kernel arm (\texttt{P5-C5.7}, \texttt{P5-E3}, $\dim=227{,}475$,
-$\mathrm{res}\le 3.9\times 10^{-12}$, certifying $O(g)$ direct kernels, $+O(g^2)$
-second-order $K^*_{AC}$, and $O(g^2)$ Zeno burdens)---alongside Paper~II Theorem~A
-Item~3 (\texttt{P5-E1}, $E4$ boundary completeness/incompleteness dichotomy for
-$g_{\rm cov}$), \textbf{No-Go~XV} ($E4$ GKSL Lie--Jordan scale decoupling) and
-Defect~D7 with the canonical-phase ($\phi=\pi/2$) unified Lie--Jordan Kraus channel
-$\Phi_b^{\rm LJ}$ and Burden--Structure tradeoff audits (\texttt{P5-E4}), dynamic
-$z_{\max}\le 3$ growth selection (\texttt{P5-E5a}, $12/12$ dynamical wins), and
-clean-room retirement of Paper~V's \texttt{UNPUSHED-ARCHIVED} dependency (\texttt{P5-E6}).
-All 99 quantitative macros regenerate deterministically from committed JSONs; zero
-finite-dimensional algebraic rows remain open, leaving strictly the three $E0$-fenced
-continuum/thermodynamic rows handed to Part~II (Paper~VI).
+and $N=\TriNFull$ full 3-axis arms). Across its six blocks (indexed in register row
+\texttt{P5-C7.1}), \texttt{PR-P5-EXT} closes \emph{both} technical open rows of the sealed
+\texttt{r11}--\texttt{r16b} ledger---the $C_8$ cone hardware gate (\texttt{P5-C5.4},
+\texttt{P5-E2}, $\dim\approx 28{,}500$, eigenresiduals $\le 1.1\times 10^{-13}$, plus
+$C_4$--$C_{12}$ Haldane band closure) and the $N=8$ full 3-axis kernel arm
+(\texttt{P5-C5.7}, \texttt{P5-E3}, $\dim=227{,}475$, $\mathrm{res}\le 3.9\times 10^{-12}$,
+certifying $E3$ small-$g$ $O(g)$ direct kernels, $+O(g^2)$ second-order $K^*_{AC}$, and
+$O(g^2)$ Zeno burdens)---alongside Paper~II Theorem~A Item~3 (\texttt{P5-E1}, $E4$ boundary
+completeness/incompleteness dichotomy for $g_{\rm cov}$), \textbf{No-Go~XV} ($E4$ abstract
+linear GKSL Lie--Jordan scale decoupling) and Defect~D7 with the canonical-phase
+($\phi=\pi/2$) unified Lie--Jordan Kraus channel $\Phi_b^{\rm LJ}$ and Burden--Structure
+tradeoff audits (\texttt{P5-E4}), $z_{\max}\le 3$ leaf-attachment growth selection
+(\texttt{P5-E5a}: historical sealed pairwise $14/15$ [$12/12$ dynamical] and post-audit
+complete-orbit $15/15$ across all three tested seed cells and five regimes), and clean-room
+retirement of Paper~V's \texttt{UNPUSHED-ARCHIVED} dependency (\texttt{P5-E6}). All 101
+quantitative macros regenerate deterministically from 16 immutable committed JSONs; all
+scheduled Part~I finite-dimensional verification gates are complete, leaving the three
+$E0$-fenced continuum/thermodynamic rows handed to Part~II (Paper~VI onward, subject to Gisin
+operational no-signaling / mixture-equivalence constraints on any proposed nonlinear
+self-consistency loop).
 \end{abstract}
 
 \input{sec1}
